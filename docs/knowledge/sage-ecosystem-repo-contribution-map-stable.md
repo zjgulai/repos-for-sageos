@@ -5,12 +5,14 @@ module: sage-ecosystem
 topic: repo-capability-distillation
 status: stable
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-25
 owner: self
 source: human+ai
 ---
 
 # Sage 生态 GitHub 全仓贡献蒸馏与集成施工单
+
+> **2026-12-25 注（superseded）**：本文为 2026-12-16 的 114 仓旧口径快照（1102 映射 / 7 项 coverage-gap）。现行口径见 `docs/knowledge/sage-ecosystem-secondary-plan-v2-stable.md`：110 纳入仓 / 178 资产 / 865 能力边 / 108 能力 / 13 价值流与 16 项 P0 evidence-GAP。本文的 GAP 是旧施工单“覆盖缺口”语义，与 `catalog.json` 的 `evidence_state=GAP` 不是同一口径。
 
 > 目标坐标系：`Sage-Native-soul` 的 10 域 / 36 子模块 / 108 原子能力（D-61 基线：candidate 13 / supporting 57 / context 20 / none 18；证据态 IMPL-GATE 8 / IMPL-PART 27 / SPEC-ONLY 6 / DESIGN 39 / GAP 28；P0 69 / P1 36 / P2 3）。
 > 工作集：GitHub 账号 `zjgulai` 全部非 fork 仓，共 **114** 个（公开 64 + 私有 50，含 `yueguz-jojo` 2 个；排除全部 17 个 fork 与 0 个幽灵条目）。三档深读：T1 31 / T2 35 / T3 48，每仓一张贡献卡。

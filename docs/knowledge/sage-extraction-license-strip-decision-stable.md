@@ -5,7 +5,7 @@ module: sage-ecosystem
 topic: extraction-license-strip
 status: stable
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-25
 owner: self
 source: ai
 ---
@@ -14,12 +14,12 @@ source: ai
 
 > 配套：[施工单](sage-ecosystem-repo-contribution-map-stable.md) 第 8 节 337 行施工对照。
 > 本文回答「这 337 行里，哪些仓现在就能抽、哪些要先剥离品牌/PII、哪些要先拿授权、哪些绝不能碰」。
-> 许可事实来源：gh api 的 license.spdx_id + 根目录 LICENSE 文件，2026-12-16 实测；矩阵源仓 62（不含 SAGE-CORE 自建项）。
+> 许可事实来源：gh api 的 license.spdx_id + 根目录 LICENSE 文件，2026-12-16 实测；矩阵源仓 62（不含 SAGE-CORE 自建项）。这 62 仓 = 可抽 17 + 需授权 44 + 禁抽（专有许可，`BOS`）1；另列 `red` 为矩阵外禁抽仓（不在 62 行矩阵内）。
 
 ## 0. 决策总览
 - **可抽**（开放许可，许可层可直接开工）：17 仓
 - **需授权**（无 LICENSE 或专有，抽取前必须 owner 逐仓授权）：44 仓
-- **禁抽**（专有许可或凭据历史，任何情况下不得抽取或转公开）：2 仓
+- **禁抽**（专有许可或凭据历史，任何情况下不得抽取或转公开）：2 仓（矩阵内 `BOS` 1 仓 + 矩阵外 `red` 1 仓）
 
 > 「可抽」指**许可层面**可抽；是否还要剥离品牌/PII/mock 由 §1 剥离规则另行约束。许可门 ≠ 内容门，两道都要过。
 
@@ -82,9 +82,11 @@ source: ai
 | `red` | yueguz-jojo | 无开放许可 + git 历史含 API token 提交 | 永不抽取/转公开；已入库 token 须轮换 |
 | `BOS` | zjgulai | 专有许可（LICENSE 标注 Proprietary，禁 copy/modify/derivative） | 仅取经营工作站概念/字段名，代码本体禁搬；owner 本人授权可豁免 |
 
+注：`red` 不在 62 仓许可矩阵行内，故不计入 17 + 44 + 1 = 62 的算术；矩阵内禁抽仅 `BOS` 1 仓。
+
 ## 5. 给开发者的开工顺序（与 §2 授权对齐）
 
-1. **先做 SAGE-CORE 4 项 P0 GAP**（D01-01、D01-05、D01-07、D02-04）：账号无仓提供，Sage 核心自建，零外部依赖，现在就能写。
+1. **先做 SAGE-CORE 4 项 P0 覆盖缺口（旧施工单 coverage-gap 口径）**（D01-01、D01-05、D01-07、D02-04）：账号无仓提供，Sage 核心自建，零外部依赖，现在就能写。注意 `catalog.json` 的证据态里这 4 项仅 `D01-05` 为 `GAP`，其余三项为 `IMPL-PART`；两套 `GAP` 同名不同义，引用须标明口径。
 2. **可抽 17 仓里权重最高**：Sanbao(29 行,MIT)、lute-dsh-platform(13,MIT)、GEO-Agent(8,Apache-2.0)——许可已放行，套 §1 剥离即开工。
 3. **等 owner 授权**：§2 前 4 名 paper_to_skills / AI-Native-Organization / Career_map / Reddit_VOC（矩阵行多且带 brand/PII）。
 4. 每完成一仓抽取，回填本文该仓行状态（授权/剥离/禁抽 → done）。

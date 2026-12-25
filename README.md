@@ -9,7 +9,7 @@
 - 深度盘点：[docs/knowledge/sage-ecosystem-workspace-inventory-2026-12-25-stable.md](docs/knowledge/sage-ecosystem-workspace-inventory-2026-12-25-stable.md)
 - 二次规划基线（2026-12-21）：138 可访问仓 → 110 纳入；110 卡 / 178 资产 / 865 能力边；覆盖 108/108 原子能力与 13/13 价值流；Top-N 只有 **10 个 CONDITIONAL 候选包，0 个可施工/已放行包**。
 - 基线已过期：2026-12-25 实测，2026-12-20 基线中 6 个 included 仓已不可访问、4 个 included 仓转为私有、新增 2 个公开仓；当前可访问 133 仓（公开 81 / 私有 52）。需按同口径重算。
-- 待办主线：4 组 owner 裁定 + 4 项主源未闭合/未签认；四条净室未过独立复验；10 个 CONDITIONAL 包全部未放行；3 处 SHA-256 pin 失效与 plan v2 双副本分叉待修。完整清单见盘点报告 §4。
+- 待办主线：4 组 owner 裁定 + 4 项主源未闭合/未签认；四条净室未过独立复验；10 个 CONDITIONAL 包全部未放行。原列的 3 处 SHA-256 pin 失效、plan v2 双副本分叉、终审统计与 D08-11 字段等一致性问题已于 2026-12-25 修订（见报告 §7）。完整待办见盘点报告 §4。
 
 ## 仓库内容
 

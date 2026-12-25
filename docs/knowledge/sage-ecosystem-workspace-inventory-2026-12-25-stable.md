@@ -14,7 +14,7 @@ source: ai
 
 > 盘点对象：`/Users/pray/project/Github` 工作区（Sage 生态二次规划交付、2026-08 README 治理证据、本地仓库克隆、tmp 机器真源）。  
 > 数据时点：2026-12-25（Asia/Shanghai）；Sage 二次规划基线快照 2026-12-20T17:42:12Z；README 治理证据 2026-08-22/23。  
-> 方法：只读文件审计 + 本机 git 只读检查 + GitHub REST/GraphQL 只读查询。除本次发布（README、本报告、git 提交/push）外未做任何写入或远端变更。既有 stable 文档一律不改，发现的问题只登记。
+> 方法：只读文件审计 + 本机 git 只读检查 + GitHub REST/GraphQL 只读查询。除本次发布（README、本报告、git 提交/push）外未做任何写入或远端变更。同日后续按 owner 指示完成 T14–T16 一致性修订（见 §7），其余既有 stable 文档未改。
 
 ## 1. 一页结论
 
@@ -42,12 +42,12 @@ source: ai
 
 | 文件 | 行 | 字节 | SHA-256 | 说明 |
 |---|---:|---:|---|---|
-| `github-account-project-map-stable.md` | 181 | 22,166 | `631179ae83d5779f467886c61654593693c45f11f41a24ade778523870f834ee` | 2026-12-15 账号 131 仓项目地图（旧口径） |
-| `sage-ecosystem-repo-baseline-catalog-stable.md` | 106 | 7,880 | `adbdb46440235fa4c9539938b4ad8650de774344f7f50ff168f37be5328a7799` | 批次 A 仓源基线说明（含过期 hash，见 §3.5） |
+| `github-account-project-map-stable.md` | 182 | 22,919 | `15e6755fe60c200282a2a98ab8a3789c338aa98b089254f76c0a53d225a02819` | 2026-12-15 账号 131 仓项目地图（旧口径；12-25 校订） |
+| `sage-ecosystem-repo-baseline-catalog-stable.md` | 106 | 8,302 | `765b28c708b6b1039abc93fda1eb7e11c7efe978731686e4a3786a4a059145f4` | 批次 A 仓源基线说明（12-25 修订 hash/证据注记） |
 | `sage-ecosystem-repo-baseline-catalog-stable.json` | 5,257 | 175,068 | `de636b82e2621550932b7a129b58c8ccb9b5055272a27e9ef08e670096d563ff` | 138 仓基线机器真源（2026-12-20T17:42:12Z） |
-| `sage-ecosystem-repo-contribution-map-stable.md` | 4,250 | 1,794,553 | `47f64ef8b631457462e60b31a0dcde4dcf32ff65af850a9d85f1af976b97aff1` | 114 仓贡献蒸馏施工单（旧 114 口径，12-16） |
-| `sage-ecosystem-secondary-plan-v2-stable.md` | 153 | 12,480 | `c08489992434766aadb45e1ca19de05a7086866ab6694d05055ae647750bfeb0` | 二次规划 MECE 终稿（12-21，本工作区副本） |
-| `sage-extraction-license-strip-decision-stable.md` | 90 | 7,662 | `066a3980c4b5b18b330d6c17b841d30de542b9b7c99ba6e3cfc78669139a8391` | 抽取授权与剥离决策清单（12-16） |
+| `sage-ecosystem-repo-contribution-map-stable.md` | 4,252 | 1,794,980 | `2f5d2bd601fc5859976c70c4a9a56ced9533909c11a00c6907088c19e10494ea` | 114 仓贡献蒸馏施工单（旧 114 口径；12-25 加 superseded 注） |
+| `sage-ecosystem-secondary-plan-v2-stable.md` | 161 | 14,367 | `c7405e2fcc97c1d7b89c3a8a07dfa9e27c8f85ce57c0622331414cf193d0ea3b` | 二次规划 MECE 终稿（唯一权威副本；12-25 修订） |
+| `sage-extraction-license-strip-decision-stable.md` | 92 | 8,180 | `2eaad1df1625e3658ffb3b5e0d2ff9d9df944193558bc8294d3e371d8cc94c32` | 抽取授权与剥离决策清单（12-16；12-25 校订） |
 
 ### 2.2 本次入仓的二次规划机器真源（12 份，原样入仓、路径照搬工作区）
 
@@ -61,7 +61,7 @@ source: ai
 | `tmp/sage-batch-c/c1-coverage-matrix.json` | 33,002 | `8224a401317656aa8eebc07e37e70f0c62c87d3e10568dd4c5fbf9ad49bdf4c5` |
 | `tmp/sage-batch-c/topn-ranked-assets.json` | 581,410 | `931db5b215dbc446c1224440b58934d454d259e09e588b1b4997a27b9b982e4f` |
 | `tmp/sage-batch-c/d-review.json` | 50,466 | `45518f038108fa1ac01c8916235ba60a9502bcff64ca2cbf102a3060dcfeecfd` |
-| `tmp/sage-batch-c/d-topn-final.json` | 55,712 | `44cea1f041bd5c7199cb58019054ae6266e7879c060229c285febe4de63c1437` |
+| `tmp/sage-batch-c/d-topn-final.json` | 55,854 | `c054aa2cd4d40e4d44c127add3426ead43ec5aa3519473936c3e366475fbe84d` |
 | `tmp/sage-batch-c/e-final-audit.json` | 42,365 | `568459fdb6ec89390a7f8610c46878662c4de74d7dec8e248160198721ee7bc0` |
 | `tmp/sage-batch-c/retention-prioritization.json` | 31,812 | `5ba83adcbdf35059752a8e076c08c0cc389167c14c16558b382729fce92a9933` |
 | `tmp/sage-distill-build/catalog.json` | 114,365 | `62cac37187f2e7c08b9cab378e75d46c2fcea5e3d15df6515cc016a99ee8e016` |
@@ -127,7 +127,7 @@ source: ai
 - 12 个 Archive 目标与 12-20 基线冲突：只有 9 个是 `excluded_pure_fork_mirror`；`index`、`taches-cc-resources` 是 `excluded_stale`；`wechat-article-exporter` 已 included。11 个仍 active 且 HEAD 未变，`index` 已不可访问。
 - `kgraph`：Round 8 本地 PoC 通过（typecheck / 426 unit / Next build 22 pages / audit 0 / source lock 7/7 等），但 21 个 Playwright E2E 因缺 runtime 未跑到产品断言；Round 7/8 的隔离 clone `tmp/kgraph-architecture-house-ui-round4` 已不在磁盘（只剩 Round 4 patch 与文本收据）。
 
-### 3.5 文档一致性问题（只登记，本次未改）
+### 3.5 文档一致性问题（初版只登记；1–11 项已在 §7 的 2026-12-25 修订中处理）
 
 1. **SHA-256 pin 失效**：baseline MD §1 写 JSON 应为 `1b7b7a86…`，实际 `de636b82…`；plan §9 写指针 pin `81741195…`（12-21 时点）实际 `6ed08ee5…`（指针 12-24 已改）；pointer §27 写 plan v2 pin `78c0ac86…`，与现存两份副本（`c0848999…` / `3405fca5…`）均不符。
 2. **plan v2 双副本分叉**：工作区副本（153 行，`c0848999…`，绝对路径，§5 表分隔行 3 列 vs 表头 4 列）与 `Sage-Native-soul/docs/knowledge/` 副本（`3405fca5…`，相对路径，表已修），未声明哪份权威。
@@ -141,6 +141,8 @@ source: ai
 10. **旧 stable 文档未标 superseded**：contribution map 仍是 114 仓 / 1102 映射 / 7 项 GAP 旧口径；baseline MD §6 引用的本地 Sage-2.0 HEAD（`cc86a07f…`）已漂移（现 `b78992c5…`）；account map 为 12-15 快照。
 11. **plan 措辞夸大**：plan 称 review 0 对 D-M2-01..08、D-M2-10 的具名资产判 BLOCK，实际 review 0 具名覆盖 01/02/06/07/08/10（03/04/05 仅被仓级 conflict 覆盖）；“更保守 10 个 CONDITIONAL 包” vs review 0 的 25 BLOCK + 1 CONDITIONAL。
 12. **artifacts 文件数**：`artifacts/github-readme-program` 下 144 个文件（含 1 个 `.DS_Store`，业务 143），`artifacts/` 共 145 个（多 `artifacts/.DS_Store`）——两数不矛盾，引用时需说明口径。
+
+> 1–11 项已在 §7 的 2026-12-25 一致性修订中处理（12 为计数口径说明，不改文件）。
 
 ## 4. 待完成任务清单
 
@@ -209,7 +211,35 @@ source: ai
 ## 6. 本次发布说明
 
 - 目标仓库 `zjgulai/repos-for-sageos`（public，2026-12-25 创建）原本只有首个 MIT LICENSE 提交（`81be1f0a05c652902ba45c343e3559f185cb1231`）。本次在其上追加提交，**不 force push**、保留该 LICENSE 首提交。
-- 入仓：`README.md`、本报告、`docs/knowledge/` 6 份原样文档、`tmp/` 12 份机器真源（§2.1/§2.2）。
+- 入仓：`README.md`、本报告、`docs/knowledge/` 6 份文档（经 2026-12-25 一致性修订，见 §7）、`tmp/` 12 份机器真源（§2.1/§2.2）。
 - 未入仓：`repos/`（36 克隆 / 1.76 GB，含私有仓）、`artifacts/github-readme-program/`、`.kiro/plan/`、`tmp/` 其余抓取与克隆（含 50 个私有仓抓取）、`__pycache__`、`.DS_Store`。
 - **敏感提示**：按 owner 确认原样发布、未做脱敏。所选文档含本机绝对路径（`/Users/pray/...`）、生产 IP 与 SSH key 文件名、私有仓引用、第三方作者邮箱；对外传播前请重新评估。
 - 复核方式：`shasum -a 256` 对照 §2.1/§2.2；计数用 Python 读取对应 JSON 复算（如 `all-110-coverage-matrix.json` 的 cards/assets/edges/capabilities_touched）。
+- 同日一致性修订另同步了 `Sage-Native-soul/docs/knowledge/` 同名副本与 `docs/integration/sage-repo-contribution-pointer-stable.md` 的 plan pin（见 §7）。
+
+## 7. 2026-12-25 一致性修订（T14–T16）
+
+**权威副本**：`zjgulai/repos-for-sageos` 的 `docs/knowledge/` 定为权威副本；`Sage-Native-soul/docs/knowledge/sage-ecosystem-secondary-plan-v2-stable.md` 覆盖为同内容；`Sage-Native-soul/docs/integration/sage-repo-contribution-pointer-stable.md` 的 plan pin 更新为 `c7405e2f…`（只单向引用；plan 不再反向 pin 指针，避免循环固定点）。
+
+| # | 修订 | 文件 |
+|---|---|---|
+| 1 | §2 绝对路径改为 `repos-for-sageos` 仓库根相对并补路径基准说明；§5 表格分隔行补第 4 列 | plan v2 |
+| 2 | §1 注明 138/110 为 2026-12-20 快照；新增 §11 修订记录 | plan v2 |
+| 3 | §4.2：P0 GAP 16 项中 13 项有 candidate/supporting 供给，零供给 D01-05、D03-03、D05-03 | plan v2 |
+| 4 | §5：按 review 0 的 25 BLOCK + 1 CONDITIONAL 重写；具名 01/02/06/07/08/10；补 D-M2-09 无锚点、CB-FC-002 属 D02-01、D-M2-10 字节源 | plan v2 |
+| 5 | §9：终审改 e-final-audit 5/5 `passed=false`、d-review 4 败 1 胜；指针改“不反向固定哈希”；机器真源注明已冻结入本仓 | plan v2 |
+| 6 | JSON hash `1b7b7a86` → `de636b82`；标旧 hash 废弃；补 12-25 漂移指引 | baseline md |
+| 7 | dsh-desktop 候选分支写清 12 条（11 对象 + 1 字符串，无确认自研提交）；Sage-2.0 本地 HEAD 注记 | baseline md |
+| 8 | 62 = 17+44+1(BOS)；`red` 为矩阵外禁抽；SAGE-CORE 4 项改称旧 coverage-gap（仅 D01-05 是 evidence-GAP） | license strip |
+| 9 | 131=81+50 且私有 50 含 yueguz 2；删“不同 owner 135 个”；空壳 7 与基线 5 的口径差；删重复 SageOS-Evo-Task 行；dsh-desktop 待复核注 | account map |
+| 10 | 顶部加 superseded 注（114 旧口径 → 现行 v2；GAP 语义不同） | contribution map |
+| 11 | `primary_source_conflicts.D08-11` 改为 CB-FC-007(active/runnable) + CB-FC-008(planned/not_registered) 分歧未闭合 | d-topn-final.json |
+| 12 | plan pin `78c0ac86` → `c7405e2f`（2026-12-25 修订） | SN pointer |
+| 13 | B+ → CONDITIONAL（未评级）；D08-11 行同步 | SN batch D draft |
+| 14 | 107 → 104 旧卡；净室顺序 04→02→01→03 勘误注；输出文件名；lock 未找到；C1 矩阵已生成 | SN batch C plan |
+| 15 | C2 status ok 23 / partial 16 | SN coverage report |
+| 16 | lock 未找到注记（01–04）；cleanroom-01 补 6/6 缺夹具勘误、去掉“可优先进入” | SN cleanroom 01–04 |
+
+修订后关键 SHA-256：plan v2 `c7405e2fcc97c1d7b89c3a8a07dfa9e27c8f85ce57c0622331414cf193d0ea3b`；baseline md `765b28c708b6b1039abc93fda1eb7e11c7efe978731686e4a3786a4a059145f4`；baseline json `de636b82…`（未改）；license strip `2eaad1df…`；account map `15e6755f…`；contribution map `2f5d2bd6…`；d-topn-final.json `c054aa2c…`。完整值见 §2.1/§2.2。
+
+未纳入本次修订：`e-final-audit.json` / `d-review.json` 原始审计输出不改；基线未重新抓取（138/110 仍是 12-20 快照，重算属 T10）；`artifacts/`、`.kiro/`、`repos/` 未入仓不在范围。

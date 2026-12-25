@@ -5,14 +5,14 @@ module: sage-ecosystem
 topic: repo-baseline-catalog
 status: stable
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-25
 owner: self
 source: ai
 ---
 
 # GitHub 可访问仓近一年基线目录（二次规划批次 A）
 
-> 本文件是「Sage & Sage Store 体系能力二次规划」批次 A 的仓源基线。它只固化可核验的仓源事实、有效期、所有权、许可与 fork 自研信号；不把任何仓晋升为 D-61 能力来源基线，不宣称能力已抽取、已接入、已验收或已上架。全量逐仓机器真源为 [sage-ecosystem-repo-baseline-catalog-stable.json](sage-ecosystem-repo-baseline-catalog-stable.json)，SHA-256：`sha256:1b7b7a86ba9fbbc5bbd2910239e1e307a4236571d4cc2f68ee7e4769122e8917`（批次 B 已纠正 dsh-desktop 分支漏读：`zjgulai/dsh-desktop` 从 `excluded_pure_fork_mirror` 移出，并列入 fork 自研证据集，此前哈希 `fa004c8e` 已废弃）。
+> 本文件是「Sage & Sage Store 体系能力二次规划」批次 A 的仓源基线。它只固化可核验的仓源事实、有效期、所有权、许可与 fork 自研信号；不把任何仓晋升为 D-61 能力来源基线，不宣称能力已抽取、已接入、已验收或已上架。全量逐仓机器真源为 [sage-ecosystem-repo-baseline-catalog-stable.json](sage-ecosystem-repo-baseline-catalog-stable.json)，SHA-256：`sha256:de636b82e2621550932b7a129b58c8ccb9b5055272a27e9ef08e670096d563ff`（2026-12-21 17:26 快照；批次 B 已将 `zjgulai/dsh-desktop` 从 `excluded_pure_fork_mirror` 移出；此前哈希 `fa004c8e`、`1b7b7a86` 已废弃）。2026-12-25 的仓集与可见性漂移见 [sage-ecosystem-workspace-inventory-2026-12-25-stable.md](sage-ecosystem-workspace-inventory-2026-12-25-stable.md) §3.2。
 
 ## 1. 已确认口径
 
@@ -57,7 +57,7 @@ MECE 校验：`138 = 110 + 5 + 5 + 13 + 5`，五个 `scope_status` 互斥且覆�
 | Fork | 自研证据 | 仓许可 | 上游许可 | 批次 B 处置 |
 |---|---|---|---|---|
 | `zjgulai/Flowise` | 默认分支 100 条 `zjgulai` 作者提交；默认分支领先 106；候选自研分支 52 | `NOASSERTION` | `NOASSERTION` | 最高优先；冻结 `96f6ae46...`，按文件级许可与依赖闭包审查，禁止把上游第三方代码当本仓资产 |
-| `zjgulai/dsh-desktop` | 默认分支无自研提交；11 条候选自研分支 | MIT | MIT | 从候选分支抽取需逐提交净室核验；MIT 不自动覆盖第三方 vendored 内容 |
+| `zjgulai/dsh-desktop` | 默认分支无自研提交；候选自研分支记录 12 条（11 个对象 + 1 个异常字符串；10 个 `head_fetch_failed`、1 个 `sha_in_upstream=true`，均无确认的 `zjgulai` 提交） | MIT | MIT | 自研证据未确认；从候选分支抽取需逐提交净室核验，MIT 不自动覆盖第三方 vendored 内容 |
 | `zjgulai/Sage-2.0-account-unification` | 默认分支无自研提交；1 条候选自研分支 | `NOASSERTION` | `NOASSERTION` | 属产品拓扑关联镜像，不作为独立能力供给；先核对 intended branch 与 `lillian-maker/Sage-2.0` 关系 |
 | `zjgulai/wechat-article-exporter` | 默认分支无自研提交；1 条候选自研分支 | MIT | MIT | 只抽候选自研分支增量；上游分支即使领先 main 也不自动算本方资产 |
 
@@ -84,7 +84,7 @@ D-84 三仓映射：
 | `Sage-2.0` | `/Users/pray/project/Sage_hub/Sage-2.0` | `lillian-maker/Sage-2.0` | `11e8d3f432ead52d757ac9388713eba2d1284e98` | 否 |
 | `Sage-Native-soul` | `/Users/pray/project/Sage_hub/Sage-Native-soul` | `zjgulai/Sage-Native-soul` | `1f98992830e0333293bc084c61ca49fa7073f221` | 是 |
 
-本地 `Sage-2.0` 当前分支 HEAD `cc86a07fe07b09885721a239790a3af53a64872d` 与远端 `main` 不一致。批次 B 若把它作为产品事实，必须先裁定 intended source revision；不得用本地工作树 SHA 冒充 GitHub 仓版本。
+本地 `Sage-2.0` 当前分支 HEAD `cc86a07fe07b09885721a239790a3af53a64872d` 与远端 `main` 不一致（2026-12-25 实读本地 main HEAD 已为 `b78992c5ac9ae8a01f2fcd7cf9ad669989c71a8d`；本句为 12-21 快照）。批次 B 若把它作为产品事实，必须先裁定 intended source revision；不得用本地工作树 SHA 冒充 GitHub 仓版本。
 
 ## 7. 批次 A 的边界
 

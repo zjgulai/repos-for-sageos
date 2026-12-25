@@ -5,18 +5,20 @@ module: account
 topic: github-account-map
 status: stable
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-25
 owner: self
 source: ai
 ---
 
+> 2026-12-25 校订：本文为 2026-12-15 的 131 仓快照；2026-12-21 批次 A 基线（138 仓）与 2026-12-25 盘点（133 仓）已取代其数量口径，漂移见 `docs/knowledge/sage-ecosystem-workspace-inventory-2026-12-25-stable.md` §3.2。
+
 ## 1. 口径声明
 
-- **可见仓**：131 条记录 = 公开 81 + 私有 50（另有 `yueguz-jojo` 2 个私有）
-- **所有者**：`zjgulai` 129 个、`yueguz-jojo` 2 个；合计 131 条记录、不同 owner 135 个
-- **按可见性**：公开 81（含 17 个 fork，外部上游快照 16 个；第 17 个 `Sage-2.0-account-unification` 是 fork 自已下已归档上游 `lillian-maker/Sage-2.0`，父仓已 404）+ 私有 48（实测为 48，排除 `data_vision`、`red` 2 个属 `yueguz-jojo`，实际可见私有 48）
+- **可见仓**：131 条记录 = 公开 81 + 私有 50；私有 50 已含 `yueguz-jojo` 2 个私有（`data_vision`、`red`），即 `zjgulai` 自有 129 = 公开 81 + 私有 48
+- **所有者**：`zjgulai` 129 个、`yueguz-jojo` 2 个；合计 131 条记录（原句“不同 owner 135 个”无对应证据，已删）
+- **按可见性**：公开 81（含 17 个 fork，外部上游快照 16 个；第 17 个 `Sage-2.0-account-unification` 是 fork 自已下已归档上游 `lillian-maker/Sage-2.0`，父仓已 404）+ 私有 48（`zjgulai` 自有口径，已排除 `yueguz-jojo` 的 2 个私有；全口径私有 50）
 - **按归档**：公开 4（`Lute_AI_Video`、`reverse_engineer_mode`、`codex_research`、`Session_Agent`）+ 私有 1（`AI_Company_Person`）= 5
-- **空壳**：7 个（`brain_model_kg`、`Cursor_skills`、`bi_index_system`、`shopify_analysis`、`audit-content-agent` 仅 LICENSE；`BI_survey`、`PDF-Abstarctor` README-only）
+- **空壳**：7 个（`brain_model_kg`、`Cursor_skills`、`bi_index_system`、`shopify_analysis`、`audit-content-agent` 仅 LICENSE；`BI_survey`、`PDF-Abstarctor` README-only）。口径差：批次 A 基线 `excluded_empty_repo` 5 个只计 `size=0` 空仓（bi_index_system、BI_survey、brain_model_kg、Cursor_skills、shopify_analysis），本表另含 `audit-content-agent`、`PDF-Abstarctor` 2 个非零 size 仓
 - **体积**：公开 10.28 GiB + 私有 3.70 GiB = 13.98 GiB；top8 合计占 64.6%，单体 `orca`（纯 fork）占 23%
 - **最后更新**：2026-12-15 实时 `gh api`（authenticated `zjgulai`）为准
 
@@ -33,13 +35,12 @@ source: ai
 | `sage_workflow` | **Skill 产线 / Sage Store Workflow**（251 技能市场 feed + 线上 Store 产品，实测 health 251 / API health 返回 healthy/phase 4/skills_count 251）| push 2026-12-14T06:30Z，同日 CI success。线上实测 workflow.sagegogo.com/api/health 返回 healthy。 |
 | `Sanbao_Web` | **WorldPilot 旧官网**（389MB 素材包 + 102 位数字员工头像，非代码；09-18 后停）| push 2026-09-18T05:24Z，3 次提交。README 自述「WorldPilot 官网、102 位数字员工头像与 WP Logo 设计资源」。Sage-2.0 README 首行自述「独立中英文官网，承接 WorldPilot 数字员工设计素材」。无 CI、无 Pages 部署。 |
 | `Sage-2.0-account-unification` | **账户统一工作副本**（与上游 `lillian-maker/Sage-2.0` identical, ahead=0/behind=0；父仓已 404）| 最後提交 2026-11-22，仓库 pushed 2026-12-09。README 及源码均未被本地改动；上游现已不可见。 |
-| `SageOS-Evo-Task` | 同上 | 同上 |
 
 ### C2 DSH / DeepSeek Harness 基座与自研发行版
 
 | 仓 | 地位 | 证据 |
 |---|---|---|
-| `dsh-desktop` | **DSH 桌面客户端（零改动上游快照）**（zjgulai fork，ahead=0/behind=933，上游 anyware-labs/dsh-desktop 仍活跃）| 纯 fork，参照物。 |
+| `dsh-desktop` | **DSH 桌面客户端（零改动上游快照）**（zjgulai fork，ahead=0/behind=933，上游 anyware-labs/dsh-desktop 仍活跃）| 纯 fork 参照物（12-15 口径）。12-21 基线按“候选自研分支”将其移出 pure fork 纳入集，但 12 条候选均无确认自研提交（见 baseline §4），该判定待复核。 |
 | `abi_dsh` | **Pilot Harness 发布枢纽**（README + CHANGELOG + Releases，3 个 DMG 下载页，源码不在此）| README 里 op7418 头像/仓库引用属自述材料；08-27 init。 |
 | `magpie-horch` | **DeepSeek Harness 个人发行版**（自研插件+dmg，rebrand 于 2026-08-28）| main 最后代码提交 2026-08-29；pushed_at 2026-10-07 仅来自 dependabot 分支/tag，无 11-12 活动。 |
 | `lute-dsh-platform` | **DSH 对外交付平台**（monorepo：81-Skills 等 25 组卡片、MCP/API/Shopify/得到大脑 19 工具、DMG 打包流水线，交付 `DSH-Desktop-LUTE-<ver>-mac-arm64.dmg`）| 已发到 2.4.1 并有客户安装手册，9 月中旬后停更。last commit 2026-09-16。 |

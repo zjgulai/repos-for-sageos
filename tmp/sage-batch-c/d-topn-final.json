@@ -164,7 +164,7 @@
     "D08-05": "UNRESOLVED — 8 competing ledgers; binding review and cleanroom review differ",
     "D08-06": "UNRESOLVED — StoreRun vs Sanbao append-only ledger",
     "D02-03": "conflicting: plugin_hub vs voc-workbench vs control_plane/Sanbao; no binding entry",
-    "D08-11": "binding v1 only has not_registered public catalog read-only"
+    "D08-11": "UNRESOLVED — binding v1 has CB-FC-007 active/runnable and CB-FC-008 planned/not_registered; review 0 finds no usable binding, review 1 sees CB-FC-007 as primary; write-path Admin GraphQL not mappable"
   },
   "cleanroom_order": [
     "04-sop-release-train",
