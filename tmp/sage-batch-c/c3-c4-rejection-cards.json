@@ -706,7 +706,7 @@
       ],
       "blockers": [
         "全仓证据上限为合成/L2：BL-L2-20261112-01 明确 real_business_acceptance=false、production_ready=false，fixtures/v1 与 T010 manifest 全部 synthetic=true；任何抽取都不得表述为「GEO 能力已生产可用」。",
-        "品牌专属与真实经营数据混在取证与业务资产里：work/intake/T003-momcozy-m5-smart-candidate.json 含真实 ASIN B0FHQJWPTN、SPU009456、M5 Smart 型号事实、飞书 wiki 记录级 locator；work/evidence/T003-momcozy-m5-smart-preflight.json、reseach/Momcozy_GEO_Client_Report_2026-10-10.docx、Momcozy_SEO_to_GEO_Opportunities_2026-10-11.md 为客户交付级数据；lark_daily_report.py 硬编码 momcozy 租户文档落点。抽取时须整体剔除，只保留空值模板与逻辑。",
+        "品牌专属与真实经营数据混在取证与业务资产里：work/intake/T003-momcozy-m5-smart-candidate.json 含真实 ASIN ASIN-SYNTH-EXAMPLE-06、SPU009456、M5 Smart 型号事实、飞书 wiki 记录级 locator；work/evidence/T003-momcozy-m5-smart-preflight.json、reseach/Momcozy_GEO_Client_Report_2026-10-10.docx、Momcozy_SEO_to_GEO_Opportunities_2026-10-11.md 为客户交付级数据；lark_daily_report.py 硬编码 momcozy 租户文档落点。抽取时须整体剔除，只保留空值模板与逻辑。",
         "第三方许可未清：reseach/skill.zip（92 文件，派生自 reseach/yiwei-20-seo-prompts-md 的第三方 20 题 SEO prompt 集）包内无 LICENSE 与上游出处声明，未过 D08-10 准入前不得入库；根 LICENSE 是 Apache-2.0（实测 gh api 确认），仓内自产代码可抽取但须署名与保留 NOTICE。",
         "「106 个测试用例全绿」为 README 自述：本卡遵守只读约束未运行任何仓内代码，仅静态计数 7 个 selftest 的 def test_ 恰为 106 处；抽取前需由开发者实跑并留存输出，否则相关 status 一律降为 self-reported。",
         "关键上游能力在本仓是 HOLD 而非已实现：C-02 授权适配器注册、C-04 原始答案快照、C-06 消费端探针、M-01/M-03 解析、G-04 事实阻断均标注「待开发 / HOLD」，T-001、T-003、T-004 票据仍 open；不得把能力矩阵的行读成 Sage 可用素材。",
@@ -875,7 +875,7 @@
       ],
       "blockers": [
         "license：仓库无 LICENSE（gh api repos/zjgulai/Knowledge-root → license=null）、私有仓，且上游是 FastGPT 4.17 社区版、许可材料在其源码 clone 内（docs/adr/README.md「全局约束」第 4 条）。只允许迁移判据设计与书写规范并重写实现，不得搬运 shell/js 源文件、派生镜像或 patches/accio-theme/build/ 编译产物。",
-        "brand-specific：knowledge.luteos.com / 43.163.92.244 / /opt/knowledge / fastgpt-* 容器名 / 172.20.0.1:18300 / 10.211.0.0/20 / RooT Asset 品牌绿 #009d62 全部硬编码在脚本与文档里，抽取必须参数化重写，不能整段复制。",
+        "brand-specific：knowledge.luteos.com / <REDACTED_PROD_IPV4> / /opt/knowledge / fastgpt-* 容器名 / 172.20.0.1:18300 / 10.211.0.0/20 / RooT Asset 品牌绿 #009d62 全部硬编码在脚本与文档里，抽取必须参数化重写，不能整段复制。",
         "stale-history：验收判据写死运行环境事实，ADR-0010「后果」段自述「判据本身会腐化…否则得到的是脚本说 OK 但实际不通」；上游版本 pin 在 4.17.0，升级需按 patches/README.md:489-497 的重放序列重建。",
         "验收缺口不能被当作已具备能力：RAG 全链路（新建知识库→上传文档→提问）在本仓仍是纯人工、无脚本判据（docs/adr/0010-scripted-acceptance.md「后果」第 2 条），因此不能作为 Sage D06-09 端到端评测已解决的外部证据。",
         "取证面受限：离线包 README.md 是 8.8 KB 截断副本（止于 179 行「隔离性、容器健康与自愈、攻击面、」），全文 21102 B 已改由 gh api contents 读取；本卡全程只读，未 clone、未装依赖、未执行任何脚本，status=verified 仅指文件内容与行号实证，不代表在 Sage 环境复跑通过。",
@@ -1154,7 +1154,7 @@
       "blockers": [
         "个人 likeness：assets/images/portrait-source-reference-stable.png 与 5 张衍生成片为指定单人真实人像，等同于个人身份素材，不可入库或再分发",
         "运行时硬依赖：scripts/fisheye_portrait_pipeline.py:26 DEFAULT_MAGPIE_BIN = /Applications/magpie.app/Contents/MacOS/magpie 且仅走 magpie mcp image 私有 stdio 协议，Sage 无 Magpie 连接器登记，知识文档 §1 整段经验亦只对该客户端成立",
-        "绝对路径泄漏：.claude/workflows/fisheye-portrait-factory.js 内 generate 阶段调用 python3 /Users/pray/project/Pic_ZYT/scripts/... 与 /Users/pray/project/Pic_ZYT/assets/...，是开发者本机路径而非仓库相对路径，任何'抽取'都需要重写",
+        "绝对路径泄漏：.claude/workflows/fisheye-portrait-factory.js 内 generate 阶段调用 python3 <WORKSPACE_ROOT>/Pic_ZYT/scripts/... 与 <WORKSPACE_ROOT>/Pic_ZYT/assets/...，是开发者本机路径而非仓库相对路径，任何'抽取'都需要重写",
         "无 LICENSE（gh api 返回 license: null），再分发需先补授权",
         "单日 2 commit 创建（2026-10-16，created/pushed 同日），无演进历史与回归测试可对齐 Sage 版本化门禁 D05-06 / D03-06"
       ]
@@ -1483,7 +1483,7 @@
         "stale-history / 双版本漂移：本地快照 HEAD=15b286a（2026-08-22，blob:none 部分克隆）落后远端 main（pushed 2026-12-05）约 3.5 个月，缺 31 个 src 模块（agents/*、action_ledger、card_action、feishu_*、intent_slots、query_service、golden_answers、release_journal、release_reconcile、brands 等）→ 本卡证据一律取自远端 main，本地快照不得作引用源。另 PROJECT_STATUS.md 元信息 updated=2026-08-25，其 L2/L3/L4 状态与 permit/双账本闭合数字仅作背景，未据此判 verified。",
         "非基线仓上限：12 项 candidate 均指「仓内有真实可抽取实现」，不认定 Sage 已实现或生产可用；接入需移植 + Sage 侧自测 + 重建用例。",
         "治理半边缺口：config/analytics/reddit-voc-indicator-registry-v1.json 只是版本化注册表，无提案权/冻结权分离、无口径变更审批链，也无同源敞口披露器 → D06-01 与 D07-02 的治理部分必须 Sage 自建，本仓只供 schema 与解析器。",
-        "基础设施暴露：.claude/skills/echo-ops/{SKILL.md,references/incidents.md,scripts/verify_daily_run.py} 含生产主机 43.163.92.244、站点域名、绝对路径与 systemd/launchd units 名，抽取该 skill 前必须重写为占位符；SKILL.md:70 的 16 PASS/2 FIND/1 WARN 是 2026-11-02 基线，不得当作当前生产状态。"
+        "基础设施暴露：.claude/skills/echo-ops/{SKILL.md,references/incidents.md,scripts/verify_daily_run.py} 含生产主机 <REDACTED_PROD_IPV4>、站点域名、绝对路径与 systemd/launchd units 名，抽取该 skill 前必须重写为占位符；SKILL.md:70 的 16 PASS/2 FIND/1 WARN 是 2026-11-02 基线，不得当作当前生产状态。"
       ]
     },
     "verdict": {
@@ -1587,7 +1587,7 @@
         "品牌专属：Momcozy 全球社媒负责人数字分身定位；config/competitor_dictionary.json 竞品名单、agent/momcozy-global-social-agent/COMPETITOR_MAP.md、kb/social/knowledge-system/business-requirements-pool.md 的 41 条真实业务需求与 KPI、OGSM 目标台账与月度对账、工作台/社媒真实经营数字均不可泛化，须脱敏或只留 schema。",
         "PII/密级：ADR-0025 按 L1-L4 打标、私聊正文不落盘但资料指针入 KB；ADR-0102 只读实测 kb_object 5,668 行（L1/L2/L3/L4=50/5433/163/22）含 chat:oc_… 来源与飞书 open_id；kb_scope.PRINCIPAL_OPEN_ID 有硬编码 open_id 兜底。抽取前必须移除真实 IM 正文、open_id、群 ID 与来源台账。",
         "合成/未验证数据：data/processed/social/pr_ability_map.json 190 行中 41 行 case_evidence=无、大量 case_text 标「示例，未实际验证」；skills/deploy-preflight/tests/fixtures/ 为 fixture；capability_registry.json 的 live/not_built 是静态登记（README.md 明示状态以注册表为唯一真源、不写计数），不得当作 Sage 已实测或生产可用。",
-        "部署环境耦合：launchd/*.plist 与 tools/shared/drift_check.py:26 写死 /Users/lute/Project/…、tools/social/analysis/freshness_audit.py:28-29 写死 127.0.0.1:18793 与 social.luteos.com，config/notify_routes.yml 为飞书群白名单；Sage 侧须全部替换，不能直接运行。",
+        "部署环境耦合：launchd/*.plist 与 tools/shared/drift_check.py:26 写死 <WORKSPACE_ROOT>/…、tools/social/analysis/freshness_audit.py:28-29 写死 127.0.0.1:18793 与 social.luteos.com，config/notify_routes.yml 为飞书群白名单；Sage 侧须全部替换，不能直接运行。",
         "本仓无 Sage 内核对应物：未见事件溯源双层状态机、八阶段门禁、3+50 专家目录、双人审核 OIDC、Policy Gate 四态、增量归因与审计重放；相关 capability 只能给规则/形态，不能当实现。",
         "凭据纪律：凭据集中本地配置、不入库（README.md 设计原则）；credential_guard.py 记录过历史里真实明文 app_secret（ADR-0058），取证仅用 gh api 只读 contents，不触碰 data/ 凭据与 git 历史。",
         "取证边界：tools/shared/vendor/manifest.py 是从 Agent_hook 仓 byte-identical vendored 的副本（drift_check.py:50-70 记录冻结/漂移），能力清单格式的原创权在外部仓；config/llm_gates.json 一类路由/凭据配置不入库，llm_client 的路由表只能从代码常量取证，Sage 侧必须自建。"
@@ -2402,7 +2402,7 @@
         "与 Sage 边界冲突：scrapers/base.py:2-10（playwright-stealth + 随机 UA/viewport 绕反爬）与 main_pipeline.py:374-383（DuckDuckGo 被拦后改打 Bing HTML）属非官方源抓取；main_pipeline.py:370-373 _is_official_creator 仅做品牌名子串匹配。若登记必须标为只读不可信源，且不得进入 D08-03 策略门禁的写路径。",
         "台账口径不可信：update_all.py:41,59,62,65,68,80 共 6/15 个 Task 的命令是 print('… placeholder')，而 :96 将其计入 ok、:144 汇总为成功；scrape.yml 实际位于 Brand_Data_Lake/.github/（git tree 根目录无 .github）→ GitHub Actions 永不触发。README 的「一键自动化增量更新体系」属自述。",
         "口径矛盾（stale-history）：质量分 README 徽章/CLAUDE.md:41 = 0.930 vs DATA_DICTIONARY.md:311/319 = 0.686/0.727；DTC 差评规模 README 16,467 vs CLAUDE.md:39 1,691。任何数字结论须回到文件实测，不得引用仓内汇总。",
-        "结构缺陷：同一品牌目录两处并存（根目录 11 个 Brand 目录各 8 个知识文件 + 58.8MB 的根 Momcozy/，与 Brand_Data_Lake/<Brand>/ 下 755-1380 个 SKU 文件），且脚本 ROOT 推导互不一致（action_agent_cx.py:13 parents[1] vs media_analyzer.py:39-40 parents[2]、update_all.py:19 硬编码 /usr/bin/python3、日志含 /Users/lute/… 绝对路径）。抽取须按文件逐个搬，不能整目录迁移。"
+        "结构缺陷：同一品牌目录两处并存（根目录 11 个 Brand 目录各 8 个知识文件 + 58.8MB 的根 Momcozy/，与 Brand_Data_Lake/<Brand>/ 下 755-1380 个 SKU 文件），且脚本 ROOT 推导互不一致（action_agent_cx.py:13 parents[1] vs media_analyzer.py:39-40 parents[2]、update_all.py:19 硬编码 /usr/bin/python3、日志含 <WORKSPACE_ROOT>/… 绝对路径）。抽取须按文件逐个搬，不能整目录迁移。"
       ]
     },
     "verdict": {
@@ -2473,7 +2473,7 @@
       ],
       "blockers": [
         "无 LICENSE/NOTICE/CITATION：仓库根仅 .gitignore/AGENTS.md/README.md/app/assets/docs（本地 find 与 gh api contents 一致），代码、研究文本、图表、案例图片均无授权，抽取在许可层即被阻断",
-        "公开仓库基础设施泄露（须先脱敏再谈任何复用）：远端 AGENTS.md:69 生产服务器 ubuntu@101.34.52.232、:17 SSH key 文件名 ai_video.pem、:47 Let's Encrypt 证书路径、:76 起同机 ai_video_*/voc_superset/voc_bi_pg 容器清单；README 自身禁止公开记录 IP 却未约束 AGENTS.md",
+        "公开仓库基础设施泄露（须先脱敏再谈任何复用）：远端 AGENTS.md:69 生产服务器 ubuntu@<REDACTED_PROD_IPV4>、:17 SSH key 文件名 <REDACTED_SSH_KEY>、:47 Let's Encrypt 证书路径、:76 起同机 ai_video_*/voc_superset/voc_bi_pg 容器清单；README 自身禁止公开记录 IP 却未约束 AGENTS.md",
         "证据不可追溯：docs/motherbaby_ai.agent.final.md 实测 308 个 [^NNNN^] 标记（unique 162、最大编号 1144）、0 条脚注定义、0 个 URL、无参考文献节；7 个 motherbaby_ai_sec0*.md 章节 URL 数全为 0；25 个 md 中仅 dim01/dim03/wide04 带链接（合计 184 处）且为各文件私有编号，无全局 registry",
         "站点数字为页面内 const 硬编码（app/src/pages/Market.tsx:48 frameworks 块及 marketSizeData/dataGridStats），无数据契约与来源绑定，属 mock-only，不得支撑 verified 或进 D06/D09 数据面",
         "品牌专属：docs/info.md:3「品牌调性参考：Momcozy」；五大概念方案（HeartbeatCocoon/DadQuest/SafeBox/WarmMom/FamilyBridge + NurtureLink）与 app/public/cases-*.jpg 第三方品牌图构成商标/背书风险，README 自述不代表合作或商标授权",
@@ -2568,7 +2568,7 @@
       "blockers": [
         "license（硬阻断）：远端 main 全树无 LICENSE / COPYING / NOTICE（实测 tree 无匹配文件），且本地 README.md:204 明确「不能将代码、文档、fixture 或第三方数据推断为已获得开源复制、修改或再分发许可」→ 只能按规格重写或先取得权利人许可，禁止代码/文档逐段搬运。",
         "仓为 private（owner=zjgulai，visibility=private）：Sage 侧引用需单独授权同步，外部贡献者不可复现证据。",
-        "品牌专属 + PII + 真实经营数据：voc_pipeline/artifacts/run-20261029(-v2)/ 与 tools/insight-report/ir_impl/input/ 是真实抓取产物（voc-research-charter.json 含 brand=Momcozy、parent_asin=B0H8LVJ81X、target_child_asin=B0HC2FG4QC、US 市场、2024-01-01~2026-10-29 窗口；canonical-records.jsonl 747KB / occurrences.jsonl 518KB 为 Reddit/Amazon/TikTok 消费者原文），README.md:173 亦自述 RawRecord 保存作者标识/用户名/昵称/正文；calibration/blind-sample.jsonl 同属真实语料。这些数据不得作为 Sage 数据资产抽取，只可抽方法与 schema。",
+        "品牌专属 + PII + 真实经营数据：voc_pipeline/artifacts/run-20261029(-v2)/ 与 tools/insight-report/ir_impl/input/ 是真实抓取产物（voc-research-charter.json 含 brand=Momcozy、parent_asin=ASIN-SYNTH-EXAMPLE-07、target_child_asin=ASIN-SYNTH-EXAMPLE-08、US 市场、2024-01-01~2026-10-29 窗口；canonical-records.jsonl 747KB / occurrences.jsonl 518KB 为 Reddit/Amazon/TikTok 消费者原文），README.md:173 亦自述 RawRecord 保存作者标识/用户名/昵称/正文；calibration/blind-sample.jsonl 同属真实语料。这些数据不得作为 Sage 数据资产抽取，只可抽方法与 schema。",
         "执行网关未强制：tool_catalog/models.py:25-41、:52-57 自证「2026-10-15 侦察证实多数执行接口当前不校验身份」，POST /api/quick-collect、/api/tasks/{id}/run、/api/sources/{id}/enable 无鉴权依赖，匿名调用被当作 demo workspace 业主，ToolAuthorization.enforced 默认 false → 该仓的门禁是「声明+审计」而非强制，不能直接当 Sage D08 门禁基线。",
         "fixture-only 边界：services/workflow_execution/__init__.py:1 自述「Fixture-only workflow execution boundary.」，action_gate / action_authorization / state_machine / shadow / budget 全挂在 fixtures/fixture-{primary,shadow}-v1.json 上，且其 docstring 明确是 fixture slice → 双层状态机、影子对照、动作门禁在真实执行路径未证。",
         "provider live 可用性未证：README.md:52-67 对 GitHub/网页/RSS/TikHub/Apify 标注「本轮未调用」，YouTube/Reddit adapter 仅规划 fixture_replay（provider_call=false），无 live client；TikHub/Apify 直接吃环境级凭据且缺 per-run approval receipt。",
@@ -3752,7 +3752,7 @@
       ],
       "blockers": [
         "品牌专属，参数化前不可抽取：gate_engine.py:31-41 的 TikTok Shop 美区 4 类凭证白名单 + 母婴/吸奶器医疗红线词表、seed.py 与 abi_feishu_agent_kit.py:41+ 的 14 专家名号（Emily/Clone/Vicky/GEO/Radar/守衡…）与 *.luteos.com 站点清单、seed.py:224/229 的 Momcozy Perplexity 5/5 竞品基线，全部绑死 ABI/Momcozy 单品牌。",
-        "真实经营数据不得进 Sage 正式资产：pr_all_in_one_analysis/metrics.json（飞书多维表 tbl* table_id、246/347/23 条记录数、/Users/lute/Project/pr-agent 本地路径）、si_all_in_one_ogsm_analysis/data/schedule.ndjson 1.18MB + content_requests.ndjson 111KB（真实排单/达人/内容明细）、seed.py:952 的 87M/635M CNY 止血造血金额。",
+        "真实经营数据不得进 Sage 正式资产：pr_all_in_one_analysis/metrics.json（飞书多维表 tbl* table_id、246/347/23 条记录数、<WORKSPACE_ROOT>/pr-agent 本地路径）、si_all_in_one_ogsm_analysis/data/schedule.ndjson 1.18MB + content_requests.ndjson 111KB（真实排单/达人/内容明细）、seed.py:952 的 87M/635M CNY 止血造血金额。",
         "PII 与凭据污染，抽取前必须清洗：gate_engine.py:132/167/212 与 models.py:136/184 把真实抽检人/负责人姓名硬编码进 judged_by 与 owner 默认值；automation_suite.py:24 与 deploy/cron-daily-morning.sh 硬编码飞书 spreadsheet token 字面量；docs/memory/memory_cards.csv 首行 source_ref 指向 `.claude/settings.local.json`（本地凭据文件被登记为记忆真源）。",
         "关键数字未取真值：README.md §11 自述「全部基线 B1–B6 与 D 的具体数值尚未取得真实系统数据」「三个前置仍是 0 实现：9 主键 schema 落库、B-12 判定抽检、规则库覆盖」；OGSM 文档状态 draft-for-review。故口径/主键/门禁止损值属设计值，非生产实测，最高只能 candidate。",
         "记忆系统运行态未独立验证：EXECUTION-REPORT.md §1/§3 的 46/46 canonical 卡、Library 10/10、Golden Query Top1≥0.70 10/12、9/9 测试全绿均为该仓自述；本次只读到脚本、CSV、YAML 与报告文本，未连 abi-pmo nmem 空间实测，也未在本环境跑其 unittest。",
@@ -3932,7 +3932,7 @@
         "抓取合规未闭环：comprehensive_collector.py 全文无 robots.txt 或来源策略处理，:37-44 伪装桌面 Chrome UA，限速仅 :686/:714/:869 的 time.sleep；仓内留存第三方站点数据，抽取前需 ToS 评估",
         "无授权：gh api repos/zjgulai/report01 返回 license:null，tree 中无 LICENSE 文件，visibility=private",
         "文档与状态漂移：README.md:3 写 Week 3 待开始，而 04_工具输出/week4_delivery/ 与 commit 6864258 完成 Week 1-4 已存在；README.md:50 的核心报告路径在 HEAD 已迁至 archive/old_data/真实采集数据/",
-        "不可移植：generate_mock_data.py:220 硬编码 /Users/pray/project/Analysis_report/report01/... 绝对路径；无 CI（tree 中无 .github/）、无 packaging（无 pyproject/setup.py），run_all_tests.py 为 subprocess+print 型脚本而非断言测试"
+        "不可移植：generate_mock_data.py:220 硬编码 <WORKSPACE_ROOT>/Analysis_report/report01/... 绝对路径；无 CI（tree 中无 .github/）、无 packaging（无 pyproject/setup.py），run_all_tests.py 为 subprocess+print 型脚本而非断言测试"
       ]
     },
     "verdict": {
@@ -4099,7 +4099,7 @@
         "方法论未经验证：竞品 VOC 采集执行表截止 2026-04-20，但 out_raw_data/ 为空、无 6 个 SQL 结果 CSV、无 40_deliverables/，五看三定洞察计划:538-539 记「审核状态:待讨论确认／执行状态:待启动」",
         "结构与口径漂移：README.md、INDEX.md:50、CLAUDE.md:46 描述的 40_deliverables/、10_research/12～15、data/inner_raw_data/ 在 git 树中不存在；docs/ 与编号目录存在 4 对 blob sha 完全相同的重复副本",
         "唯一代码资产含规避反爬写法（amazon_reviews.py:133-137）与 API 误用缺陷（:318），不具备进入 Sage 准入链的合规与质量前提",
-        "IPMS/ 为另一段咨询（美国拓品）的本地副本，IPMS/CLAUDE.md:49,85 以仓外绝对路径 /Users/pray/project/IPMS/ 引用内部数据，来源不在本仓"
+        "IPMS/ 为另一段咨询（美国拓品）的本地副本，IPMS/CLAUDE.md:49,85 以仓外绝对路径 <WORKSPACE_ROOT>/IPMS/ 引用内部数据，来源不在本仓"
       ]
     },
     "verdict": {

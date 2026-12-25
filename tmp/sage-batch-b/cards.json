@@ -331,7 +331,7 @@
       "head_sha": "cc1b7ea5c61acdfcfe1d18f846d0c27534f0cbbf",
       "verified_against_github": true,
       "local_copy_used": false,
-      "notes": "HEAD 由 GitHub 直连 clone 得到，与底稿 catalog 行 4（head_sha cc1b7ea…、default_branch main、license_spdx MIT、origin=own、非 fork、pushed_at 2026-12-20T13:40:53Z）逐项一致；clone 目录 /Users/pray/project/Github/tmp/sage-batch-b/clones/lillian-maker__voc-workbench 全程只读（仅 git show/log/ls-tree/grep），未触碰本地副本 /Users/pray/project/Sage_hub/VOC_Workbench/voc-workbench。blobless 首次 fetch 后按 vendor/README.md 同法用 http.version=HTTP/1.1 一次重试即成功，无 TLS 失败残留。默认分支共 50 commits，作者分布 LL 47 / pray.chow 2 / Pray.Chow 1；仓库总大小 9389KB，检出 868 文件/28MB。"
+      "notes": "HEAD 由 GitHub 直连 clone 得到，与底稿 catalog 行 4（head_sha cc1b7ea…、default_branch main、license_spdx MIT、origin=own、非 fork、pushed_at 2026-12-20T13:40:53Z）逐项一致；clone 目录 <WORKSPACE_ROOT>/Github/tmp/sage-batch-b/clones/lillian-maker__voc-workbench 全程只读（仅 git show/log/ls-tree/grep），未触碰本地副本 <WORKSPACE_ROOT>/Sage_hub/VOC_Workbench/voc-workbench。blobless 首次 fetch 后按 vendor/README.md 同法用 http.version=HTTP/1.1 一次重试即成功，无 TLS 失败残留。默认分支共 50 commits，作者分布 LL 47 / pray.chow 2 / Pray.Chow 1；仓库总大小 9389KB，检出 868 文件/28MB。"
     },
     "fork_delta": {
       "applicable": false,
@@ -359,7 +359,7 @@
     "risks": [
       {
         "code": "LICENSE_CONFLICT",
-        "evidence": "根 LICENSE:1-6 以 MIT 覆盖整个工作树，但 vendor/ 内 4 个来源仓（ai-nlp-voc 354 文件、Reddit_VOC 137、VOC 28、React 站点 28）无许可正文，且底稿 catalog（/Users/pray/project/Github/docs/knowledge/sage-ecosystem-repo-baseline-catalog-stable.json summary.no_license）把这三个仓列为无许可；MIT 与 Apache-2.0 混用于同一树（vendor/lute_voc_insight_center/LICENSE）而无分区声明。仓内 docs/engineering/ZJ_验收合同修复与联调确认回执.md:§1.4 明确记载「暂不变动可见性、后续清理 vendor/ai-nlp-voc」——属已知未决。",
+        "evidence": "根 LICENSE:1-6 以 MIT 覆盖整个工作树，但 vendor/ 内 4 个来源仓（ai-nlp-voc 354 文件、Reddit_VOC 137、VOC 28、React 站点 28）无许可正文，且底稿 catalog（<WORKSPACE_ROOT>/Github/docs/knowledge/sage-ecosystem-repo-baseline-catalog-stable.json summary.no_license）把这三个仓列为无许可；MIT 与 Apache-2.0 混用于同一树（vendor/lute_voc_insight_center/LICENSE）而无分区声明。仓内 docs/engineering/ZJ_验收合同修复与联调确认回执.md:§1.4 明确记载「暂不变动可见性、后续清理 vendor/ai-nlp-voc」——属已知未决。",
         "mitigation": "抽取范围硬排除 vendor/；向 owner 索取「lillian-maker = zjgulai = LL」同一主体的书面授权，作为 MIT 授予有效性与 vendor/ 复制授权的双重凭证；在 Sage 侧资产卡把 source_revision 记为 cc1b7ea 并将许可态标 partial（root MIT / vendor unlicensed），未闭合前不得进六联单第 1 联放行。"
       },
       {
@@ -369,8 +369,8 @@
       },
       {
         "code": "PII_UNSTRIPPED",
-        "evidence": "维护者本机标识未脱敏：docs/VOC工作台重做方案_v0.1.md:28-31（/Users/ll/Documents/Sage/…、readonly-clones 路径 + 上游 HEAD 33ebaf5/d39c925）、:745（PRD T8 行同名路径）、backend/tests/test_analytics_api.py:11 注释；外部真实对接人实名出现在 docs/engineering/ZJ_验收合同修复与联调确认回执.md 标题/正文（公开可访问）；vendor/ai-nlp-voc/docs/workflows/workflow-tikhub-voc-collection-plan.md:145-146 公开竞品监控目标（r/momcozyofficial、u/elvie_pump）。对照 vendor/README.md §安全扫描表所声称的 vendor 侧处置基本成立（本机用户名 12 处已 REDACTED、被拦截的 Skill-VOC-Social-Media-Collection-Playbook.md 确不在树内、邮箱残留仅 vendor/lute…/viz_opportunity.json 客服域名），即脱敏纪律只覆盖 vendor 未覆盖本仓 docs/tests。",
-        "mitigation": "对外发布/复制前先机械断言 grep -c '/Users/' 与实名命中为 0（可复用本仓 pii.assert_zero_pii 思路）；仅抽取 backend/frontend 代码，docs 一律作为语义参照重写；ZJ 沟通内容不入 Sage 资产正文。"
+        "evidence": "维护者本机标识未脱敏：docs/VOC工作台重做方案_v0.1.md:28-31（<WORKSPACE_ROOT>/Documents/Sage/…、readonly-clones 路径 + 上游 HEAD 33ebaf5/d39c925）、:745（PRD T8 行同名路径）、backend/tests/test_analytics_api.py:11 注释；外部真实对接人实名出现在 docs/engineering/ZJ_验收合同修复与联调确认回执.md 标题/正文（公开可访问）；vendor/ai-nlp-voc/docs/workflows/workflow-tikhub-voc-collection-plan.md:145-146 公开竞品监控目标（r/momcozyofficial、u/elvie_pump）。对照 vendor/README.md §安全扫描表所声称的 vendor 侧处置基本成立（本机用户名 12 处已 REDACTED、被拦截的 Skill-VOC-Social-Media-Collection-Playbook.md 确不在树内、邮箱残留仅 vendor/lute…/viz_opportunity.json 客服域名），即脱敏纪律只覆盖 vendor 未覆盖本仓 docs/tests。",
+        "mitigation": "对外发布/复制前先机械断言 grep -c '<WORKSPACE_ROOT>/' 与实名命中为 0（可复用本仓 pii.assert_zero_pii 思路）；仅抽取 backend/frontend 代码，docs 一律作为语义参照重写；ZJ 沟通内容不入 Sage 资产正文。"
       },
       {
         "code": "BRAND_BOUND",
@@ -402,16 +402,16 @@
     },
     "method": {
       "commands": [
-        "git clone --filter=blob:none --no-checkout https://github.com/lillian-maker/voc-workbench.git /Users/pray/project/Github/tmp/sage-batch-b/clones/lillian-maker__voc-workbench",
+        "git clone --filter=blob:none --no-checkout https://github.com/lillian-maker/voc-workbench.git <WORKSPACE_ROOT>/Github/tmp/sage-batch-b/clones/lillian-maker__voc-workbench",
         "git -C … rev-parse HEAD → cc1b7ea5c61acdfcfe1d18f846d0c27534f0cbbf；git branch -r → origin/main + origin/fix/p0-contract-gate-hardening",
         "git -C … rev-list --left-right --count origin/main...origin/fix/p0-contract-gate-hardening → 8 0；git merge-base --is-ancestor origin/fix/p0-contract-gate-hardening origin/main → 0（已合并）",
         "git -C … log --format='%an <%ae>' origin/main | sort | uniq -c → LL 47 / pray.chow 2 / Pray.Chow 1；git show 0430b5b（add MIT license）；git show -s b83105e（Merge PR #22 from zjgulai/…，Co-authored-by: factory-droid[bot]）",
         "python3 -I（读 catalog.json 取 108 能力 ID 与 domains、读底稿 catalog rows[4]、读 first-batch/voc 两份底稿与两份标准文档）",
         "git -C … -c http.version=HTTP/1.1 fetch --refetch origin '+refs/heads/*:refs/remotes/origin/*'（首次 blobless 懒取遇 Recv failure 后取消 partialclonefilter 重取，第 1 次重试成功）",
-        "git -C … archive origin/main | tar -x -C /Users/pray/project/Github/tmp/sage-batch-b/extracts/lillian-maker__voc-workbench → 868 文件 / 28MB（只读扫描，未执行仓内任何代码）",
+        "git -C … archive origin/main | tar -x -C <WORKSPACE_ROOT>/Github/tmp/sage-batch-b/extracts/lillian-maker__voc-workbench → 868 文件 / 28MB（只读扫描，未执行仓内任何代码）",
         "git -C … ls-tree -r --name-only origin/main；git -C … grep -n <pat> origin/main -- backend …；对大文件用 git -C … show origin/main:<path> | sed -n 'a,bp'",
         "grep -rin momcozy（2664 命中/238 文件）；grep -rE 邮箱/IPv4/u/ 用户名/绝对路径/token 赋值；grep -rhoE '^(import|from) [a-z]' backend（依赖面）；python3 -I 解析 frontend/package.json；find -name 'NOTICE*' / '*receipt*' / '*.sagepack' / 'SKILL.md' / '*Playbook*'",
-        "全程未写仓库、未 build/test/install、未修改 /Users/pray/project/Sage_hub/VOC_Workbench/voc-workbench；产出目录仅 tmp/sage-batch-b/clones 与 tmp/sage-batch-b/extracts"
+        "全程未写仓库、未 build/test/install、未修改 <WORKSPACE_ROOT>/Sage_hub/VOC_Workbench/voc-workbench；产出目录仅 tmp/sage-batch-b/clones 与 tmp/sage-batch-b/extracts"
       ],
       "unread_paths": [
         "backend/api/server.py（141KB）—— 仅读 :1-175、:955-1075、:1697-1729 与路由/常量 grep 定位，其余约 2600 行 REST 端点体未逐行读",
@@ -623,7 +623,7 @@
           "ahead_of_upstream_default": 12,
           "commit_count": 12,
           "unique_files": 61,
-          "authorship": "zjgulai <zhoujianaaa123@gmail.com> (fork owner; all 12 commits author=committer)",
+          "authorship": "zjgulai <<REDACTED_EMAIL>> (fork owner; all 12 commits author=committer)",
           "upstreamed": false,
           "evidence": "rev-list upstream/master..origin/lute-v2.0.5 = 12; git cherry = 12 x \"+\"; shortstat 61 files +349/-247; tip 4e23031e reachable only in fork refs; no upstream/main ancestor"
         }
@@ -995,7 +995,7 @@
       "unique_commits": [
         {
           "ahead_of_upstream_default": 106,
-          "authorship": "100% fork owner: 92 commits pray.chow + 14 Pray.Chow, both <zhoujianaaa123@gmail.com> (QQ). No upstream-author commits in the ahead set.",
+          "authorship": "100% fork owner: 92 commits pray.chow + 14 Pray.Chow, both <<REDACTED_EMAIL>> (QQ). No upstream-author commits in the ahead set.",
           "branch": "main (fork default, = origin/HEAD)",
           "commit_count": 106,
           "evidence": "git rev-list --count upstream/main..origin/main = 106 (behind 23, merge-base bb773ffa). git cherry upstream/main origin/main returned 92 '+' and ZERO '-', so no patch-equivalent exists on upstream default. Diff scope: 870 files changed, 368 added, 210 test files added or modified.",
@@ -1019,7 +1019,7 @@
         },
         {
           "ahead_of_upstream_default": 142,
-          "authorship": "pray.chow <zhoujianaaa123@gmail.com> on all 36 commits beyond origin/main.",
+          "authorship": "pray.chow <<REDACTED_EMAIL>> on all 36 commits beyond origin/main.",
           "branch": "codex/flowise-main-convergence-20260810",
           "commit_count": 36,
           "evidence": "rev-list --count upstream/main..origin/codex/flowise-main-convergence-20260810 = 142; rev-list --count origin/main..same = 36. Confirmed live on GitHub by git ls-remote (e1d4d1af) and by being the newest committerdate (2026-08-11) across all 877 origin refs. This is the real fork tip; the catalog baseline head 96f6ae4 (2026-08-04) understates it by 36 commits and 63 files.",
@@ -1091,7 +1091,7 @@
     },
     "method": {
       "commands": [
-        "git clone --filter=blob:none --no-checkout https://github.com/zjgulai/Flowise.git /Users/pray/project/Github/tmp/sage-batch-b/clones/zjgulai__Flowise",
+        "git clone --filter=blob:none --no-checkout https://github.com/zjgulai/Flowise.git <WORKSPACE_ROOT>/Github/tmp/sage-batch-b/clones/zjgulai__Flowise",
         "git -C <clone> remote add upstream https://github.com/FlowiseAI/Flowise.git",
         "git -C <clone> fetch --filter=blob:none origin '+refs/heads/*:refs/remotes/origin/*'",
         "git -C <clone> fetch --filter=blob:none upstream '+refs/heads/*:refs/remotes/upstream/*'",
@@ -1112,7 +1112,7 @@
         "git -C <clone> diff --name-status origin/main...origin/codex/flowise-main-convergence-20260810",
         "git -C <clone> ls-tree -r -l origin/main -- scripts/ docs/ .kiro/ packages/server/src/services/component-metadata-localization/",
         "git -C <clone> grep -nIE 'lute-tlz-dddd|flowise\\.[a-z0-9-]+\\.(top|cn|com|net)' origin/main -- docs/* scripts/* .kiro/* .github/* AGENTS.md docker-compose.prod.yml .env.production.template",
-        "git -C <clone> grep -nIE '/Users/[a-z]+/|/home/[a-z]+/' origin/main -- docs/* .kiro/* scripts/* .github/*",
+        "git -C <clone> grep -nIE '<WORKSPACE_ROOT>/|<WORKSPACE_ROOT>/' origin/main -- docs/* .kiro/* scripts/* .github/*",
         "git -C <clone> grep -nIE '\\bB0[A-Z0-9]{8}\\b' origin/main -- docs/* .kiro/* scripts/*  # ASIN scan, zero hits",
         "git -C <clone> grep -nIE '(sk-|ghp_|xox[baprs]-|AKIA|BEGIN [A-Z ]*PRIVATE KEY)' origin/main -- <fork-unique files>  # zero hits",
         "git -C <clone> show origin/main:LICENSE.md",
@@ -1139,12 +1139,12 @@
         "curl -s https://api.github.com/repos/FlowiseAI/Flowise  # archived=true, pushed_at 2026-08-13",
         "curl -s https://api.github.com/repos/zjgulai/Flowise  # fork=true, parent FlowiseAI/Flowise, archived=false, license NOASSERTION",
         "curl -s https://api.github.com/repos/zjgulai/Flowise/branches/main",
-        "jq '.domains, .capabilities[] | select(.domain==...)' /Users/pray/project/Github/tmp/sage-distill-build/catalog.json  # 108 IDs, D01-D10",
-        "jq '.rows[] | select(.repo==\"zjgulai/Flowise\")' /Users/pray/project/Github/docs/knowledge/sage-ecosystem-repo-baseline-catalog-stable.json",
-        "Read /Users/pray/project/Sage_hub/Sage-Native-soul/docs/api/sage-standard-six-type-access-and-acceptance-stable.md",
-        "Read /Users/pray/project/Sage_hub/Sage-Native-soul/drafts/analysis/analysis-first-batch-source-fit-report-draft-20261220.md",
+        "jq '.domains, .capabilities[] | select(.domain==...)' <WORKSPACE_ROOT>/Github/tmp/sage-distill-build/catalog.json  # 108 IDs, D01-D10",
+        "jq '.rows[] | select(.repo==\"zjgulai/Flowise\")' <WORKSPACE_ROOT>/Github/docs/knowledge/sage-ecosystem-repo-baseline-catalog-stable.json",
+        "Read <WORKSPACE_ROOT>/Sage_hub/Sage-Native-soul/docs/api/sage-standard-six-type-access-and-acceptance-stable.md",
+        "Read <WORKSPACE_ROOT>/Sage_hub/Sage-Native-soul/drafts/analysis/analysis-first-batch-source-fit-report-draft-20261220.md",
         "grep -nE 'BVS-0[1-9]|CVS-0[1-4]' + sed -n '228,246p' on sage-prd-modules-and-nodes-spec-stable.md",
-        "sed -n '1,80p' /Users/pray/project/Github/repos/Flowise/FORK_NOTES.md  # read-only; local copy not mutated"
+        "sed -n '1,80p' <WORKSPACE_ROOT>/Github/repos/Flowise/FORK_NOTES.md  # read-only; local copy not mutated"
       ],
       "unread_paths": [
         "packages/ui/** — 314 of 870 changed files (the zh-CN localization sweep plus AboutDialog.jsx); only AboutDialog.jsx and the copy-baseline gate were opened, the rest of the UI diff was listed but not read",
@@ -1162,7 +1162,7 @@
         "The 14 additional codex/flowise-* release branches with ahead(origin/main)=0 — compared by commit count and authorship only, not diffed file by file"
       ],
       "unresolved": [
-        "Commercial authorization for the 74 enterprise-zone changes rests only on /Users/pray/project/Github/repos/Flowise/FORK_NOTES.md, which is UNTRACKED in the local copy and present on ZERO branch of origin (verified by cat-file across all 877 refs). Its own text disclaims verification of legal entity, term, host count and distribution scope. Gate 1 cannot close for that zone until the contract is produced or its absence confirmed.",
+        "Commercial authorization for the 74 enterprise-zone changes rests only on <WORKSPACE_ROOT>/Github/repos/Flowise/FORK_NOTES.md, which is UNTRACKED in the local copy and present on ZERO branch of origin (verified by cat-file across all 877 refs). Its own text disclaims verification of legal entity, term, host count and distribution scope. Gate 1 cannot close for that zone until the contract is produced or its absence confirmed.",
         "Whether the 36 unmerged commits on codex/flowise-main-convergence-20260810 were left unmerged because a gate failed or simply because work stopped is not determinable from the git graph; no PR discussion was read.",
         "docs/audits/flowise-production-adversarial-audit-20260710.md records live read-only probes against a real production host. Whether that host is still live and whether the probes were authorized in writing cannot be verified from the repository.",
         "The task fact baseline gives self_default_commits 100 while the authoritative measurement is 106; the 6-commit discrepancy (likely merge-commit accounting) was not reconciled. 106 is the figure to record.",
@@ -1181,8 +1181,8 @@
       },
       {
         "code": "SECURITY_SENSITIVE",
-        "evidence": "The public repository commits a live production endpoint, its sibling products and its secret-storage location. .github/workflows/production-readonly-monitor.yml:22 hard-codes 'bash scripts/verify-production-edge.sh https://flowise.lute-tlz-dddd.top' and :26 'host=flowise.lute-tlz-dddd.top' inside a cron '17 */6 * * *' scheduled workflow on a public repo. AGENTS.md:22 states 'The production app is https://flowise.lute-tlz-dddd.top/' and names the running image digest sha256:3c66e08b50562ab856328d669b611d000ccee6c9467f1560b7b8b4ba0b86fad9. docs/ops/flowise-production-hardening-runbook-20260710.md:60 reveals a shared multi-product reverse proxy including https://video.lute-tlz-dddd.top/health, and :39 documents that the production encryption.key exists at /home/node/.flowise rather than on the mounted persistent volume. docs/audits/flowise-production-adversarial-audit-20260710.md:69 records a live 500 from GET /api/v1/auth/resolve leaking the internal expression 'Cannot read properties of undefined (reading isOrganizationAdmin)'. .env.production.template sets FLOWISE_PROXY_NETWORK=lighthouse_ai_video_net, disclosing an internal Docker network name.",
-        "mitigation": "Before any ingest, run a redaction pass over the extracted set with a mechanical zero-hit assertion: grep -cE 'lute-tlz-dddd|lighthouse_ai_video_net|/home/node/\\.flowise|sha256:3c66e08b' must equal 0. Replace the host with a placeholder, drop the image digest and the encryption-key path, keep only the procedure text. Separately advise the owner that a scheduled probe against a named production origin combined with a published key location and a disclosed 500-level stack detail is a live-target roadmap regardless of Sage intake."
+        "evidence": "The public repository commits a live production endpoint, its sibling products and its secret-storage location. .github/workflows/production-readonly-monitor.yml:22 hard-codes 'bash scripts/verify-production-edge.sh https://flowise.lute-tlz-dddd.top' and :26 'host=flowise.lute-tlz-dddd.top' inside a cron '17 */6 * * *' scheduled workflow on a public repo. AGENTS.md:22 states 'The production app is https://flowise.lute-tlz-dddd.top/' and names the running image digest sha256:3c66e08b50562ab856328d669b611d000ccee6c9467f1560b7b8b4ba0b86fad9. docs/ops/flowise-production-hardening-runbook-20260710.md:60 reveals a shared multi-product reverse proxy including https://video.lute-tlz-dddd.top/health, and :39 documents that the production encryption.key exists at <WORKSPACE_ROOT>/.flowise rather than on the mounted persistent volume. docs/audits/flowise-production-adversarial-audit-20260710.md:69 records a live 500 from GET /api/v1/auth/resolve leaking the internal expression 'Cannot read properties of undefined (reading isOrganizationAdmin)'. .env.production.template sets FLOWISE_PROXY_NETWORK=lighthouse_ai_video_net, disclosing an internal Docker network name.",
+        "mitigation": "Before any ingest, run a redaction pass over the extracted set with a mechanical zero-hit assertion: grep -cE 'lute-tlz-dddd|lighthouse_ai_video_net|<WORKSPACE_ROOT>/\\.flowise|sha256:3c66e08b' must equal 0. Replace the host with a placeholder, drop the image digest and the encryption-key path, keep only the procedure text. Separately advise the owner that a scheduled probe against a named production origin combined with a published key location and a disclosed 500-level stack detail is a live-target roadmap regardless of Sage intake."
       },
       {
         "code": "BRAND_BOUND",
@@ -1191,8 +1191,8 @@
       },
       {
         "code": "PII_UNSTRIPPED",
-        "evidence": "Operator home-directory absolute paths appear in committed files of a public repository: .kiro/plan/findings.md:31 ('/Users/pray/project/FlowAgentic/flowise-g1-zh'), .kiro/plan/progress.md:12 ('/Users/pray/.agents/skills/planning-with-files/assets/scripts/bootstrap.sh'), :146 and :195 (worktree paths), :231; docs/audits/flowise-production-adversarial-audit-20260710.md:62 ('首次审计工作目录 /Users/pray/project/FlowAgentic 不是 git repo'); docs/superpowers/plans/2026-07-12-flowise-release-foundation.md:23 ('Work only in /Users/pray/project/FlowAgentic/flowise'); docs/superpowers/plans/2026-07-16-flowise-session-revocation-failure-propagation.md:102 ('PATH=/Users/pray/.nvm/versions/node/v24.18.0/bin:$PATH'). Personal author address zhoujianaaa123@gmail.com appears on all 142 ahead commits. Counter-evidence worth recording: the secret-literal scan returned zero hits for sk-, ghp_, xox*, AKIA and PRIVATE KEY across fork-unique paths, and .env.production.template contains only placeholders such as REPLACE_WITH_STRONG_POSTGRES_PASSWORD.",
-        "mitigation": "Strip host paths to a portable placeholder and drop operator-specific skill-cache paths during extraction. Gate 2 lists 本机宿主绝对路径 as a rejection criterion, so a zero-hit assertion on '/Users/' and '/home/' is a precondition of ingest rather than post-hoc cleanup. Author emails stay in git metadata and need not travel with extracted files, but any pasted evidence line must be scrubbed."
+        "evidence": "Operator home-directory absolute paths appear in committed files of a public repository: .kiro/plan/findings.md:31 ('<WORKSPACE_ROOT>/FlowAgentic/flowise-g1-zh'), .kiro/plan/progress.md:12 ('<WORKSPACE_ROOT>/.agents/skills/planning-with-files/assets/scripts/bootstrap.sh'), :146 and :195 (worktree paths), :231; docs/audits/flowise-production-adversarial-audit-20260710.md:62 ('首次审计工作目录 <WORKSPACE_ROOT>/FlowAgentic 不是 git repo'); docs/superpowers/plans/2026-07-12-flowise-release-foundation.md:23 ('Work only in <WORKSPACE_ROOT>/FlowAgentic/flowise'); docs/superpowers/plans/2026-07-16-flowise-session-revocation-failure-propagation.md:102 ('PATH=<WORKSPACE_ROOT>/.nvm/versions/node/v24.18.0/bin:$PATH'). Personal author address <REDACTED_EMAIL> appears on all 142 ahead commits. Counter-evidence worth recording: the secret-literal scan returned zero hits for sk-, ghp_, xox*, AKIA and PRIVATE KEY across fork-unique paths, and .env.production.template contains only placeholders such as REPLACE_WITH_STRONG_POSTGRES_PASSWORD.",
+        "mitigation": "Strip host paths to a portable placeholder and drop operator-specific skill-cache paths during extraction. Gate 2 lists 本机宿主绝对路径 as a rejection criterion, so a zero-hit assertion on '<WORKSPACE_ROOT>/' and '<WORKSPACE_ROOT>/' is a precondition of ingest rather than post-hoc cleanup. Author emails stay in git metadata and need not travel with extracted files, but any pasted evidence line must be scrubbed."
       },
       {
         "code": "THIRD_PARTY_LICENSE",
@@ -1214,13 +1214,13 @@
       "default_branch": "main",
       "head_sha": "96f6ae464f7f4757883a5ba6bec26ca951b4da4d",
       "local_copy_used": true,
-      "notes": "Default-branch HEAD confirmed independently twice against GitHub: git ls-remote --symref resolves refs/heads/main to 96f6ae464f7f4757883a5ba6bec26ca951b4da4d, an exact match to the fact baseline, and the REST API returns the same sha authored by Pray.Chow, committed 2026-08-04T10:25:56Z. The pre-existing local copy at /Users/pray/project/Github/repos/Flowise was used read-only for exactly one file that exists on no branch (FORK_NOTES.md, verified untracked via git ls-files --error-unmatch and absent from all 877 origin refs); it was not written, checked out, built, cleaned or otherwise mutated. All source inspection was performed from the fresh blobless no-checkout clone at /Users/pray/project/Github/tmp/sage-batch-b/clones/zjgulai__Flowise. CORRECTION for the catalog: 96f6ae46 is NOT the newest fork state. origin/codex/flowise-main-convergence-20260810 = e1d4d1af0418ff4ff252c51d4b3fdc735706362d carries 36 additional commits and 63 files (including the entire scripts/contracts/ evidence-receipt suite) dated 2026-08-10 and 2026-08-11, verified live on GitHub by ls-remote. Record source_revision as e1d4d1af and treat 96f6ae46 as a superseded default-branch snapshot. Upstream default is main at 9291856d1ea4a4ceea9f8fef8ce14f4f6c81e8eb and the upstream repository is archived.",
+      "notes": "Default-branch HEAD confirmed independently twice against GitHub: git ls-remote --symref resolves refs/heads/main to 96f6ae464f7f4757883a5ba6bec26ca951b4da4d, an exact match to the fact baseline, and the REST API returns the same sha authored by Pray.Chow, committed 2026-08-04T10:25:56Z. The pre-existing local copy at <WORKSPACE_ROOT>/Github/repos/Flowise was used read-only for exactly one file that exists on no branch (FORK_NOTES.md, verified untracked via git ls-files --error-unmatch and absent from all 877 origin refs); it was not written, checked out, built, cleaned or otherwise mutated. All source inspection was performed from the fresh blobless no-checkout clone at <WORKSPACE_ROOT>/Github/tmp/sage-batch-b/clones/zjgulai__Flowise. CORRECTION for the catalog: 96f6ae46 is NOT the newest fork state. origin/codex/flowise-main-convergence-20260810 = e1d4d1af0418ff4ff252c51d4b3fdc735706362d carries 36 additional commits and 63 files (including the entire scripts/contracts/ evidence-receipt suite) dated 2026-08-10 and 2026-08-11, verified live on GitHub by ls-remote. Record source_revision as e1d4d1af and treat 96f6ae46 as a superseded default-branch snapshot. Upstream default is main at 9291856d1ea4a4ceea9f8fef8ce14f4f6c81e8eb and the upstream repository is archived.",
       "verified_against_github": true
     },
     "status": "partial",
     "verdict": {
       "contribution": "contribute",
-      "next_action": "Carve an Apache-2.0-only extract manifest pinned at e1d4d1af0418ff4ff252c51d4b3fdc735706362d covering scripts/contracts/**, scripts/{release-manifest,release-baseline,deployment-bundle}.mjs and their .test.mjs siblings, the six scripts/verify-*.sh gates, scripts/metadata-i18n/**, packages/components/nodes/documentloaders/webScraperSecurity.ts and packages/components/nodes/tools/MCP/core.ts. Run the redaction gate over exactly that set with a zero-hit assertion on lute-tlz-dddd, /Users/, /home/node/.flowise, lighthouse_ai_video_net and sha256:3c66e08b before anything is copied into a Sage draft, and exclude all 74 files matching packages/server/src/enterprise/** or src/IdentityManager.ts, re-issuing their value as pattern cards derived from the Apache-licensed specs. In parallel, correct the batch-A catalog for this repo: set the fork tip to e1d4d1af rather than 96f6ae46, and remove bugfix/Auth-Bypass and bugfix/Custom-MCP-Security-Check from the self-work candidate list because they are upstream-authored mirrors.",
+      "next_action": "Carve an Apache-2.0-only extract manifest pinned at e1d4d1af0418ff4ff252c51d4b3fdc735706362d covering scripts/contracts/**, scripts/{release-manifest,release-baseline,deployment-bundle}.mjs and their .test.mjs siblings, the six scripts/verify-*.sh gates, scripts/metadata-i18n/**, packages/components/nodes/documentloaders/webScraperSecurity.ts and packages/components/nodes/tools/MCP/core.ts. Run the redaction gate over exactly that set with a zero-hit assertion on lute-tlz-dddd, <WORKSPACE_ROOT>/, <WORKSPACE_ROOT>/.flowise, lighthouse_ai_video_net and sha256:3c66e08b before anything is copied into a Sage draft, and exclude all 74 files matching packages/server/src/enterprise/** or src/IdentityManager.ts, re-issuing their value as pattern cards derived from the Apache-licensed specs. In parallel, correct the batch-A catalog for this repo: set the fork tip to e1d4d1af rather than 96f6ae46, and remove bugfix/Auth-Bypass and bugfix/Custom-MCP-Security-Check from the self-work candidate list because they are upstream-authored mirrors.",
       "priority": "P1",
       "rationale": "This is the first repository in the programme with a defensible fork_delta: 106 commits ahead of upstream/main authored entirely by the fork owner, a further 36 on an unmerged but live branch, and git cherry returning zero patch-equivalents in upstream default, so none of it is upstreamed-only and none is mirror noise. Engineering quality clears the evidence discipline batch-A failed on — 210 added test files, canonical-JSON digest anchoring, closed enums with additionalProperties:false, fail-closed-on-missing-input as an explicit rule, and hostile-archive bounds. The reusable core is also license-reachable, since scripts/, docs/, packages/components, packages/ui and packages/agentflow all sit outside the commercial carve-out. It is held at P1 rather than P0 for two specific reasons. First, the single highest-value asset, the scripts/contracts/ evidence-receipt suite, lives on a branch that was never merged or released, and the repository has been dormant roughly 4.3 months while upstream is archived, so there is no maintenance stream to inherit. Second, the batch-A governing discipline is 缺版本不放行, and this repository cannot be pinned as a whole: 74 files are commercially owned, including the tenant-isolation and auth-hardening work most directly applicable to the isolation capabilities, and the only commercial-authorization record is an untracked local note that itself disclaims verification. Against that, the convergence ledger's six-disposition rule and non-inherited-evidence principle are documentation-grade matches to the audit-replay and tamper-guard capabilities and warrant ingestion as method cards with the code zone quarantined. Status is partial because roughly 700 of the 870 changed files — the packages/ui and packages/agentflow localization sweeps, the two 380KB and 440KB release scripts, and the bulk of .kiro/plan — were enumerated and cross-referenced but not read end to end; those gaps are itemised in unread_paths instead of being silently omitted.",
       "scope": "Apache-2.0 zone only, pinned at e1d4d1af0418ff4ff252c51d4b3fdc735706362d. In scope: scripts/contracts/** as an implementable tool service (schemas, canonical-JSON validator, fixture sets and tests); scripts/{release-manifest,release-baseline,deployment-bundle}.mjs plus their .test.mjs siblings and the six scripts/verify-*.sh gates as a reproducible-release workflow; scripts/metadata-i18n/** as an implementable validation pipeline with a re-authored catalog; packages/components/nodes/documentloaders/webScraperSecurity.ts and packages/components/nodes/tools/MCP/core.ts as an extractable connector security module; docs/audits/flowise-main-convergence-ledger-20260810.md and docs/runbooks/** as method-only knowledge. Excluded: all 74 files under packages/server/src/enterprise/** and src/IdentityManager.ts, plus the upstream-authored branches bugfix/Auth-Bypass, bugfix/Custom-MCP-Security-Check, fix/flowise-394, fix/flowise-555, fix/flowise-627 and feature/openai-function."
@@ -1524,7 +1524,7 @@
             "domains/ad_performance_attribution/domain.yaml",
             "web/src/kernel/canonicalHash.ts"
           ],
-          "authorship": "11/11 提交全部为 pray.chow <zhoujianaaa123@gmail.com>（GitHub login zjgulai），无第二作者；c5a729b Initial commit(2026-12-18) → 92a4293(2026-12-20)",
+          "authorship": "11/11 提交全部为 pray.chow <<REDACTED_EMAIL>>（GitHub login zjgulai），无第二作者；c5a729b Initial commit(2026-12-18) → 92a4293(2026-12-20)",
           "upstreamed": true,
           "evidence": "gh api repos/zjgulai/lightweight_ontology → fork:false, private:false, license:MIT, default_branch:main；git ls-remote 与 clone 后 origin 仅 main 一个分支（for-each-ref refs/remotes/origin 只有 origin 与 origin/main，同为 92a4293），无候选自研分支；本地仓 HEAD 与 origin/main 同 SHA，工作区仅 1 个未跟踪文件（docs/workflows/ad-ontology-business-plan.md）未入库；baseline catalog row origin=\"own\", prior_card=false, delta=\"new\", fork_ahead_default=0"
         }
@@ -1539,15 +1539,15 @@
     },
     "method": {
       "commands": [
-        "git clone --filter=blob:none --no-checkout https://github.com/zjgulai/lightweight_ontology.git /Users/pray/project/Github/tmp/sage-batch-b/clones/zjgulai__lightweight_ontology",
-        "git -C /Users/pray/project/Github/tmp/sage-batch-b/clones/zjgulai__lightweight_ontology fetch --filter=blob:none origin '+refs/heads/*:refs/remotes/origin/*'",
+        "git clone --filter=blob:none --no-checkout https://github.com/zjgulai/lightweight_ontology.git <WORKSPACE_ROOT>/Github/tmp/sage-batch-b/clones/zjgulai__lightweight_ontology",
+        "git -C <WORKSPACE_ROOT>/Github/tmp/sage-batch-b/clones/zjgulai__lightweight_ontology fetch --filter=blob:none origin '+refs/heads/*:refs/remotes/origin/*'",
         "git -C <clone> symbolic-ref refs/remotes/origin/HEAD; git -C <clone> for-each-ref refs/remotes/origin; git -C <clone> rev-parse origin/main; git -C <clone> rev-list --count origin/main; git -C <clone> shortlog -sne origin/main; git -C <clone> ls-tree -r --name-only origin/main",
         "gh api repos/zjgulai/lightweight_ontology --jq '{full_name,default_branch,pushed_at,fork,visibility:.private,license:.license.spdx_id}'",
         "gh api repos/zjgulai/lightweight_ontology/commits/92a42930cf6096f174d995d59406771aef39e016/check-runs",
         "gh api repos/zjgulai/AD-Growth --jq '[.full_name,.private,.visibility]'; gh api repos/zjgulai/AD-Agent --jq '[.full_name,.private,.visibility]'; gh repo list zjgulai --limit 200 --json name,visibility",
-        "git -C /Users/pray/project/Sage_hub/lightweight_ontology status --porcelain; git -C /Users/pray/project/Sage_hub/lightweight_ontology rev-parse HEAD（确认本地副本 == origin/main 92a4293，仅 1 个未跟踪文件，故按 HEAD 行号取证）",
-        "只读取证 grep/rg：git ls-files -z | xargs -0 grep -lE 'engine_interface_version|AccessPlan|sage-pack-v1|desktop-wb-v1|svc-collector-v1|Idempotency-Key|X-Billing-Account'；git ls-files -z | xargs -0 grep -loE '\\bB0[A-Z0-9]{8}\\b|/Users/[A-Za-z0-9._-]+|feishu|chat_id|api[_-]?key[[:space:]]*='；逐文件 grep -c 'momcozy'",
-        "python3 -I -c 只读解析 JSON：/Users/pray/project/Github/tmp/sage-distill-build/catalog.json、/Users/pray/project/Github/tmp/sage-batch-b/task-specs.json、/Users/pray/project/Github/docs/knowledge/sage-ecosystem-repo-baseline-catalog-stable.json、schemas/*.schema.json、artifacts/soul_bridge/*.json、artifacts/workbench/workbench-bundle.json（仅顶层键与计数）",
+        "git -C <WORKSPACE_ROOT>/Sage_hub/lightweight_ontology status --porcelain; git -C <WORKSPACE_ROOT>/Sage_hub/lightweight_ontology rev-parse HEAD（确认本地副本 == origin/main 92a4293，仅 1 个未跟踪文件，故按 HEAD 行号取证）",
+        "只读取证 grep/rg：git ls-files -z | xargs -0 grep -lE 'engine_interface_version|AccessPlan|sage-pack-v1|desktop-wb-v1|svc-collector-v1|Idempotency-Key|X-Billing-Account'；git ls-files -z | xargs -0 grep -loE '\\bB0[A-Z0-9]{8}\\b|<WORKSPACE_ROOT>/[A-Za-z0-9._-]+|feishu|chat_id|api[_-]?key[[:space:]]*='；逐文件 grep -c 'momcozy'",
+        "python3 -I -c 只读解析 JSON：<WORKSPACE_ROOT>/Github/tmp/sage-distill-build/catalog.json、<WORKSPACE_ROOT>/Github/tmp/sage-batch-b/task-specs.json、<WORKSPACE_ROOT>/Github/docs/knowledge/sage-ecosystem-repo-baseline-catalog-stable.json、schemas/*.schema.json、artifacts/soul_bridge/*.json、artifacts/workbench/workbench-bundle.json（仅顶层键与计数）",
         "curl -s https://ontology.sagegogo.com/api/v1/healthz（只读 GET，用于核验线上 runtime_mode 与 bundle 摘要）",
         "Read 工具逐文件读取：README.md、LICENSE、pyproject.toml、.github/workflows/ontokit-ci.yml、docker-compose.yml、Dockerfile、docs/architecture/sage-native-soul-integration-adr.md、docs/workflows/lightweight-ontology-sop-v4.md、tests/test_zero_shared_logic.py、domains/ad_performance_attribution/dist/contracts.py、src/ontokit/{schema,compiler,independent_checker,ast_probes,mutate_runner,soul_bridge,workbench_exporter,portfolio,server,loss_report}.py 目标片段、domains/ad_performance_attribution/{domain.yaml,integration/ad_agent_wiring.diff}、docs/workflows/templates/check_registry.py"
       ],
@@ -1589,7 +1589,7 @@
       },
       {
         "code": "BRAND_BOUND",
-        "evidence": "真实客户品牌与商品线字面量散布全仓：grep -c 'momcozy' → artifacts/workbench/workbench-bundle.json 311、docs/workflows/templates/registry-items.md 24、docs/architecture/ontology-ad-landing-registry-and-provenance-gate-stable.md/.html 各 15、domains/omnichannel_margin_inventory/domain.yaml 11、domains/affiliate_brand_guard/domain.yaml 8、src/ontokit/workbench_exporter.py 8（:101-141 硬编码 6 个 SKU display_name，如 \"Momcozy M9 Mobile Flow App Flagship\"）；README.md:11,114,121 直接写「爆款 M9 吸奶器」「$67.50 vs $103.50」「+53.33%」。真实 ASIN 字面量 B0756FCPPN 出现在 domains/ad_performance_attribution/domain.yaml 与 docs/workflows/templates/platform-objects.md（正是本仓自定 RULE-REAL-ASIN-LITERAL 禁止外泄的形态）。对照证据：artifacts/soul_bridge/*.json 三个桥接工件品牌/ASIN 命中数为 0，说明可导出面已被自家脱敏器洗干净。",
+        "evidence": "真实客户品牌与商品线字面量散布全仓：grep -c 'momcozy' → artifacts/workbench/workbench-bundle.json 311、docs/workflows/templates/registry-items.md 24、docs/architecture/ontology-ad-landing-registry-and-provenance-gate-stable.md/.html 各 15、domains/omnichannel_margin_inventory/domain.yaml 11、domains/affiliate_brand_guard/domain.yaml 8、src/ontokit/workbench_exporter.py 8（:101-141 硬编码 6 个 SKU display_name，如 \"Momcozy M9 Mobile Flow App Flagship\"）；README.md:11,114,121 直接写「爆款 M9 吸奶器」「$67.50 vs $103.50」「+53.33%」。真实 ASIN 字面量 ASIN-SYNTH-EXAMPLE-01 出现在 domains/ad_performance_attribution/domain.yaml 与 docs/workflows/templates/platform-objects.md（正是本仓自定 RULE-REAL-ASIN-LITERAL 禁止外泄的形态）。对照证据：artifacts/soul_bridge/*.json 三个桥接工件品牌/ASIN 命中数为 0，说明可导出面已被自家脱敏器洗干净。",
         "mitigation": "只把 artifacts/soul_bridge/ 与代码/Schema/规程层（src/ontokit、schemas、docs/workflows/lightweight-ontology-sop-v4.md、tests/test_zero_shared_logic.py）列为可取件面；四大 domain.yaml 若要进 knowledge_base，先做去品牌化重写为合成夹具（Momcozy→ACME-BABY、M9→SKU_A、真实金额→合成十进制），并以 grep 命中数 0 作为六联单机械断言；workbench_exporter.py:101-141 的品牌字面量属测试夹具，移植时替换为合成数据。"
       },
       {
@@ -1613,7 +1613,7 @@
       "head_sha": "92a42930cf6096f174d995d59406771aef39e016",
       "verified_against_github": true,
       "local_copy_used": true,
-      "notes": "blobless/no-checkout 克隆成功（clone+fetch 均 RC=0，无 TLS 重试），origin 只有 main 一个远程分支（origin 与 origin/main 同为 92a4293），无候选自研分支；rev-list --count origin/main = 11 提交，区间 2026-12-18→2026-12-20，git shortlog -sne 显示 11/11 作者为 pray.chow <zhoujianaaa123@gmail.com>（login zjgulai，唯一作者）。gh api 核验 fork=false / private=false / license.spdx_id=MIT / default_branch=main / pushed_at=2026-12-19T16:20:27Z，与批次 B baseline catalog row（head_sha 92a42930cf60…、origin=own、prior_card=false、delta=new）完全一致。行号取证使用本地只读副本 /Users/pray/project/Sage_hub/lightweight_ontology：其 HEAD == origin/main == 92a4293，工作区仅 1 个未跟踪文件（docs/workflows/ad-ontology-business-plan.md），全部受跟踪文件与 HEAD 逐字节一致，故 file:line 锚点即为该 SHA 的权威位置；本地副本未被写入或改动。HEAD 三条 GitHub Actions job（8-Gate Zero-Trust Verification、Verify & Build Static Isomorphic Bundle、Publish to GitHub Pages）conclusion 均为 success，构成本批唯一带冻结 SHA 运行证据的仓源。"
+      "notes": "blobless/no-checkout 克隆成功（clone+fetch 均 RC=0，无 TLS 重试），origin 只有 main 一个远程分支（origin 与 origin/main 同为 92a4293），无候选自研分支；rev-list --count origin/main = 11 提交，区间 2026-12-18→2026-12-20，git shortlog -sne 显示 11/11 作者为 pray.chow <<REDACTED_EMAIL>>（login zjgulai，唯一作者）。gh api 核验 fork=false / private=false / license.spdx_id=MIT / default_branch=main / pushed_at=2026-12-19T16:20:27Z，与批次 B baseline catalog row（head_sha 92a42930cf60…、origin=own、prior_card=false、delta=new）完全一致。行号取证使用本地只读副本 <WORKSPACE_ROOT>/Sage_hub/lightweight_ontology：其 HEAD == origin/main == 92a4293，工作区仅 1 个未跟踪文件（docs/workflows/ad-ontology-business-plan.md），全部受跟踪文件与 HEAD 逐字节一致，故 file:line 锚点即为该 SHA 的权威位置；本地副本未被写入或改动。HEAD 三条 GitHub Actions job（8-Gate Zero-Trust Verification、Verify & Build Static Isomorphic Bundle、Publish to GitHub Pages）conclusion 均为 success，构成本批唯一带冻结 SHA 运行证据的仓源。"
     },
     "status": "ok",
     "verdict": {
@@ -1669,7 +1669,7 @@
           "CVS-03",
           "CVS-04"
         ],
-        "binding_channel": "zjgulai/Sage-2.0@main a1357d51678a58c00f45f5e95953e2564b7619b8（MIT，含同一实现且已增长）与本地 /Users/pray/project/Sage_hub/Sage-2.0；本 fork 分支经上游 PR #6 投递，PR 仍 open 未合入 upstream/main"
+        "binding_channel": "zjgulai/Sage-2.0@main a1357d51678a58c00f45f5e95953e2564b7619b8（MIT，含同一实现且已增长）与本地 <WORKSPACE_ROOT>/Sage_hub/Sage-2.0；本 fork 分支经上游 PR #6 投递，PR 仍 open 未合入 upstream/main"
       },
       {
         "asset_type": "workflow",
@@ -1764,7 +1764,7 @@
           "CVS-02",
           "CVS-03"
         ],
-        "binding_channel": "zjgulai/Sage-2.0@main a1357d51 install/market.md（7496 字节，比 fork 内 7340 字节更新）；本地 /Users/pray/project/Sage_hub/Sage-2.0 已含该文件"
+        "binding_channel": "zjgulai/Sage-2.0@main a1357d51 install/market.md（7496 字节，比 fork 内 7340 字节更新）；本地 <WORKSPACE_ROOT>/Sage_hub/Sage-2.0 已含该文件"
       },
       {
         "asset_type": "workbench",
@@ -1844,7 +1844,7 @@
           "CVS-03",
           "CVS-04"
         ],
-        "binding_channel": "zjgulai/Sage-2.0@main a1357d51（MIT，identity_link.py 与 fork 内同尺寸 6945 字节）+ 本地 /Users/pray/project/Sage_hub/Sage-2.0@cc86a07f"
+        "binding_channel": "zjgulai/Sage-2.0@main a1357d51（MIT，identity_link.py 与 fork 内同尺寸 6945 字节）+ 本地 <WORKSPACE_ROOT>/Sage_hub/Sage-2.0@cc86a07f"
       },
       {
         "asset_type": "knowledge_base",
@@ -1893,7 +1893,7 @@
       "head_sha": "11e8d3f432ead52d757ac9388713eba2d1284e98",
       "verified_against_github": true,
       "local_copy_used": true,
-      "notes": "实测 HEAD 与底稿一致：git ls-remote --symref 两侧均返回 ref: refs/heads/main → 11e8d3f432ead52d757ac9388713eba2d1284e98；gh api 确认 fork=true、private=false、parent=lillian-maker/Sage-2.0、pushed_at 2026-12-09T12:52:14Z。上游默认分支同为 main 且同为 11e8d3f4（upstream/main..origin/main ahead=0/behind=0），即默认分支为纯镜像。取源方式为新建 blobless/no-checkout clone（/Users/pray/project/Github/tmp/sage-batch-b/clones/zjgulai__Sage-2.0-account-unification），未 checkout、未执行任何仓内代码；另以只读 git 命令核对本地 /Users/pray/project/Sage_hub/Sage-2.0（main=cc86a07fe07b09885721a239790a3af53a64872d，2026-12-20）以判定许可归属与代码续存，未改动该副本。同一实现线在 zjgulai/Sage-2.0@main a1357d51（MIT）持续增长，fork 快照比开发线落后 11 天。"
+      "notes": "实测 HEAD 与底稿一致：git ls-remote --symref 两侧均返回 ref: refs/heads/main → 11e8d3f432ead52d757ac9388713eba2d1284e98；gh api 确认 fork=true、private=false、parent=lillian-maker/Sage-2.0、pushed_at 2026-12-09T12:52:14Z。上游默认分支同为 main 且同为 11e8d3f4（upstream/main..origin/main ahead=0/behind=0），即默认分支为纯镜像。取源方式为新建 blobless/no-checkout clone（<WORKSPACE_ROOT>/Github/tmp/sage-batch-b/clones/zjgulai__Sage-2.0-account-unification），未 checkout、未执行任何仓内代码；另以只读 git 命令核对本地 <WORKSPACE_ROOT>/Sage_hub/Sage-2.0（main=cc86a07fe07b09885721a239790a3af53a64872d，2026-12-20）以判定许可归属与代码续存，未改动该副本。同一实现线在 zjgulai/Sage-2.0@main a1357d51（MIT）持续增长，fork 快照比开发线落后 11 天。"
     },
     "fork_delta": {
       "applicable": true,
@@ -1956,7 +1956,7 @@
             "pages/store-confirm.js",
             "pages/store-keys.css"
           ],
-          "authorship": "26/26 提交 author 与 committer 均为 pray.chow <znelimio@gmail.com>（GitHub login zjgulai），git log --format='%an <%ae>' 聚合仅此一值",
+          "authorship": "26/26 提交 author 与 committer 均为 pray.chow <<REDACTED_EMAIL>>（GitHub login zjgulai），git log --format='%an <%ae>' 聚合仅此一值",
           "upstreamed": false,
           "evidence": "git rev-list --count upstream/main..origin/feat/logto-connectors-g3 = 26（behind=0）；git merge-base --is-ancestor origin/feat/logto-connectors-g3 upstream/main → 非祖先，即未进上游默认分支。git diff --name-status upstream/main...origin/feat/logto-connectors-g3 = 110 A / 66 M。底稿 `sha_in_upstream=true` 的真实来源已定位：fork 分支头与上游 PR ref 完全同 SHA（upstream/pr/6 = 3c2c6985751db39c28f6213192ba19ea1cf2c133），而 gh api repos/lillian-maker/Sage-2.0/pulls/6 → state=open、merged_at=null、head.repo=zjgulai/Sage-2.0-account-unification、user=zjgulai。故 SHA 可达于父仓仅因 fork PR 的 head ref 在父仓可取，属批次 A 记录的同一误判形态，不构成已上游化。同一 SHA 亦为 zjgulai/Sage-2.0（自有 MIT 仓）可达祖先（gh api 200），说明是自研并向两条线投递。"
         },
@@ -1976,7 +1976,7 @@
           "ahead_of_upstream_default": 9,
           "commit_count": 0,
           "unique_files": [],
-          "authorship": "9/9 author LL <ll@LLdeMacBook-Pro.local>（上游 owner 身份），非本账号自研",
+          "authorship": "9/9 author LL <<REDACTED_EMAIL>>（上游 owner 身份），非本账号自研",
           "upstreamed": true,
           "evidence": "ahead=9 但 origin/feat/alipay-live 与 upstream/feat/alipay-live 为同一 SHA 2f18bc26…，即上游自己的特性分支镜像；不在上游 main 上。不得计入自研差量，也不得声称其文件为自著。"
         },
@@ -1986,7 +1986,7 @@
           "ahead_of_upstream_default": 16,
           "commit_count": 0,
           "unique_files": [],
-          "authorship": "15 author LL <ll@LLdeMacBook-Pro.local> + 1 lillian-maker <{{EMAIL_tk4h7g2uw}}>，非本账号自研",
+          "authorship": "15 author LL <<REDACTED_EMAIL>> + 1 lillian-maker <{{EMAIL_tk4h7g2uw}}>，非本账号自研",
           "upstreamed": true,
           "evidence": "origin/feat/billing-accounts == upstream/feat/billing-accounts（同 SHA aecc23cb…），behind=3；ahead=16 全为上游作者工作。底稿把该分支列为 ahead 但不列 candidate，处理正确。"
         },
@@ -1996,7 +1996,7 @@
           "ahead_of_upstream_default": 1,
           "commit_count": 0,
           "unique_files": [],
-          "authorship": "1/1 author LL <ll@LLdeMacBook-Pro.local>，非本账号自研",
+          "authorship": "1/1 author LL <<REDACTED_EMAIL>>，非本账号自研",
           "upstreamed": true,
           "evidence": "origin 与 upstream 同名分支同 SHA（31970251…），behind=26；对应上游已关闭且 merged_at=null 的 PR #2，属上游资产。"
         }
@@ -2007,7 +2007,7 @@
       "priority": "P1",
       "scope": "仅取 4 类实现级小件且只覆盖 pray.chow 全新增文件：(1) StoreRun 预留/消耗/释放账本 + 幂等 Outbox + 未知态不猜扣（backend/store_runs.py、backend/store.py）→ D08-05/D08-06/D08-08；(2) 设备码授权 Key 生命周期与 MCP 工具登记面（backend/store_keys.py、backend/store_mcp.py、install/market.md）→ D08-10/D08-01/D08-02；(3) fail-closed 外部身份映射与 OIDC 权威源校验 + 桌面窄作用域 Bearer（backend/identity_link.py、oidc_rp.py、desktop_auth.py 及三份 *_tests.py）→ D02-02/D08-01/D10-04；(4) 门禁与回归基线对照方法（docs/adr、docs/spec、drafts/restricted-deploy/g4-g5-g6-production-gates.md）→ 仅 D-78 记录级重写。排除面：66 个 M 文件的上游基线字节、pages/src 下 66 个品牌 HTML/JS 页面、digital-employees 1971 个品牌资产、以及全部真实主机标识。",
       "rationale": "反面论证先做：本仓最容易被高估为「又一个官网大仓」或「纯镜像 fork」，两个方向都错——默认分支确为 11e8d3f4 零自研镜像，但候选分支有 26 条本账号提交、含 1164 行运行账本、726 行 Key 生命周期、425 行 MCP 面与 1300+ 行真实 DB 测试，属批次 A 结论里最缺的「实现级小件」，且 D08-05/D08-06/D08-08 当前是 P0 的 DESIGN/IMPL-PART/GAP。压低到 P1 而非 P0 的三个实证理由：D08-05 按旧施工单已有 8 套预留账本候选，主源未裁定前再加一个候选不产生净增量；fork 与上游双向 license:null，字节级取源必须改锚 zjgulai/Sage-2.0（MIT）这条已存在通道，且更优取源点是该仓 main a1357d51（代码已增长，store_runs.py 从 59056 → 78568 字节）而非本 fork 快照；候选分支内容含生产 IP 与主机拓扑，脱敏与 D-78 记录未建立即放行会违反 D-63。取不到「已上游化」的免责：PR #6 仍 open 且非 upstream/main 祖先。",
-      "next_action": "1) 先跑主源裁定：把本卡 3 条 candidate 边（D08-05/D08-06/D08-08）并入旧施工单 D08-05 的 8 套预留账本对照，判定 store_runs.py 是否取代既有主源，未裁定前不落施工位。2) 取源口切换并登记：source_revision 改指 zjgulai/Sage-2.0@main a1357d51（MIT, LICENSE sha e2be10dc），本 fork 降级为 PR #6 provenance 指针；同时在卡面记 `lillian-maker/Sage-2.0 license:null` 为已知约束，66 个 M 文件禁取字节。3) 出脱敏断言清单再进净室：grep 命中数 0 断言覆盖 `81.68.192.59`、`*.sagegogo.com`、`172.32.0.`、`/etc/sage/`、`/opt/sage-docker-preview/`、作者邮箱，逐文件留痕后方可 M1。4) 追一条实测请求：向有权方确认 PR #6（open, head 3c2c6985, base lillian-maker/Sage-2.0:main）的合入意向，若长期不合则本 fork 快照直接归档。5) 不重跑运行证据：backend/*_tests.py 的 66 项 Django 测试与 44 项回归基线只有分支内自述（g4-g5-g6:41），Sage 侧仍需独立复跑后才能把 verification_status 从 source_snapshot_only 提升。"
+      "next_action": "1) 先跑主源裁定：把本卡 3 条 candidate 边（D08-05/D08-06/D08-08）并入旧施工单 D08-05 的 8 套预留账本对照，判定 store_runs.py 是否取代既有主源，未裁定前不落施工位。2) 取源口切换并登记：source_revision 改指 zjgulai/Sage-2.0@main a1357d51（MIT, LICENSE sha e2be10dc），本 fork 降级为 PR #6 provenance 指针；同时在卡面记 `lillian-maker/Sage-2.0 license:null` 为已知约束，66 个 M 文件禁取字节。3) 出脱敏断言清单再进净室：grep 命中数 0 断言覆盖 `<REDACTED_PROD_IPV4>`、`*.sagegogo.com`、`172.32.0.`、`/etc/sage/`、`/opt/sage-docker-preview/`、作者邮箱，逐文件留痕后方可 M1。4) 追一条实测请求：向有权方确认 PR #6（open, head 3c2c6985, base lillian-maker/Sage-2.0:main）的合入意向，若长期不合则本 fork 快照直接归档。5) 不重跑运行证据：backend/*_tests.py 的 66 项 Django 测试与 44 项回归基线只有分支内自述（g4-g5-g6:41），Sage 侧仍需独立复跑后才能把 verification_status 从 source_snapshot_only 提升。"
     },
     "risks": [
       {
@@ -2017,17 +2017,17 @@
       },
       {
         "code": "LICENSE_CONFLICT",
-        "evidence": "自有仓 zjgulai/Sage-2.0 声明 MIT，而其 fork 母仓 lillian-maker/Sage-2.0 许可为 null。候选分支的 66 个 M 文件（backend/account.py 1476 行、views.py、models.py、settings.py、commerce/billing.py、pages/*.html）建立在 lillian-maker 作者（name \"Lillian\" / LL <ll@LLdeMacBook-Pro.local>）的基线代码上，未见任何上游授权记录。两仓许可结论不一致。",
+        "evidence": "自有仓 zjgulai/Sage-2.0 声明 MIT，而其 fork 母仓 lillian-maker/Sage-2.0 许可为 null。候选分支的 66 个 M 文件（backend/account.py 1476 行、views.py、models.py、settings.py、commerce/billing.py、pages/*.html）建立在 lillian-maker 作者（name \"Lillian\" / LL <<REDACTED_EMAIL>>）的基线代码上，未见任何上游授权记录。两仓许可结论不一致。",
         "mitigation": "把取源面严格收敛到 diff 状态为 A 且 author=pray.chow 的文件；M 文件只允许读语义后按 D-78 净室重写并记录；向有权方索取 lillian-maker 侧授权或确认两账号关系后，再决定是否扩面。"
       },
       {
         "code": "SECURITY_SENSITIVE",
-        "evidence": "drafts/restricted-deploy/g4-g5-g6-production-gates.md:211 与 drafts/restricted-deploy/logto-staging-connectors.md:10 在 public 仓内写明生产/staging 主机公网 IP 81.68.192.59；logto-staging-connectors.md:26 起记录生产 egress 白名单与 `sage-preview-egress-1` 内部拓扑；TICKET-0542:22 给出内部子网 172.32.0.0 / 网关 172.32.0.2 / 应用 172.32.0.10；README.md 列出宿主密钥目录 /etc/sage/staging/secrets 与 /opt/sage-docker-preview/shared/secrets 的路径、属主与权限；README.md:136 记生产云安全组 `0.0.0.0/0 → ALL → 允许`（公网隔离未完成）；README.md:20 记管理台仅 SSH 隧道、cron 时点 03:40/05:55/06:20。",
+        "evidence": "drafts/restricted-deploy/g4-g5-g6-production-gates.md:211 与 drafts/restricted-deploy/logto-staging-connectors.md:10 在 public 仓内写明生产/staging 主机公网 IP <REDACTED_PROD_IPV4>；logto-staging-connectors.md:26 起记录生产 egress 白名单与 `sage-preview-egress-1` 内部拓扑；TICKET-0542:22 给出内部子网 <REDACTED_PROD_IPV4> / 网关 <REDACTED_PROD_IPV4> / 应用 <REDACTED_PROD_IPV4>；README.md 列出宿主密钥目录 /etc/sage/staging/secrets 与 /opt/sage-docker-preview/shared/secrets 的路径、属主与权限；README.md:136 记生产云安全组 `0.0.0.0/0 → ALL → 允许`（公网隔离未完成）；README.md:20 记管理台仅 SSH 隧道、cron 时点 03:40/05:55/06:20。",
         "mitigation": "按批次 A 的 kgraph 判据处理：任何抽取先做 IP/域名/路径/端口/cron 白名单剔除，并用 grep 命中数 0 作机器断言；文档件只取方法与门禁表，禁整段引用。生产安全组 0.0.0.0/0 属运行方风险，建议有权方先收口再讨论公开取用。"
       },
       {
         "code": "PII_UNSTRIPPED",
-        "evidence": "logto-staging-connectors.md:119-134 出现真实发信域账号 noreply@notify.sagegogo.com；README.md:47 记录 DNS 解析关系（staging 与原 voc 同 IP）；import_logto_users.py 在运行时处理真实用户 primaryEmail 与 PBKDF2 口令散列（代码本身不内嵌数据，:1-7 声明 dry-run 且 no email/hash/token printed）；git 元数据含作者真实邮箱 znelimio@gmail.com；backend/identity_link_tests.py:35 使用 Case@Example.com 等合成夹具（干净）。",
+        "evidence": "logto-staging-connectors.md:119-134 出现真实发信域账号 <REDACTED_EMAIL>；README.md:47 记录 DNS 解析关系（staging 与原 voc 同 IP）；import_logto_users.py 在运行时处理真实用户 primaryEmail 与 PBKDF2 口令散列（代码本身不内嵌数据，:1-7 声明 dry-run 且 no email/hash/token printed）；git 元数据含作者真实邮箱 <REDACTED_EMAIL>；backend/identity_link_tests.py:35 使用 <REDACTED_EMAIL> 等合成夹具（干净）。",
         "mitigation": "夹具层无需处理；剔除发信账号与真实域解析关系，author_display/邮箱按批次 A 先例做 PII 分类裁定；迁移器只取 hash 形状转换与「不支持即省略并计数」的规格，不接触其运行产物。"
       },
       {
@@ -2042,19 +2042,19 @@
       },
       {
         "code": "STALE_SOURCE",
-        "evidence": "fork pushed_at=2026-12-09T12:52:14Z，分支头日期 2026-12-09；同一实现线在 zjgulai/Sage-2.0@main a1357d51（2026-12-20T14:59:56Z）与本地 /Users/pray/project/Sage_hub/Sage-2.0@cc86a07f（2026-12-20, \"test(billing): freeze clock before publishing product i…\"）仍在演进，本地还存在 fork 上没有的 feat/store-v2-modernization（abc5ce6f）、feat/contracts-matter-replay-tests（f8f5665）等分支。store_runs.py 尺寸 59056（fork）→ 78568（own main）字节。",
+        "evidence": "fork pushed_at=2026-12-09T12:52:14Z，分支头日期 2026-12-09；同一实现线在 zjgulai/Sage-2.0@main a1357d51（2026-12-20T14:59:56Z）与本地 <WORKSPACE_ROOT>/Sage_hub/Sage-2.0@cc86a07f（2026-12-20, \"test(billing): freeze clock before publishing product i…\"）仍在演进，本地还存在 fork 上没有的 feat/store-v2-modernization（abc5ce6f）、feat/contracts-matter-replay-tests（f8f5665）等分支。store_runs.py 尺寸 59056（fork）→ 78568（own main）字节。",
         "mitigation": "以 fork 为差量证据、以 zjgulai/Sage-2.0@main 与本地 cc86a07f 为施工取源口，并在卡上标注 fork 快照比开发线落后 11 天；若按 fork 快照施工必须先复核同名文件在 main 的后续变更。"
       }
     ],
     "method": {
       "commands": [
-        "cat /Users/pray/.claude/projects/-Users-pray-project-Github/memory/sage-distillation-pitfalls.md",
-        "python3 -c \"import json;d=json.load(open('/Users/pray/project/Github/tmp/sage-distill-build/catalog.json'));…\"  # 10 域 / 108 能力 ID 与 name/priority/evidence_state 全量枚举",
-        "python3 (读 /Users/pray/project/Github/docs/knowledge/sage-ecosystem-repo-baseline-catalog-stable.json 定位本仓 row 与 included_forks)",
-        "grep -nE 'BVS-0[1-9]|CVS-0[1-4]' /Users/pray/project/Sage_hub/Sage-Native-soul/docs/product/sage-prd-modules-and-nodes-spec-stable.md && sed -n '225,262p' 同文件",
-        "sed -n '68,125p' /Users/pray/project/Sage_hub/Sage-Native-soul/docs/api/sage-standard-six-type-access-and-acceptance-stable.md && grep -nE '^#{1,3} ' 同文件",
-        "cat /Users/pray/project/Sage_hub/Sage-Native-soul/drafts/analysis/analysis-first-batch-source-fit-report-draft-20261220.md",
-        "git clone --filter=blob:none --no-checkout https://github.com/zjgulai/Sage-2.0-account-unification.git /Users/pray/project/Github/tmp/sage-batch-b/clones/zjgulai__Sage-2.0-account-unification   # attempt 1 成功",
+        "cat <WORKSPACE_ROOT>/.claude/projects/-WORKSPACE-Github/memory/sage-distillation-pitfalls.md",
+        "python3 -c \"import json;d=json.load(open('<WORKSPACE_ROOT>/Github/tmp/sage-distill-build/catalog.json'));…\"  # 10 域 / 108 能力 ID 与 name/priority/evidence_state 全量枚举",
+        "python3 (读 <WORKSPACE_ROOT>/Github/docs/knowledge/sage-ecosystem-repo-baseline-catalog-stable.json 定位本仓 row 与 included_forks)",
+        "grep -nE 'BVS-0[1-9]|CVS-0[1-4]' <WORKSPACE_ROOT>/Sage_hub/Sage-Native-soul/docs/product/sage-prd-modules-and-nodes-spec-stable.md && sed -n '225,262p' 同文件",
+        "sed -n '68,125p' <WORKSPACE_ROOT>/Sage_hub/Sage-Native-soul/docs/api/sage-standard-six-type-access-and-acceptance-stable.md && grep -nE '^#{1,3} ' 同文件",
+        "cat <WORKSPACE_ROOT>/Sage_hub/Sage-Native-soul/drafts/analysis/analysis-first-batch-source-fit-report-draft-20261220.md",
+        "git clone --filter=blob:none --no-checkout https://github.com/zjgulai/Sage-2.0-account-unification.git <WORKSPACE_ROOT>/Github/tmp/sage-batch-b/clones/zjgulai__Sage-2.0-account-unification   # attempt 1 成功",
         "git -C <clone> remote add upstream https://github.com/lillian-maker/Sage-2.0.git",
         "git -C <clone> fetch --filter=blob:none origin '+refs/heads/*:refs/remotes/origin/*'",
         "git -C <clone> fetch --filter=blob:none upstream '+refs/heads/*:refs/remotes/upstream/*'",
@@ -2071,16 +2071,16 @@
         "git -C <clone> diff --name-status upstream/main...origin/feat/logto-connectors-g3  # 110 A / 66 M",
         "git -C <clone> ls-tree --name-only origin/main ; git -C <clone> ls-tree -r --name-only origin/feat/logto-connectors-g3 | grep -iE 'LICENSE|NOTICE'",
         "git -C <clone> cat-file -s / git -C <clone> show origin/feat/logto-connectors-g3:<file>  # 逐文件：store_runs.py store_keys.py store_mcp.py store.py store_review.py store_catalog.py identity_link.py oidc_rp.py desktop_auth.py install/market.md docs/adr docs/spec docs/tickets drafts/restricted-deploy/* tests/*.cjs pages/icons/LICENSE backend/requirements.txt",
-        "git -C <clone> grep -nEi '…IP/hostname/email 正则…' origin/feat/logto-connectors-g3 -- drafts/restricted-deploy/README.md  # 命中 81.68.192.59 等",
+        "git -C <clone> grep -nEi '…IP/hostname/email 正则…' origin/feat/logto-connectors-g3 -- drafts/restricted-deploy/README.md  # 命中 <REDACTED_PROD_IPV4> 等",
         "gh api repos/zjgulai/Sage-2.0-account-unification --jq '{private,fork,license,parent,default_branch,pushed_at}'",
         "gh api repos/lillian-maker/Sage-2.0 --jq '{private,license,default_branch}'",
         "gh api repos/lillian-maker/Sage-2.0/pulls/6 --jq '{number,state,merged_at,base,head,user,title}'",
         "gh api 'repos/lillian-maker/Sage-2.0/pulls?state=all&per_page=30' --jq '.[]|{number,state,merged_at,head,title}'",
         "gh api repos/zjgulai/Sage-2.0 --jq '.license' ; gh api repos/zjgulai/Sage-2.0/license ; gh api repos/zjgulai/Sage-2.0/commits/3c2c6985… ; gh api repos/zjgulai/Sage-2.0/contents/<store files> ; gh api repos/zjgulai/Sage-2.0/git/ref/heads/main",
-        "git -C /Users/pray/project/Sage_hub/Sage-2.0 log -1 --format=… ; git -C /Users/pray/project/Sage_hub/Sage-2.0 merge-base --is-ancestor 3c2c6985 HEAD ; git -C /Users/pray/project/Sage_hub/Sage-2.0 for-each-ref  # 全程只读，未写该副本"
+        "git -C <WORKSPACE_ROOT>/Sage_hub/Sage-2.0 log -1 --format=… ; git -C <WORKSPACE_ROOT>/Sage_hub/Sage-2.0 merge-base --is-ancestor 3c2c6985 HEAD ; git -C <WORKSPACE_ROOT>/Sage_hub/Sage-2.0 for-each-ref  # 全程只读，未写该副本"
       ],
       "unread_paths": [
-        "/Users/pray/project/Github/tmp/sage-batch-b/clones/…: digital-employees/**（1971 文件，Sage 数字员工品牌资产，未逐个读取）",
+        "<WORKSPACE_ROOT>/Github/tmp/sage-batch-b/clones/…: digital-employees/**（1971 文件，Sage 数字员工品牌资产，未逐个读取）",
         "assets/**（390 文件，站点图片/视频/字体）与 src/index.template.html、src/localize_en.py",
         "pages/*.html 与 pages/*.js 中 66 个 M 文件的正文（仅通过 diff 名单确认被改，含 billing/checkout/enterprise/privacy/terms/notifications/profile/trial 及全部 store-*-en 双语页）",
         "src/pages/**（105 文件，与 pages/** 近似镜像的构建源，未逐文件比对是否同构）",
@@ -2261,7 +2261,7 @@
       "unique_commits": [
         {
           "ahead_of_upstream_default": 7,
-          "authorship": "7/7 pray.chow <zhoujianaaa123@gmail.com>（= zjgulai），author=committer；merge-base 与 upstream/master 同为 15b391b，无上游作者混入",
+          "authorship": "7/7 pray.chow <<REDACTED_EMAIL>>（= zjgulai），author=committer；merge-base 与 upstream/master 同为 15b391b，无上游作者混入",
           "branch": "codex/reconcile-origin-master-20260705",
           "commit_count": 7,
           "evidence": "rev-list --count upstream/master..origin/codex/reconcile-origin-master-20260705 = 7；merge-base --is-ancestor 1ae9dae upstream/master = NO；1ae9dae 仅可达于 refs/remotes/upstream/pr/188；gh api pulls/188 = state:closed merged:false（提交人 zjgulai，标题 'Prepare WCPT private Tencent Lighthouse release candidate'）——提交上游但被关未并。7 commits 全为 origin/master..candidate 净增。",
@@ -2331,7 +2331,7 @@
         "git ls-remote --symref origin HEAD (=15b391b) ; git ls-remote --symref upstream HEAD (=590710b)",
         "git rev-list --count upstream/master..origin/master (=0) ; upstream/master..origin/codex/reconcile-origin-master-20260705 (=7)",
         "git merge-base --is-ancestor origin/master upstream/master (YES) ; git merge-base --is-ancestor 1ae9dae upstream/master (NO)",
-        "git show -s --format='%an <%ae>' 逐 commit（7/7 pray.chow<zhoujianaaa123@gmail.com>）",
+        "git show -s --format='%an <%ae>' 逐 commit（7/7 pray.chow<<REDACTED_EMAIL>>）",
         "gh api repos/wechat-article/wechat-article-exporter/pulls/188 --jq state/merged (=closed/false)",
         "git diff --name-status origin/master..1ae9dae ; git log --name-status origin/master..1ae9dae",
         "git ls-tree --name-only 1ae9dae ; git show 1ae9dae:LICENSE | package.json | .env.example",

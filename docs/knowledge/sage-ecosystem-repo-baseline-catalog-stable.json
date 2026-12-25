@@ -4293,7 +4293,7 @@
           "branch": "feat/logto-connectors-g3",
           "sha": "3c2c6985751db39c28f6213192ba19ea1cf2c133",
           "ahead_by": 26,
-          "author_email": "zhoujianaaa123@gmail.com",
+          "author_email": "<REDACTED_EMAIL>",
           "author_login": "zjgulai",
           "author_name": "pray.chow",
           "date": "2026-12-09T12:51:34Z",
@@ -5149,7 +5149,7 @@
           "branch": "codex/reconcile-origin-master-20260705",
           "sha": "1ae9dae225074338bbfe6a445d93b38777c47fd1",
           "ahead_by": 7,
-          "author_email": "zhoujianaaa123@gmail.com",
+          "author_email": "<REDACTED_EMAIL>",
           "author_login": "zjgulai",
           "author_name": "pray.chow",
           "date": "2026-07-05T08:10:24Z",
@@ -5233,14 +5233,14 @@
     "repos": [
       {
         "logical": "Sage",
-        "local_path": "/Users/pray/project/Sage_hub/Sage",
+        "local_path": "<WORKSPACE_ROOT>/Sage_hub/Sage",
         "remote": "zjgulai/Sanbao",
         "github_in_catalog": true,
         "github_head_sha": "c1e46e3f073163363f172dc621b73faabf235512"
       },
       {
         "logical": "Sage-2.0",
-        "local_path": "/Users/pray/project/Sage_hub/Sage-2.0",
+        "local_path": "<WORKSPACE_ROOT>/Sage_hub/Sage-2.0",
         "remote": "lillian-maker/Sage-2.0",
         "github_in_catalog": false,
         "github_head_sha": "11e8d3f432ead52d757ac9388713eba2d1284e98",
@@ -5248,7 +5248,7 @@
       },
       {
         "logical": "Sage-Native-soul",
-        "local_path": "/Users/pray/project/Sage_hub/Sage-Native-soul",
+        "local_path": "<WORKSPACE_ROOT>/Sage_hub/Sage-Native-soul",
         "remote": "zjgulai/Sage-Native-soul",
         "github_in_catalog": true,
         "github_head_sha": "1f98992830e0333293bc084c61ca49fa7073f221"

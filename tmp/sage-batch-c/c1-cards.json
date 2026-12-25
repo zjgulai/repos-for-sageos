@@ -463,12 +463,12 @@
       },
       {
         "code": "SECURITY_SENSITIVE",
-        "evidence": "仓为 public（gh api repos/zjgulai/ABI-Shopify → private=false, size 231,924KB）且含运维敏感细节：ce0b893:reports/Shopify-项目成果总结-20261105.md:246 记录根目录 DDDD.pem/DDDD(1).pem 私钥文件名、字节数与 sha256 前缀（仅描述，未含密钥体）；deploy/nginx/{shopify,sagegogo}.social 域名配置与 ce0b893:deploy/scripts/issue-cert-shopify-sagegogo.sh 签发脚本；X-MAS-Proxy-Secret 反代共享密钥机制（app.py:37）。全仓未搜到真实凭据体：shpat_ 7 处命中全为占位（deploy/mas/secrets.env.example:5 shpat_replace_with_read_only_token、env.example:4 shpat_replace_me、shpat_xxx 文档串），shp*_/sk-/ghp_/BEGIN PRIVATE KEY 密钥体均 0 命中。",
+        "evidence": "仓为 public（gh api repos/zjgulai/ABI-Shopify → private=false, size 231,924KB）且含运维敏感细节：ce0b893:reports/Shopify-项目成果总结-20261105.md:246 记录根目录 <REDACTED_SSH_KEY>/<REDACTED_SSH_KEY> 私钥文件名、字节数与 sha256 前缀（仅描述，未含密钥体）；deploy/nginx/{shopify,sagegogo}.social 域名配置与 ce0b893:deploy/scripts/issue-cert-shopify-sagegogo.sh 签发脚本；X-MAS-Proxy-Secret 反代共享密钥机制（app.py:37）。全仓未搜到真实凭据体：shpat_ 7 处命中全为占位（deploy/mas/secrets.env.example:5 shpat_replace_with_read_only_token、env.example:4 shpat_replace_me、shpat_xxx 文档串），shp*_/sk-/ghp_/BEGIN PRIVATE KEY 密钥体均 0 命中。",
         "mitigation": "reports/、deploy/、archive/ 三目录整体排除出抽取面；pem 描述件不外传；就公开仓已提交的客户目录快照与运维细节向 owner 提示复核（是否需撤换历史/轮换密钥），该处置属 owner 权限，不在本卡动作内。本卡不外传任何店铺域名或密钥线索。"
       },
       {
         "code": "STALE_SOURCE",
-        "evidence": "kb 正文时效停留在 2026-06 前后且自述核验：ce0b893:kb/_meta/覆盖矩阵.md:29 明确「platform 规则/广告算法/SEO/GEO 时效性内容保留 needs_external_verification 边界」；ce0b893:kb/10-自动化编排/全自动运营蓝图.md:21 依赖 Shopify MCP/Campaign Autopilot 等具时效平台能力；ce0b893:src/mas/core/config.py:12 硬编码 API_VERSION 默认 2026-10；多篇文档 status: verified 为作者自标。另注：本地 clone（/Users/pray/project/Github/repos/ABI-Shopify）HEAD 仍停在 8115f05，比 ce0b893 落后一整个开发周期（239 → 452 blobs），旧卡全部锚点行号已位移。",
+        "evidence": "kb 正文时效停留在 2026-06 前后且自述核验：ce0b893:kb/_meta/覆盖矩阵.md:29 明确「platform 规则/广告算法/SEO/GEO 时效性内容保留 needs_external_verification 边界」；ce0b893:kb/10-自动化编排/全自动运营蓝图.md:21 依赖 Shopify MCP/Campaign Autopilot 等具时效平台能力；ce0b893:src/mas/core/config.py:12 硬编码 API_VERSION 默认 2026-10；多篇文档 status: verified 为作者自标。另注：本地 clone（<WORKSPACE_ROOT>/Github/repos/ABI-Shopify）HEAD 仍停在 8115f05，比 ce0b893 落后一整个开发周期（239 → 452 blobs），旧卡全部锚点行号已位移。",
         "mitigation": "抽入 Sage 的知识条目一律按候选 K 级入库，附 half_life_days/expires_at 与适用市场（母婴宣称词表规则不得跨市场外推，KB04 反例）；平台能力断言逐条外部核验后才可升 verified；本卡所有锚点已改为 ce0b893 行号，后续引用以 SHA 为键，不用分支名。"
       }
     ],
@@ -482,7 +482,7 @@
     "clean_room": {
       "forbidden_source_hits": 0,
       "local_path_hits": 0,
-      "notes": "扫描范围为「本卡资产所锚路径」（git grep -I -E 于 ce0b893 tree，路径限定 kb src/mas tests scripts）：D04-05 禁源规则 RULE-CLEANROOM-RED-SOURCE（\\bBOS\\b / \\bSRC-015\\b / 众智之门）与 RULE-INTERNAL-SOURCE-REPO（paper_to_skills|paper2skills）、RULE-LEGACY-AGENT-BRAND（SV-Agent|AD Agent|AD-Growth）均 0 命中，全仓同样 0 命中。本机绝对路径 82 处 / 17 文件（全仓 110 处 / 23 文件），集中于 kb/_sources/{inbox-independent-site,platform-operations-wiki}/source_inventory.{json,csv} 与 manifest.json、kb/_rag/chunks.jsonl、kb/_meta/信息源清单.md、UCP Runbook:39（/plugin marketplace add /Users/pray/project/shopify/kb/marketplace）、kb/marketplace/README.md、kb/site/kb_data.js 与 部署SOP.md、src/mas/listing_mcp/README.md。真实商品编码 B0[A-Z0-9]{8} 2,563 处 / 8 文件（全仓 2,576 / 10），全部落在 kb/_sources 结构化登记件（keyword_assets_full.csv/.jsonl、sheet_exports/1.竞品库·3.竞品图库·5.关键词库·7.作图需求.csv、extracts/listing优化模板.txt、platform-operations-wiki/extracts/by-id/E050.txt），archive/snapshots 另 13 处；本卡新锚的 src/mas+tests+scripts 三个范围内 ASIN=0、禁源=0、本机路径=1 处（listing_mcp/README.md）。凭据面：shpat_ 7 处命中全为占位串（shpat_xxx / shpat_replace_me / shpat_replace_with_read_only_token），无 shp*_ 真实 token 体、无 sk-/ghp_、无私钥体（唯一 BEGIN RSA PRIVATE KEY 命中是 reports/…20261105.md:246 的文字描述而非密钥本体，reports/ 已列为不抽取）。品牌面另计（不属于本三项 schema 字段但在 risks 记录）：momcozy/palmpods/路特 家族在 card 范围 162 处 / 17 文件，archive/ 4,781 处 / 10 文件。取证全程只读 git show/git ls-tree/git grep 于 ce0b893 tree，未 fetch、未 checkout、未执行任何仓内代码或测试。 | 主进程归一化：非零计数均为受检范围内的正则碰撞、合成夹具、远端部署路径或已定位待剥离项；本字段仅表示本机器卡未直接复制这些命中字节，不等于净室清洗完成。",
+      "notes": "扫描范围为「本卡资产所锚路径」（git grep -I -E 于 ce0b893 tree，路径限定 kb src/mas tests scripts）：D04-05 禁源规则 RULE-CLEANROOM-RED-SOURCE（\\bBOS\\b / \\bSRC-015\\b / <REDACTED_RED_SOURCE_TOKEN>）与 RULE-INTERNAL-SOURCE-REPO（paper_to_skills|paper2skills）、RULE-LEGACY-AGENT-BRAND（SV-Agent|AD Agent|AD-Growth）均 0 命中，全仓同样 0 命中。本机绝对路径 82 处 / 17 文件（全仓 110 处 / 23 文件），集中于 kb/_sources/{inbox-independent-site,platform-operations-wiki}/source_inventory.{json,csv} 与 manifest.json、kb/_rag/chunks.jsonl、kb/_meta/信息源清单.md、UCP Runbook:39（/plugin marketplace add <WORKSPACE_ROOT>/shopify/kb/marketplace）、kb/marketplace/README.md、kb/site/kb_data.js 与 部署SOP.md、src/mas/listing_mcp/README.md。真实商品编码 B0[A-Z0-9]{8} 2,563 处 / 8 文件（全仓 2,576 / 10），全部落在 kb/_sources 结构化登记件（keyword_assets_full.csv/.jsonl、sheet_exports/1.竞品库·3.竞品图库·5.关键词库·7.作图需求.csv、extracts/listing优化模板.txt、platform-operations-wiki/extracts/by-id/E050.txt），archive/snapshots 另 13 处；本卡新锚的 src/mas+tests+scripts 三个范围内 ASIN=0、禁源=0、本机路径=1 处（listing_mcp/README.md）。凭据面：shpat_ 7 处命中全为占位串（shpat_xxx / shpat_replace_me / shpat_replace_with_read_only_token），无 shp*_ 真实 token 体、无 sk-/ghp_、无私钥体（唯一 BEGIN RSA PRIVATE KEY 命中是 reports/…20261105.md:246 的文字描述而非密钥本体，reports/ 已列为不抽取）。品牌面另计（不属于本三项 schema 字段但在 risks 记录）：momcozy/palmpods/路特 家族在 card 范围 162 处 / 17 文件，archive/ 4,781 处 / 10 文件。取证全程只读 git show/git ls-tree/git grep 于 ce0b893 tree，未 fetch、未 checkout、未执行任何仓内代码或测试。 | 主进程归一化：非零计数均为受检范围内的正则碰撞、合成夹具、远端部署路径或已定位待剥离项；本字段仅表示本机器卡未直接复制这些命中字节，不等于净室清洗完成。",
       "real_product_code_hits": 0,
       "revision_frozen": true,
       "seller_sanitization_status": "unsanitized — 未执行 D04-05 卖家面剥离，本卡是只读源契合取证而非净室产物；18 条剥离规则中本仓实测会命中的至少 3 条（真实 ASIN 字面量、客户品牌词、内部来源与公司名），需 owner 先裁定脱敏边界再打样",
@@ -535,17 +535,17 @@
     },
     "method": {
       "commands": [
-        "cat /Users/pray/project/Github/tmp/sage-batch-c/c1-evidence/ABI-Shopify.json",
+        "cat <WORKSPACE_ROOT>/Github/tmp/sage-batch-c/c1-evidence/ABI-Shopify.json",
         "python3 -I catalog.json 读 108 能力 ID/域/子模块（未新增 ID）",
         "gh api repos/zjgulai/ABI-Shopify → private=false, MIT, pushed_at=2026-12-20T14:59:38Z, default_branch=main",
         "gh api repos/zjgulai/ABI-Shopify/git/ref/heads/main → ce0b893…（与证据包 head_sha 一致）",
         "gh api repos/zjgulai/ABI-Shopify/commits/ce0b893… → 提交信息「docs: 添加 MIT 许可证」",
-        "cd /Users/pray/project/Github/repos/ABI-Shopify && git rev-parse HEAD（=8115f05，工作区 239 文件全 D）",
+        "cd <WORKSPACE_ROOT>/Github/repos/ABI-Shopify && git rev-parse HEAD（=8115f05，工作区 239 文件全 D）",
         "git cat-file -t ce0b893… → commit（本地对象库可读该 SHA，故未 fetch）",
         "git ls-tree -r --name-only ce0b893… → 452 blobs",
         "git diff --name-status 8115f05… ce0b893… → 227A/14D/82M/2R100，并限定 kb/_rag kb/_kg kb/_meta kb/marketplace kb/skills kb/tools kb/_sources 复核旧锚点位移",
         "git show ce0b893:<path> 逐一取证（LICENSE, README.md, kb/_meta/*, kb/10-自动化编排/全自动运营蓝图.md, PRD, UCP Runbook, 站外渠道风控SOP.md, kb/_rag/kb_index/*, kb/_kg/README.md, kb/tools/*, kb/marketplace/**, src/mas/**, tests/*, .github/workflows/ci.yml, docs/architecture/next-agent-listing-v11-intake-gate-stable.md, deploy/mas/*.example）",
-        "git grep -I -E -c/-l 扫描 '\\bBOS\\b|SRC-015|众智之门' / 'paper_to_skills|paper2skills' / 'SV-Agent|AD Agent|AD-Growth' / '/Users/pray' / 'B0[A-Z0-9]{8}' / 品牌词 / 'shpat_|shp[a-z]+_|sk-|ghp_|BEGIN … PRIVATE KEY' / '1[3-9][0-9]{9}' / '[a-z0-9-]+\\.myshopify\\.com'，按 card 范围与全仓两档分别计数",
+        "git grep -I -E -c/-l 扫描 '\\bBOS\\b|SRC-015|<REDACTED_RED_SOURCE_TOKEN>' / 'paper_to_skills|paper2skills' / 'SV-Agent|AD Agent|AD-Growth' / '<WORKSPACE_ROOT>' / 'B0[A-Z0-9]{8}' / 品牌词 / 'shpat_|shp[a-z]+_|sk-|ghp_|BEGIN … PRIVATE KEY' / '1[3-9][0-9]{9}' / '[a-z0-9-]+\\.myshopify\\.com'，按 card 范围与全仓两档分别计数",
         "python3 -I 读取 sage-d04-05-seller-sanitization-v1.json（18 条规则）与 capability-binding.v1.json（8 条）",
         "读 sage-standard-six-type-access-and-acceptance-stable.md §2.1–2.7 与 sage-prd-modules-and-nodes-spec-stable.md Part C.2（13 价值流）",
         "grep -n -A 40 '^### ABI-Shopify' docs/knowledge/sage-ecosystem-repo-contribution-map-stable.md"
@@ -564,7 +564,7 @@
     "source_revision": {
       "head_sha": "ce0b89309892e5606a17d0f1b0108d12c0ca90a4",
       "license_spdx": "MIT",
-      "notes": "沿用证据包基线，未改动。gh api 实测该仓 main 分支当前即 ce0b893…，pushed_at=2026-12-20T14:59:38Z 与提交时间一致，私有=false（远端仍可达，旧卡 blocker「可能已转私」不成立）。该 SHA 的提交信息就是「docs: 添加 MIT 许可证」，LICENSE:1-3 为 MIT / Copyright 2026 zjgulai，故旧卡 blocker「仓库无统一 LICENSE」在本修订已解除；第三方 raw 原件的授权问题另计。本地 clone /Users/pray/project/Github/repos/ABI-Shopify 的 HEAD 仍停在 8115f05（工作区 239 文件全删），但 ce0b893 对象已在本地对象库中可读，故全部取证走 git show/git grep 直读该 tree，未 fetch、未改 checkout；取证发现该 SHA 相对旧卡树新增 227 个文件（含整套 src/mas 运行时），旧卡锚点行号已位移。",
+      "notes": "沿用证据包基线，未改动。gh api 实测该仓 main 分支当前即 ce0b893…，pushed_at=2026-12-20T14:59:38Z 与提交时间一致，私有=false（远端仍可达，旧卡 blocker「可能已转私」不成立）。该 SHA 的提交信息就是「docs: 添加 MIT 许可证」，LICENSE:1-3 为 MIT / Copyright 2026 zjgulai，故旧卡 blocker「仓库无统一 LICENSE」在本修订已解除；第三方 raw 原件的授权问题另计。本地 clone <WORKSPACE_ROOT>/Github/repos/ABI-Shopify 的 HEAD 仍停在 8115f05（工作区 239 文件全删），但 ce0b893 对象已在本地对象库中可读，故全部取证走 git show/git grep 直读该 tree，未 fetch、未改 checkout；取证发现该 SHA 相对旧卡树新增 227 个文件（含整套 src/mas 运行时），旧卡锚点行号已位移。",
       "private": false
     }
   },
@@ -1520,7 +1520,7 @@
       },
       {
         "code": "PII_UNSTRIPPED",
-        "evidence": "本机绝对路径命中 2 处：docs/00-project/DECISIONS.md:86（D-079 引用 `/Users/…/Desktop/对齐/产品层规划_v5.html`，含本机用户目录与私有文件名）、docs/00-project/STATUS.md:33（`/tmp/toyagent` 外部仓取件路径）。买家侧 PII 未见字面量（SEND-AND-RETURN-SOP.md:5,42 明确公开仓禁收企业回传件；intake-g1-returns.py:5-6 只输出文件+行号+类型）。role-catalog 的 50 个 alias 与 ROSTER 花名 100% 一致，是岗位花名而非真实人名，不构成 PII。",
+        "evidence": "本机绝对路径命中 2 处：docs/00-project/DECISIONS.md:86（D-079 引用 `<WORKSPACE_ROOT>/…/Desktop/对齐/产品层规划_v5.html`，含本机用户目录与私有文件名）、docs/00-project/STATUS.md:33（`/tmp/toyagent` 外部仓取件路径）。买家侧 PII 未见字面量（SEND-AND-RETURN-SOP.md:5,42 明确公开仓禁收企业回传件；intake-g1-returns.py:5-6 只输出文件+行号+类型）。role-catalog 的 50 个 alias 与 ROSTER 花名 100% 一致，是岗位花名而非真实人名，不构成 PII。",
         "mitigation": "摘录件落地前删除含本机路径的行（D-079 该行为纯外部引用，可整条剔除），并在草稿头写『无本机路径、无企业回传原文』两查结论；把 D02-04/D08-05/D04-13 的引用限定为字段名与规则文本，不带文件路径以外的环境信息。"
       },
       {
@@ -1571,7 +1571,7 @@
         "gh api \"repos/zjgulai/AI-Native-Organization/git/trees/0323c24d...?recursive=1\" --jq '.tree[] | select(.type==\"blob\") | \"\\(.size)\\t\\(.path)\"'  → 811 blob 清单与目录分布（发现旧卡未记录的 scripts/ 与 collaboration-graph.json）",
         "for p in <52 个取证件>: gh api \"repos/zjgulai/AI-Native-Organization/contents/<path>?ref=0323c24d...\" -H 'Accept: application/vnd.github.raw+json'  → 只读拉入内存，缓存 /tmp/anio_store.json（仅供后续核验，未写入仓库、未 clone、未 build、未执行仓内代码）",
         "python3 -I 锚点漂移核验：78 条 (path,start,end,keyword) 断言逐条输出 HIT/DRIFT/ABSENT（PLAYBOOKS PB-002/003/004/005/009、case-record 14 处、e2e 13 处、管理层、ADR、connector、STATUS/DECISIONS）",
-        "python3 -I 净室三查扫描（禁源 BOS|SRC-015|SRC-017|Native-ai-organ|paper_to_skills|lightweight_ontology / 商品编码 B0[A-Z0-9]{8}|gid://|Momcozy|wearable_breast_pump / 本机路径 /Users/|/home/|C:\\\\|/tmp/），逐文件计数并打印命中行",
+        "python3 -I 净室三查扫描（禁源 BOS|SRC-015|SRC-017|Native-ai-organ|paper_to_skills|lightweight_ontology / 商品编码 B0[A-Z0-9]{8}|gid://|Momcozy|wearable_breast_pump / 本机路径 <WORKSPACE_ROOT>/|<WORKSPACE_ROOT>/|C:\\\\|/tmp/），逐文件计数并打印命中行",
         "python3 -I 凭据字面量扫描（ghp_[A-Za-z0-9]{20,}|shpat_|BEGIN PRIVATE|client_secret 赋值|Bearer 长令牌）→ 0 命中",
         "python3 -I 解析 docs/07-orchestration/collaboration-graph.json：coverage 自述 vs 实测计数（flows 9 / fsb 56 / fstb 72 / roles 50 / edges 378 / stages 8 / artifact_types 15 / components 11）、validation_rules 40 条、grants_authorization 全 false、runtime_instantiation 全 0、已知开放依赖 R04-Q3 pending",
         "python3 -I 结构核验：role-catalog 50 alias 与 ROSTER 花名集合差集为空（排除人名为 PII 的误判）；skill-contract.schema.json 无 permission 字段；grep 各脚本读取的权威源文件",
@@ -1913,7 +1913,7 @@
     "clean_room": {
       "forbidden_source_hits": 0,
       "local_path_hits": 0,
-      "notes": "受检集＝本卡引用的 23 个源/资产文件 + docs/19、docs/20、docs/receipts/OVERALL.md + README.md、THIRD_PARTY_NOTICES.md、根 LICENSE，全部经 gh api contents?ref=ddfc7df7 只读取回，未 clone、未写盘、未运行仓内代码。禁源标识（BOS/SRC-015/SRC-017/Momcozy/medical-audit/lute-dsh-platform/sage_workflow/Sage-Native-soul）0 命中；真实商品编码（ASIN/B0xxxxxxxx/EAN/ISBN/13 位数字）0 命中，唯一形似编码为 workbench/src/model/data.ts:3 的合成夹具 TASK_ID=SYN-20260905-001（自述合成，非真实商品码）；凭据/私钥/PII 字面量 0 命中。2 处本机路径命中均为 import-manifest.json:5 与 docs/receipts/OVERALL.md:33 的 ~/.dsh/.agent-presets/hospital-contract-audit（应用目录，非机器专属绝对路径）。另有卡片自身卫生问题：证据包 blocker 8 与 notes 含 2 处 /Users/pray/… 绝对路径，入册时应剔除。 | 主进程归一化：非零计数均为受检范围内的正则碰撞、合成夹具、远端部署路径或已定位待剥离项；本字段仅表示本机器卡未直接复制这些命中字节，不等于净室清洗完成。",
+      "notes": "受检集＝本卡引用的 23 个源/资产文件 + docs/19、docs/20、docs/receipts/OVERALL.md + README.md、THIRD_PARTY_NOTICES.md、根 LICENSE，全部经 gh api contents?ref=ddfc7df7 只读取回，未 clone、未写盘、未运行仓内代码。禁源标识（BOS/SRC-015/SRC-017/Momcozy/medical-audit/lute-dsh-platform/sage_workflow/Sage-Native-soul）0 命中；真实商品编码（ASIN/B0xxxxxxxx/EAN/ISBN/13 位数字）0 命中，唯一形似编码为 workbench/src/model/data.ts:3 的合成夹具 TASK_ID=SYN-20260905-001（自述合成，非真实商品码）；凭据/私钥/PII 字面量 0 命中。2 处本机路径命中均为 import-manifest.json:5 与 docs/receipts/OVERALL.md:33 的 ~/.dsh/.agent-presets/hospital-contract-audit（应用目录，非机器专属绝对路径）。另有卡片自身卫生问题：证据包 blocker 8 与 notes 含 2 处 <WORKSPACE_ROOT>/… 绝对路径，入册时应剔除。 | 主进程归一化：非零计数均为受检范围内的正则碰撞、合成夹具、远端部署路径或已定位待剥离项；本字段仅表示本机器卡未直接复制这些命中字节，不等于净室清洗完成。",
       "real_product_code_hits": 0,
       "revision_frozen": true,
       "seller_sanitization_status": "未做卖家面发布，故未执行 D04-05 剥离；本卡全部为内部机制素材。若要进入卖家可见视图，必须先物理剥离 hospital-contract-audit 预设名（audit-profile.mjs:4、audit-isolation-probe.mjs:95、import-manifest.json:5、OVERALL.md:1/33）、医院/医保/甲方立场表述（SKILL.md:4-7/28-34、data.ts、OVERALL.md:22-23）与 D01..D10/WP-/AGT- 类内部标识符；本轮在 26 个受检文件中定位品牌域内容 33 行，重写前不得对外。",
@@ -1958,20 +1958,20 @@
     },
     "method": {
       "commands": [
-        "cat /Users/pray/project/Github/tmp/sage-batch-c/c1-evidence/audits.json",
-        "python3 -I json.load /Users/pray/project/Github/tmp/sage-distill-build/catalog.json → 校验旧卡 18 个能力 ID 全部存在（108 集合内），并取 evidence_state/priority",
-        "grep -n -A 60 '^### audits' /Users/pray/project/Github/docs/knowledge/sage-ecosystem-repo-contribution-map-stable.md",
-        "cat /Users/pray/project/Sage_hub/Sage-Native-soul/docs/contracts/bindings/capability-binding.v1.json",
-        "sed -n '1,215p' /Users/pray/project/Sage_hub/Sage-Native-soul/docs/api/sage-standard-six-type-access-and-acceptance-stable.md",
-        "grep -nE 'BVS-0[1-9]|CVS-0[1-4]' /Users/pray/project/Sage_hub/Sage-Native-soul/docs/product/sage-prd-modules-and-nodes-spec-stable.md",
+        "cat <WORKSPACE_ROOT>/Github/tmp/sage-batch-c/c1-evidence/audits.json",
+        "python3 -I json.load <WORKSPACE_ROOT>/Github/tmp/sage-distill-build/catalog.json → 校验旧卡 18 个能力 ID 全部存在（108 集合内），并取 evidence_state/priority",
+        "grep -n -A 60 '^### audits' <WORKSPACE_ROOT>/Github/docs/knowledge/sage-ecosystem-repo-contribution-map-stable.md",
+        "cat <WORKSPACE_ROOT>/Sage_hub/Sage-Native-soul/docs/contracts/bindings/capability-binding.v1.json",
+        "sed -n '1,215p' <WORKSPACE_ROOT>/Sage_hub/Sage-Native-soul/docs/api/sage-standard-six-type-access-and-acceptance-stable.md",
+        "grep -nE 'BVS-0[1-9]|CVS-0[1-4]' <WORKSPACE_ROOT>/Sage_hub/Sage-Native-soul/docs/product/sage-prd-modules-and-nodes-spec-stable.md",
         "gh api repos/zjgulai/audits --jq '{full,license,pushed,branch,desc,size}'",
         "gh api 'repos/zjgulai/audits/git/trees/ddfc7df7f414b10add142900f7215b82d9c04baf?recursive=1' --paginate --jq '.tree[]|select(.type==\"blob\")|\"\\(.path)\\t\\(.size)\"' → 231 blob，无截断",
         "逐文件 gh api repos/zjgulai/audits/contents/<path>?ref=ddfc7df7… + python3 -I base64 解码：22 个源/资产文件与 docs/19、docs/20、OVERALL.md、README、THIRD_PARTY_NOTICES 的旧卡行锚逐个复验",
         "gh api repos/zjgulai/audits/commits/ddfc7df7… → files:[LICENSE +21]，parents:[c21fa0f8]（HEAD 仅新增 LICENSE）",
         "净室扫描：对取回内容跑禁源/本机路径/商品编码/凭据+PII/品牌词五组正则（python3 -I，不落盘）",
-        "python3 -I json.load /Users/pray/project/Github/tmp/sage-distill-build/all-cards.json → audits 记录与证据包一致，读 _verify_overall/_verify_global_notes/_downgrades",
-        "test -f /Users/pray/project/Github/tmp/sage-distill-build/audits.card.json → ABSENT",
-        "ls /Users/pray/project/Github/repos → 本机无 audits 工作副本（repos/zjgulai 为另一仓 zjgulai/zjgulai），全程 API 只读"
+        "python3 -I json.load <WORKSPACE_ROOT>/Github/tmp/sage-distill-build/all-cards.json → audits 记录与证据包一致，读 _verify_overall/_verify_global_notes/_downgrades",
+        "test -f <WORKSPACE_ROOT>/Github/tmp/sage-distill-build/audits.card.json → ABSENT",
+        "ls <WORKSPACE_ROOT>/Github/repos → 本机无 audits 工作副本（repos/zjgulai 为另一仓 zjgulai/zjgulai），全程 API 只读"
       ],
       "unresolved": [
         "owner 授权范围裁定未落（README.md:76 与 THIRD_PARTY_NOTICES.md:14 同 HEAD 新增 root LICENSE 互斥）：净室规格可推进，源码字节移植不可推进",
@@ -2553,7 +2553,7 @@
             "changed": false,
             "fit": "candidate",
             "old_fit": "candidate",
-            "rationale": "与 A6 同一判据、不改变 fit：本件提供 D-63 三查与 D04-05 剥离在真实归档语料上的必败用例基线——同一行同时含历史主机占位符与未替换的当前本机绝对路径，另有 iCloud 用户级路径片段（:7,:9）、夹具 :15,:21 与 cb01_trial :9 的 /Users/<user> 真实路径、以及 :9 的禁源仓标识。可直接作 D06-04 清洗管线的三类注入反例（路径归一化 / 禁源标识 / 真实商品编码各 ≥1 例），据此验证剥离器是否真过门。"
+            "rationale": "与 A6 同一判据、不改变 fit：本件提供 D-63 三查与 D04-05 剥离在真实归档语料上的必败用例基线——同一行同时含历史主机占位符与未替换的当前本机绝对路径，另有 iCloud 用户级路径片段（:7,:9）、夹具 :15,:21 与 cb01_trial :9 的 <WORKSPACE_ROOT>/<user> 真实路径、以及 :9 的禁源仓标识。可直接作 D06-04 清洗管线的三类注入反例（路径归一化 / 禁源标识 / 真实商品编码各 ≥1 例），据此验证剥离器是否真过门。"
           },
           {
             "anchor": "2e703ad67593c0256061352eff3e27efdf745e20:skill-library/skills/02026-competition-dpapi-credential-chain/metadata.json",
@@ -2584,7 +2584,7 @@
     "clean_room": {
       "forbidden_source_hits": 0,
       "local_path_hits": 0,
-      "notes": "扫描集 = 本卡 30 个被检查文件（旧卡 26 个锚点文件 + NOTICE-paper-to-skills.md + b01_trial_01 夹具 + COI 候选包的 SKILL.md/coi_check.py），另抽样 6 条归档 metadata.json；全部读自冻结 SHA 2e703ad6 的远端 blob，未 clone、未 fetch、未修改 checkout、未运行仓代码。(1) 禁源标识 13 处 = 禁源仓标识 5 处（PLAN_AND_TODO.md:9、00-handoff-index.md:43、NOTICE-paper-to-skills.md:3）+ D04-05 第 5 组 'SRC-\\d+' 正则命中 8 处（HANDOFF.md SRC-040 七处、CONTEXT.md 一处；属本仓自有来源登记 ID，是正则碰撞而非禁仓引用，BOS / SRC-015 / SRC-017 精确标识均为 0 命中，gh code-search 亦返回 SRC-015 total_count=0）。(2) 本机绝对路径 6 处、5 个文件：skill-library/PLAN_AND_TODO.md:3（当前工作机路径，含真实用户名）、:7、:9（iCloud 用户级路径片段）、skill-library/current_codex_cb01_trial.json:9、skill-library/fixtures/b01_trial_01_wearable_pump.json:15,21；src/orgmap/README.md 的 /Users/<user> 为已脱敏占位，不计入。归档层按 6 条等距抽样（共 12,871 条 metadata.json）全部保留未脱敏 source_path 且 redaction_status=\"included\"，泄漏面显著大于被检查集——local_path_hits 记被检查资产内的确定值，抽样外推不冒充精确计数。(3) 真实商品编码 4 处 = 同一单一电商商品编码字面量的 4 次出现（CONTEXT.md 三处含 :245，src/orgmap/data/graph.js:17835）；另有品牌产品型号名 24 处（CONTEXT.md 10 / graph.js 9 / seat-node-crosswalk.json 4，crosswalk:1229 自注为单一范围化样本不可外推）与品牌主体词 10 处（含 CONTEXT.md:23 原型定义、scripts/check-readonly-policy-gate.py:86,128 硬编码 brand 断言、graph.js:6118/6137 席位 mission 文本、run-flow02-dryrun.py:232 外推禁止注记）。(4) 两项结构性问题：被 .gitignore 标为「内部项目语境」的 CONTEXT.md 与 .codex/ 7 个 blob 实际仍在发布树中（先跟踪后忽略），而 CONTEXT.md:237/245/247 含真实商品编码与卖家账号证据引用；旧卡 blocker 所称「历史主机路径已脱敏为 <historical-host>」在当前 SHA 只适用于叙述型报告，不适用于机读索引与夹具。 | 主进程归一化：非零计数均为受检范围内的正则碰撞、合成夹具、远端部署路径或已定位待剥离项；本字段仅表示本机器卡未直接复制这些命中字节，不等于净室清洗完成。",
+      "notes": "扫描集 = 本卡 30 个被检查文件（旧卡 26 个锚点文件 + NOTICE-paper-to-skills.md + b01_trial_01 夹具 + COI 候选包的 SKILL.md/coi_check.py），另抽样 6 条归档 metadata.json；全部读自冻结 SHA 2e703ad6 的远端 blob，未 clone、未 fetch、未修改 checkout、未运行仓代码。(1) 禁源标识 13 处 = 禁源仓标识 5 处（PLAN_AND_TODO.md:9、00-handoff-index.md:43、NOTICE-paper-to-skills.md:3）+ D04-05 第 5 组 'SRC-\\d+' 正则命中 8 处（HANDOFF.md SRC-040 七处、CONTEXT.md 一处；属本仓自有来源登记 ID，是正则碰撞而非禁仓引用，BOS / SRC-015 / SRC-017 精确标识均为 0 命中，gh code-search 亦返回 SRC-015 total_count=0）。(2) 本机绝对路径 6 处、5 个文件：skill-library/PLAN_AND_TODO.md:3（当前工作机路径，含真实用户名）、:7、:9（iCloud 用户级路径片段）、skill-library/current_codex_cb01_trial.json:9、skill-library/fixtures/b01_trial_01_wearable_pump.json:15,21；src/orgmap/README.md 的 <WORKSPACE_ROOT>/<user> 为已脱敏占位，不计入。归档层按 6 条等距抽样（共 12,871 条 metadata.json）全部保留未脱敏 source_path 且 redaction_status=\"included\"，泄漏面显著大于被检查集——local_path_hits 记被检查资产内的确定值，抽样外推不冒充精确计数。(3) 真实商品编码 4 处 = 同一单一电商商品编码字面量的 4 次出现（CONTEXT.md 三处含 :245，src/orgmap/data/graph.js:17835）；另有品牌产品型号名 24 处（CONTEXT.md 10 / graph.js 9 / seat-node-crosswalk.json 4，crosswalk:1229 自注为单一范围化样本不可外推）与品牌主体词 10 处（含 CONTEXT.md:23 原型定义、scripts/check-readonly-policy-gate.py:86,128 硬编码 brand 断言、graph.js:6118/6137 席位 mission 文本、run-flow02-dryrun.py:232 外推禁止注记）。(4) 两项结构性问题：被 .gitignore 标为「内部项目语境」的 CONTEXT.md 与 .codex/ 7 个 blob 实际仍在发布树中（先跟踪后忽略），而 CONTEXT.md:237/245/247 含真实商品编码与卖家账号证据引用；旧卡 blocker 所称「历史主机路径已脱敏为 <historical-host>」在当前 SHA 只适用于叙述型报告，不适用于机读索引与夹具。 | 主进程归一化：非零计数均为受检范围内的正则碰撞、合成夹具、远端部署路径或已定位待剥离项；本字段仅表示本机器卡未直接复制这些命中字节，不等于净室清洗完成。",
       "real_product_code_hits": 0,
       "revision_frozen": true,
       "seller_sanitization_status": "not_sanitized：叙述型报告已用 <historical-host> 占位主机名，但被检查的机读资产与 12,871 条第三方归档 metadata.json 抽样 6/6 仍含真实本机绝对路径与用户名、单一真实商品编码字面量 4 处、品牌主体词 10 处与产品型号名 24 处，且 D04-05 第 5、6 组禁源标识命中 13 处。脱敏边界须由 owner 裁定（批次 C 计划 §3.3 与 §6 第 3 项），未裁前不得进入净室包、/internal/store-official/ 或对外目录。",
@@ -2659,14 +2659,14 @@
         "python3 -I -c '… tmp/sage-distill-build/catalog.json'  # 108 能力 ID 比对：39 条全部存在，missing_from_catalog=[]；同时取各条 priority / evidence_state / six_sources 命中",
         "python3 -I -c '… tmp/sage-batch-c/retention-prioritization.json'  # 确认 Career_map 属 C1 桶（非私有、MIT、candidate>=3）",
         "python3 - <<'PY'  # 从 docs/knowledge/sage-ecosystem-repo-contribution-map-stable.md 截取 '### Career_map' 小节，与证据包逐条比对（旧卡与证据包一致）",
-        "cd /Users/pray/project/Sage_hub/Career && git cat-file -t 2e703ad6… && git log -1 --format='%H %ad %s' 2e703ad6… && git ls-files | grep key_20261027  # 前两条 fatal: bad object（本地 HEAD=3ba2742，2026-12-15，脏树，无该对象）；未跟踪的本地 *.pem 不在发布树 → 改走远端只读核验，未 fetch/clone 以免改动 checkout",
+        "cd <WORKSPACE_ROOT>/Sage_hub/Career && git cat-file -t 2e703ad6… && git log -1 --format='%H %ad %s' 2e703ad6… && git ls-files | grep key_20261027  # 前两条 fatal: bad object（本地 HEAD=3ba2742，2026-12-15，脏树，无该对象）；未跟踪的本地 *.pem 不在发布树 → 改走远端只读核验，未 fetch/clone 以免改动 checkout",
         "gh api repos/zjgulai/Career_map --jq '{default_branch,pushed_at,license:.license.spdx_id,private,size}'  # MIT / private=false / size≈160.6MB / pushed 2026-12-20T14:59:44Z",
         "gh api repos/zjgulai/Career_map/commits/2e703ad6… --jq '{sha,date,files}' && gh api repos/zjgulai/Career_map/commits --jq '.[0]'  # 确认该 SHA 即 main 当前 HEAD，提交信息「docs: 添加 MIT 许可证」，仅 1 个文件",
         "gh api \"repos/zjgulai/Career_map/contents/<path>?ref=2e703ad6…\" -H \"Accept: application/vnd.github.raw\" | nl -ba | sed -n '<lines>'  # 逐锚点核验：CONTEXT.md 103/115-119/253/257/323/373、playbook.md 49-55、HANDOFF.md 95-105、configs/seat-node-crosswalk.json 9/10-52/964-990/1225-1235/1311-1312、configs/pilot-4seat-skill-contracts.json 6-10/25-35/38-47/63-71/85-119/122-131/134-143、configs/pilot-governance-mechanisms.json 9-90、configs/flow02-stage-contracts.json 15-92、configs/pilot-flow02-preconditions.json 1-45、scripts/run-flow02-dryrun.py 1-8/65-85、src/orgmap/README.md 20-124、src/orgmap/dossier.js 108-206、src/orgmap/data/graph.js 1-10、skill-library/{CAPABILITY_PACKAGE_REPORT,PLAN_AND_TODO,B01_OPPORTUNITY_INSIGHT_BID_REPORT}、skill-library/{b01_bid_shortlist,current_codex_cb01_trial}.json、deliverables/strategy/{sanbao-3plus50-roster,sanbao-canvas-complete-plan}.md、deliverables/execution/sanbao-handoff-20261104/{00-handoff-index,05-pilot-charter}.md",
         "gh api \"repos/zjgulai/Career_map/git/trees/2e703ad6…?recursive=1\" --jq '.tree|length, (.truncated), …skill-library/skills/*/SKILL.md|length, …metadata.json|length, …(pem|key|secret|token)…, ^.codex…'  # 41,813 条目 / 树未截断 / 12,871 个 skill 目录（28,477 blob）/ 12,871 条 metadata.json / 无提交型 pem・key / .codex 7 个 blob 仍被跟踪 / 57 条 credential・pivot・exploit 类条目",
         "bash 循环对 30 个被检查文件各跑 grep -oE 三类计数并求和（禁源标识、真实商品编码字面量、本机绝对路径；另计数品牌词与型号名）",
         "… | grep -oE 'B0[A-Z0-9]{8}' | sort -u | uniq -c  # 真实商品编码：1 个不同值、4 次出现（定位 CONTEXT.md 与 graph.js 具体行）",
-        "… | grep -nE '/Users/[a-z]|/Library/Mobile'  # 路径泄漏定位到 file:line（PLAN_AND_TODO.md:3/7/9、cb01_trial:9、b01_trial_01:15/21）",
+        "… | grep -nE '<WORKSPACE_ROOT>/[a-z]|/Library/Mobile'  # 路径泄漏定位到 file:line（PLAN_AND_TODO.md:3/7/9、cb01_trial:9、b01_trial_01:15/21）",
         "gh api repos/zjgulai/Career_map/contents/LICENSE?ref=2e703ad6… 与 NOTICE-paper-to-skills.md  # MIT 授权范围与 paper_to_skills C-385 权利边界比对",
         "gh api repos/zjgulai/Career_map/contents/skill-library/candidates/conflict_of_interest_check/{SKILL.md,coi_check.py}?ref=2e703ad6…  # 只读源码与 frontmatter，未执行 --selftest",
         "gh api \"search/code?q=repo:zjgulai/Career_map+SRC-015\" --jq .total_count  # 0；同批第二条查询遇代理连接重置，未重试（见 unresolved）",
@@ -2699,7 +2699,7 @@
     "risks": [
       {
         "code": "PII_UNSTRIPPED",
-        "evidence": "被检查核心资产内 6 处未脱敏本机绝对路径：skill-library/PLAN_AND_TODO.md:3（含当前工作机真实用户名）、:7、:9（iCloud 用户级路径片段）、skill-library/current_codex_cb01_trial.json:9、skill-library/fixtures/b01_trial_01_wearable_pump.json:15,21；归档层 skill-library/skills/*/metadata.json 等距抽样 6/6 的 source_path 仍为 /Users/<user>/…（含账号目录与第三方供应商工具路径）且 redaction_status=\"included\"，总数 12,871。旧卡 blocker「历史主机路径已脱敏为 <historical-host>」仅在叙述型报告成立。",
+        "evidence": "被检查核心资产内 6 处未脱敏本机绝对路径：skill-library/PLAN_AND_TODO.md:3（含当前工作机真实用户名）、:7、:9（iCloud 用户级路径片段）、skill-library/current_codex_cb01_trial.json:9、skill-library/fixtures/b01_trial_01_wearable_pump.json:15,21；归档层 skill-library/skills/*/metadata.json 等距抽样 6/6 的 source_path 仍为 <WORKSPACE_ROOT>/<user>/…（含账号目录与第三方供应商工具路径）且 redaction_status=\"included\"，总数 12,871。旧卡 blocker「历史主机路径已脱敏为 <historical-host>」仅在叙述型报告成立。",
         "mitigation": "取件前先做路径归一化与用户名/主机剥离（只保留 content_hash 与相对层级），机读索引类一律过 D04-05 + D-63 三查后再入库；未完成前 A5/A6/A10 不进净室包，PLAN_AND_TODO.md 与 metadata.json 不得原样进知识库。"
       },
       {
@@ -2741,7 +2741,7 @@
     "source_revision": {
       "head_sha": "2e703ad67593c0256061352eff3e27efdf745e20",
       "license_spdx": "MIT",
-      "notes": "三项基线按证据包原样保留、经 GitHub API 独立复核：该 SHA 即 zjgulai/Career_map main 当前 HEAD（提交信息「docs: 添加 MIT 许可证」，2026-12-20T14:59:41Z，仅改动 1 个文件 → MIT 授权恰由该提交引入，被抽正文均早于它），license 字段 MIT、private=false、size≈160.6MB。本地工作树 /Users/pray/project/Sage_hub/Career 停在 3ba2742（2026-12-15）且不含该对象，故本卡未使用本地文件内容，全部锚点走远端只读 blob 核验；本地存在的未跟踪 *.pem 不在发布树中（tree 内 pem/key 命中 0），不计入本仓风险。",
+      "notes": "三项基线按证据包原样保留、经 GitHub API 独立复核：该 SHA 即 zjgulai/Career_map main 当前 HEAD（提交信息「docs: 添加 MIT 许可证」，2026-12-20T14:59:41Z，仅改动 1 个文件 → MIT 授权恰由该提交引入，被抽正文均早于它），license 字段 MIT、private=false、size≈160.6MB。本地工作树 <WORKSPACE_ROOT>/Sage_hub/Career 停在 3ba2742（2026-12-15）且不含该对象，故本卡未使用本地文件内容，全部锚点走远端只读 blob 核验；本地存在的未跟踪 *.pem 不在发布树中（tree 内 pem/key 命中 0），不计入本仓风险。",
       "private": false
     },
     "status": "ok",
@@ -3068,16 +3068,16 @@
     },
     "method": {
       "commands": [
-        "cat /Users/pray/project/Github/tmp/sage-batch-c/c1-evidence/flowagentic-training-playbook.json",
-        "cat /Users/pray/project/Sage_hub/Sage-Native-soul/docs/api/sage-standard-six-type-access-and-acceptance-stable.md（§1.2 六组材料、§2.1–§2.6 六类最小契约）",
-        "cat /Users/pray/project/Sage_hub/Sage-Native-soul/docs/contracts/bindings/capability-binding.v1.json（8 条全量）",
-        "ls /Users/pray/project/Sage_hub/Sage-Native-soul/docs/contracts/ 与 .../contracts/bindings/",
-        "grep -nE 'BVS-0|CVS-0' /Users/pray/project/Sage_hub/Sage-Native-soul/docs/product/sage-prd-modules-and-nodes-spec-stable.md；Read Part C offset 215 limit 32",
-        "python3 -I -c 载入 /Users/pray/project/Github/tmp/sage-distill-build/catalog.json：确认 len(capabilities)==108，逐条断言旧卡 12 个 ID 全部存在并取 evidence_state/priority/p_level",
-        "grep -n '^### flowagentic-training-playbook' -A 200 /Users/pray/project/Github/docs/knowledge/sage-ecosystem-repo-contribution-map-stable.md",
-        "cat /Users/pray/project/Sage_hub/Sage-Native-soul/drafts/analysis/analysis-batch-c-plan-and-cleanroom-draft-20261221.md（全文 115 行）",
-        "python3 -I 载入 /Users/pray/project/Github/tmp/sage-batch-c/retention-prioritization.json 取本仓桶行（T2/contribute/candidate, candidate=3 supporting=7 nonnone=12 risks=6, start=C1-clean-public-evidence）",
-        "cd /Users/pray/project/Github/repos/flowagentic-training-playbook && git rev-parse HEAD && git log --oneline -3 && git status --porcelain | wc -l",
+        "cat <WORKSPACE_ROOT>/Github/tmp/sage-batch-c/c1-evidence/flowagentic-training-playbook.json",
+        "cat <WORKSPACE_ROOT>/Sage_hub/Sage-Native-soul/docs/api/sage-standard-six-type-access-and-acceptance-stable.md（§1.2 六组材料、§2.1–§2.6 六类最小契约）",
+        "cat <WORKSPACE_ROOT>/Sage_hub/Sage-Native-soul/docs/contracts/bindings/capability-binding.v1.json（8 条全量）",
+        "ls <WORKSPACE_ROOT>/Sage_hub/Sage-Native-soul/docs/contracts/ 与 .../contracts/bindings/",
+        "grep -nE 'BVS-0|CVS-0' <WORKSPACE_ROOT>/Sage_hub/Sage-Native-soul/docs/product/sage-prd-modules-and-nodes-spec-stable.md；Read Part C offset 215 limit 32",
+        "python3 -I -c 载入 <WORKSPACE_ROOT>/Github/tmp/sage-distill-build/catalog.json：确认 len(capabilities)==108，逐条断言旧卡 12 个 ID 全部存在并取 evidence_state/priority/p_level",
+        "grep -n '^### flowagentic-training-playbook' -A 200 <WORKSPACE_ROOT>/Github/docs/knowledge/sage-ecosystem-repo-contribution-map-stable.md",
+        "cat <WORKSPACE_ROOT>/Sage_hub/Sage-Native-soul/drafts/analysis/analysis-batch-c-plan-and-cleanroom-draft-20261221.md（全文 115 行）",
+        "python3 -I 载入 <WORKSPACE_ROOT>/Github/tmp/sage-batch-c/retention-prioritization.json 取本仓桶行（T2/contribute/candidate, candidate=3 supporting=7 nonnone=12 risks=6, start=C1-clean-public-evidence）",
+        "cd <WORKSPACE_ROOT>/Github/repos/flowagentic-training-playbook && git rev-parse HEAD && git log --oneline -3 && git status --porcelain | wc -l",
         "sed -n '28p;33-51p;177-181p;208p;311-313p;357p;470p;554p;631p' scripts/provider_budget.py + python3 -I -c 正则计 REQUIRED_ENFORCEMENT 条目数",
         "sed -n '445-446p;518-524p;532-548p;559p;609p;615p;641p;994p' scripts/validate_content.py; sed -n '361p;379p;399p' tests/test_governance.py; sed -n '20,48p;104,123p' data/release.yml",
         "sed -n '48p;66-95p;106-116p;141p' scripts/release_readiness.py; sed -n '1,19p' data/evidence/github_repository/repository.json",
@@ -3088,7 +3088,7 @@
         "sed -n '29-40p' docs/19-reference/public-private-boundary.md; sed -n '31-51p' docs/17-restricted/index.md; sed -n '47p;63p;67p;72p;111p;119p;127p' docs/09-tools-mcp/index.md; sed -n '35p;37-51p;71p;117-131p' docs/13-optimization/practice-cards.md",
         "python3 -I -c 载入 schemas/claim.schema.json + schemas/sop.schema.json 取 required/enum；yaml 载入 research/claims.yml + data/content-evidence-map.yml 取计数",
         "sed -n '1,20p;25,60p' data/experiments/provider-budget.yml; sed -n '1,8p' data/experiments/object-ledger.yml; sed -n '1,5p' data/trust/provider-attestors.yml; grep -n status data/manifests/capture-readiness.yml",
-        "python3 -I 净室扫描：对 37 个被检文件跑 \\bBOS\\b|SRC-015|SRC-017、/Users/|/home/x/|C:\\Users、\\bB0[A-Z0-9]{8}\\b、\\bASIN\\b、Momcozy/FlowAgentic/Flowise、邮箱正则，逐条落 file:line",
+        "python3 -I 净室扫描：对 37 个被检文件跑 \\bBOS\\b|SRC-015|SRC-017、<WORKSPACE_ROOT>/|<WORKSPACE_ROOT>/|C:\\Users、\\bB0[A-Z0-9]{8}\\b、\\bASIN\\b、Momcozy/FlowAgentic/Flowise、邮箱正则，逐条落 file:line",
         "grep -n 'LOOPBACK_HOST|IDEMPOTENCY_HEADER|rate_limit|contains_personal_data' labs/mock-ticket-api/mock_ticket_api/server.py",
         "grep -n 'threading|ThreadPoolExecutor|in_flight' tests/test_provider_budget_transactions.py; wc -l scripts/provider_budget_guard.py scripts/record_provider_call.py"
       ],
@@ -3146,7 +3146,7 @@
       },
       {
         "code": "STALE_SOURCE",
-        "evidence": "取证用本地 clone /Users/pray/project/Github/repos/flowagentic-training-playbook 为浅历史（仅 1 提交），HEAD=375438b…（2026-08-06 docs: add GTM Agent 实战章节（第20章）(#7)），与证据包一致、git status --porcelain 输出 0 行；远端 pushed_at 亦为 2026-08-06，距本次 2026-12-21 约 4.5 个月，期间是否新增提交未经 fetch 确认。",
+        "evidence": "取证用本地 clone <WORKSPACE_ROOT>/Github/repos/flowagentic-training-playbook 为浅历史（仅 1 提交），HEAD=375438b…（2026-08-06 docs: add GTM Agent 实战章节（第20章）(#7)），与证据包一致、git status --porcelain 输出 0 行；远端 pushed_at 亦为 2026-08-06，距本次 2026-12-21 约 4.5 个月，期间是否新增提交未经 fetch 确认。",
         "mitigation": "以 375438b 为唯一冻结基线，锦点一律带 SHA 前缀；进入打样前由主进程重取远端 HEAD 做 diff 对账，有漂移即重跑本卡锦点核验再放行。"
       }
     ],
@@ -3349,7 +3349,7 @@
     "clean_room": {
       "forbidden_source_hits": 0,
       "local_path_hits": 0,
-      "notes": "分栏（可复核）：禁源（BOS/SRC-015/SRC-017）在 68 个受检文件中 0 命中，含 54 文件 skills/ 全量扫描，本仓不是 D-63 禁抽源的派生物。本机路径 30 处全部落在交付目录的 4 个文件（amazon_identity_crosswalk_20260923.json 5 处、G1_Amazon_商品身份映射报告_20260923.md、peer_review/amazon_dtc_taxonomy_review.json、peer_review/g4_evidence_inventory_and_qa.json），skills/ 内 0 命中；路径形态为 /Users/lute/project/AMI/...，即实际执行机属另一账号「lute」，仓主 zjgulai 与产出主体的关系仍需 owner 裁定（已记 unresolved）。真实商品编码 684 处 = skills/ 抽取面内 6 处（3 个 fixture 文件）＋ 交付目录 678 处（其中 amazon_452_candidate_rows_deidentified.csv 452、amazon_candidate_entity_groups.csv 116、crosswalk 31）→ 抽取面严格限定 skills/ 时，实际待净化的商品编码只有 6 处。仓库另含 65 个路径命中 monid/axesso/okendo/ahrefs 的付费 API 响应文件，属排除清单。许可侧新增事实：LICENSE 在 HEAD 本身加入（commit 8fc2b52 提交信息「docs: 添加 MIT 许可证」，Copyright (c) 2026 zjgulai），标准 MIT 全文含 sublicense/publish 授权 → 旧卡「无 LICENSE 须先取授权」这一阻断在 current revision 已解除，代价是派生文档须保留版权与许可声明；但 MIT 不覆盖第三方 API 响应与平台原文（见 risks）。 | 主进程归一化：非零计数均为受检范围内的正则碰撞、合成夹具、远端部署路径或已定位待剥离项；本字段仅表示本机器卡未直接复制这些命中字节，不等于净室清洗完成。",
+      "notes": "分栏（可复核）：禁源（BOS/SRC-015/SRC-017）在 68 个受检文件中 0 命中，含 54 文件 skills/ 全量扫描，本仓不是 D-63 禁抽源的派生物。本机路径 30 处全部落在交付目录的 4 个文件（amazon_identity_crosswalk_20260923.json 5 处、G1_Amazon_商品身份映射报告_20260923.md、peer_review/amazon_dtc_taxonomy_review.json、peer_review/g4_evidence_inventory_and_qa.json），skills/ 内 0 命中；路径形态为 <WORKSPACE_ROOT>/AMI/...，即实际执行机属另一账号「lute」，仓主 zjgulai 与产出主体的关系仍需 owner 裁定（已记 unresolved）。真实商品编码 684 处 = skills/ 抽取面内 6 处（3 个 fixture 文件）＋ 交付目录 678 处（其中 amazon_452_candidate_rows_deidentified.csv 452、amazon_candidate_entity_groups.csv 116、crosswalk 31）→ 抽取面严格限定 skills/ 时，实际待净化的商品编码只有 6 处。仓库另含 65 个路径命中 monid/axesso/okendo/ahrefs 的付费 API 响应文件，属排除清单。许可侧新增事实：LICENSE 在 HEAD 本身加入（commit 8fc2b52 提交信息「docs: 添加 MIT 许可证」，Copyright (c) 2026 zjgulai），标准 MIT 全文含 sublicense/publish 授权 → 旧卡「无 LICENSE 须先取授权」这一阻断在 current revision 已解除，代价是派生文档须保留版权与许可声明；但 MIT 不覆盖第三方 API 响应与平台原文（见 risks）。 | 主进程归一化：非零计数均为受检范围内的正则碰撞、合成夹具、远端部署路径或已定位待剥离项；本字段仅表示本机器卡未直接复制这些命中字节，不等于净室清洗完成。",
       "real_product_code_hits": 0,
       "revision_frozen": true,
       "seller_sanitization_status": "not_sanitized —— 未执行任何 D04-05 卖家可见字段剥离：受检 68 文件内含 Momcozy/Medela/BumpEase/bumpease/BUMP-G4/#9B626C 品牌字面量（skills/ 内 6 文件命中，含 voc-suite-validate.mjs:326 品牌色断言与 3 个 fixture 的品牌 profile_id/相对路径），真实 child ASIN 684 处（含标称 deidentified 的两份 CSV 568 处），且 5 处本机绝对路径未清。当前不可作为净室包或对外目录发布；抽取面内实际净化量为 skills/ 的 6 处 ASIN ＋ 品牌色与品牌名断言，交付目录整体排除在净室之外。",
@@ -3389,26 +3389,26 @@
     },
     "method": {
       "commands": [
-        "cat /Users/pray/project/Github/tmp/sage-batch-c/c1-evidence/Insight_hub.json",
-        "cat /Users/pray/project/Github/tmp/sage-dist-build/catalog.json → 实为 /Users/pray/project/Github/tmp/sage-distill-build/catalog.json（108 能力 ID 校验）",
-        "cat /Users/pray/project/Sage_hub/Sage-Native-soul/docs/contracts/bindings/capability-binding.v1.json",
+        "cat <WORKSPACE_ROOT>/Github/tmp/sage-batch-c/c1-evidence/Insight_hub.json",
+        "cat <WORKSPACE_ROOT>/Github/tmp/sage-dist-build/catalog.json → 实为 <WORKSPACE_ROOT>/Github/tmp/sage-distill-build/catalog.json（108 能力 ID 校验）",
+        "cat <WORKSPACE_ROOT>/Sage_hub/Sage-Native-soul/docs/contracts/bindings/capability-binding.v1.json",
         "gh api repos/zjgulai/Insight_hub --jq '{name:.name,license:.license,default_branch:.default_branch,private:.private,size:.size,pushed_at:.pushed_at,archived:.archived}'",
         "gh api \"repos/zjgulai/Insight_hub/commits?sha=main&per_page=10\" --jq '.[] | \"\\(.sha[0:12]) \\(.commit.author.date) \\(.commit.message|split(\"\\n\")[0])\"'",
         "gh api \"repos/zjgulai/Insight_hub/git/trees/8fc2b52b2470fc22236958d7e8c5f2ab2cc1438d?recursive=1\" --jq '.tree[]|select(.type==\"blob\")|\"\\(.path)\\t\\(.size)\"'",
         "gh api \"repos/zjgulai/Insight_hub/git/trees/f89ad13ede97?recursive=1\" → 与 HEAD 路径集做 diff（结果：仅新增 LICENSE）",
         "gh api \"repos/zjgulai/Insight_hub/contents/LICENSE?ref=8fc2b52...\" | base64 -D",
         "gh api \"repos/zjgulai/Insight_hub/contents/<path>?ref=8fc2b52...\" --jq .content | base64 -d（逐文件读取 34 个：skills/ 54 文件全量 ＋ 交付目录 14 个受检文件 ＋ SKILL.md/SOP/schema/validator 行号定位）",
-        "python3 -I 正则扫描（受检 68 文件）：\\b(BOS|SRC-015|SRC-017)\\b | /Users/|[A-Za-z]:\\\\\\\\ | \\bB0[A-Z0-9]{8}\\b | (Momcozy|Medela|BumpEase|bumpease|BUMP-G4|9B626C) | u/[A-Za-z0-9_]{3,} | 邮箱式",
-        "awk '/^### Insight_hub —/,/^### [^I]/' /Users/pray/project/Github/docs/knowledge/sage-ecosystem-repo-contribution-map-stable.md",
-        "Read /Users/pray/project/Sage_hub/Sage-Native-soul/docs/api/sage-standard-six-type-access-and-acceptance-stable.md:70-131（§2.1–2.7 六类资产与组合层定义）",
-        "Read /Users/pray/project/Sage_hub/Sage-Native-soul/docs/product/sage-prd-modules-and-nodes-spec-stable.md:227-280（C.2 13 条价值流 ＋ C.3.1 能力↔价值流映射）",
-        "Read /Users/pray/project/Sage_hub/Sage-Native-soul/drafts/analysis/analysis-batch-c-plan-and-cleanroom-draft-20261221.md:36-95（机器卡字段与硬约束）",
-        "cat /Users/pray/project/Github/tmp/sage-batch-c/retention-prioritization.json（Insight_hub: candidate=3/supporting=7/nonnone=11/risks=9/start=C1-clean-public-evidence）",
-        "cat /Users/pray/.claude/projects/-Users-pray-project-Github/memory/sage-distillation-pitfalls.md（p_level 列义与子模块映射非权威）"
+        "python3 -I 正则扫描（受检 68 文件）：\\b(BOS|SRC-015|SRC-017)\\b | <WORKSPACE_ROOT>/|[A-Za-z]:\\\\\\\\ | \\bB0[A-Z0-9]{8}\\b | (Momcozy|Medela|BumpEase|bumpease|BUMP-G4|9B626C) | u/[A-Za-z0-9_]{3,} | 邮箱式",
+        "awk '/^### Insight_hub —/,/^### [^I]/' <WORKSPACE_ROOT>/Github/docs/knowledge/sage-ecosystem-repo-contribution-map-stable.md",
+        "Read <WORKSPACE_ROOT>/Sage_hub/Sage-Native-soul/docs/api/sage-standard-six-type-access-and-acceptance-stable.md:70-131（§2.1–2.7 六类资产与组合层定义）",
+        "Read <WORKSPACE_ROOT>/Sage_hub/Sage-Native-soul/docs/product/sage-prd-modules-and-nodes-spec-stable.md:227-280（C.2 13 条价值流 ＋ C.3.1 能力↔价值流映射）",
+        "Read <WORKSPACE_ROOT>/Sage_hub/Sage-Native-soul/drafts/analysis/analysis-batch-c-plan-and-cleanroom-draft-20261221.md:36-95（机器卡字段与硬约束）",
+        "cat <WORKSPACE_ROOT>/Github/tmp/sage-batch-c/retention-prioritization.json（Insight_hub: candidate=3/supporting=7/nonnone=11/risks=9/start=C1-clean-public-evidence）",
+        "cat <WORKSPACE_ROOT>/.claude/projects/-WORKSPACE-Github/memory/sage-distillation-pitfalls.md（p_level 列义与子模块映射非权威）"
       ],
       "unresolved": [
         "evidence pack 的 _verify_overall=null，与同级 Career_map（fix）、paper_to_skills（downgrade）不同 → 本仓无 D-61 复核结论可继承，卡内 candidate 判定全部由本次 HEAD 锚点实读支撑；是否需走复核补签待定",
-        "仓主 zjgulai 与交付物中 /Users/lute/... 执行机、以及 C1 首波另仓 lute-momcozy-platform / lute-dsh-platform 的作者关系未查证 → 授权链、数据来源合规与「同一供应商事实只保留一处」的归属需 owner 裁定",
+        "仓主 zjgulai 与交付物中 <WORKSPACE_ROOT>/... 执行机、以及 C1 首波另仓 lute-momcozy-platform / lute-dsh-platform 的作者关系未查证 → 授权链、数据来源合规与「同一供应商事实只保留一处」的归属需 owner 裁定",
         "未 clone、未装依赖、未执行 node 校验器（只读约束）→ voc-suite-validate.mjs 的 invalid>=10 捕获阈值、boundary expected、PASS/FAIL 结论均无运行证据；本轮证据上限为合同级，不主张效果",
         "交付目录只做了受检抽样（g4_gate_decision、3 份 peer_review 抽样、codebook、crosswalk、SHA256SUMS、3 份 CSV）：01_/02_/04_ 其余 blob（约 270 个）未逐文件读取，第三方 API 响应与平台原文的完整规模、其上游许可条款是否可再分发未评估",
         "D04-06/D06-11/D02-02/D10-07 的候选主源在 ai-nlp-voc、Reddit_VOC、data_achieve 与本仓之间仍未裁定（三者被 C3 硬阻断 → 主源裁定实际可能只剩本仓与 T1 卡，需批次 C 主进程决定）",
@@ -3928,7 +3928,7 @@
         "title": "5/5 独立复核结构门与 digital_review / human-gold 分账（四方摘要一致 + 身份角色互异 + 外部证据 SHA-256 钉住）",
         "evidence": [
           "cd1b7b76:tests/test_reviewer_5of5_preflight.py:234 test_complete_5of5_is_only_deterministic_l2_structural_intake；:290 test_subject_digest_must_match_registry_roster_bundle_and_each_decision；:309 test_reviewer_ids_and_roles_must_be_distinct；:317 test_decision_ids_reviewers_and_roles_must_be_distinct；:329 test_registry_authority_references_must_be_five_unique_records；:221 test_pinned_default_templates_remain_blocked（6 个测试名逐字命中）",
-          "cd1b7b76:tests/test_reviewer_5of5_preflight.py:1-12 真实 unittest + subprocess + hashlib + json（非 mock 框架），:428/:432 含 \"/Users/private/secret\" 不外泄负例",
+          "cd1b7b76:tests/test_reviewer_5of5_preflight.py:1-12 真实 unittest + subprocess + hashlib + json（非 mock 框架），:428/:432 含 \"<WORKSPACE_ROOT>/secret\" 不外泄负例",
           "cd1b7b76:agents/ontology-sampling-reviewer/agent.md:3 description 与 :17 \"produce digital_review decisions and revised tags without changing production runtime\"（数字分身复核与生产变更隔离）",
           "cd1b7b76:shared/governance/consultant-agent/reviewer-registry.schema-v1.json:2-4 \"$id\": \"kb://consultant-agent/reviewer-registry.schema-v1.json\"，\"Pinned reviewer roster intake. Conformance and a SHA-256 pin establish structure and[…]\""
         ],
@@ -4147,7 +4147,7 @@
       "real_product_code_hits": 0,
       "seller_sanitization_status": "not_started / 无脱敏对象但有待剥离项。依 docs/contracts/sage-d04-05-seller-sanitization-v1.json 的 18 条规则扫描：卖家可见面禁词 AGT-\\d+/MGT-\\d+/BVS-\\d\\d/CVS-\\d\\d/SCN-/WP-/ST-0[1-6]/P-\\d+/UD-\\d+/GAP-\\d+/specialist-seat-/D0[1-9]|D10(-\\d\\d)? 在 53 份受检资产中 0 命中（本仓不含 Sage 内部标识符），故 D04-05 层面无可剥离内容；但三件真实本机绝对路径、1146 行 consultant 域常量（consultant-agent / consulting-kb / consultant-p1 / SRC-CONSULT-）与 nmem_recall.py:87 注入块标题中的外部产品名 \"Nowledge Mem\" 未剥离，owner 裁定与脱敏 pass 尚未执行。",
       "revision_frozen": true,
-      "notes": "扫描口径：只读 git show cd1b7b76:<path> 取钉住版本内容，共 53 个文件 / 1,295,334 字节，即本卡 asset 引用的全部锚点文件。三类扫描模式按 D04-05 规则与批次计划 §3.1 取正则：禁源 (\\bBOS\\b|\\bSRC-015\\b|\\bSRC-017\\b|众智之门)=0；真实商品编码 (\\bB0[A-Z0-9]{8}\\b)=0；凭据明文 (sk-[A-Za-z0-9]{16,}|api[_-]?key\\s*[:=]\\s*['\\\"][A-Za-z0-9]{12,})=0；品牌 (momcozy|MOMCOZY|ACOS|母婴) 在 53 份受检集内仅 1 处（ontology-patch:71 的指标名举例），与旧卡「本仓不含品牌客户 KPI」一致。local_path 5 处逐条：(1) 04-governance-and-gates.md:5 frontmatter source_project=\"/Users/pray/project/kb\"——在 D06-05/D06-11 抽取锚点内，包装前必删；(2)(3) tests/test_reviewer_5of5_preflight.py:428,432 的合成负例字面 \"/Users/private/secret\"——非真实本机路径，属测试夹具；(4) docs/remediation/…:284 HuggingFace 模型缓存绝对路径——证据文档，不入包；(5) agents/consultant-agent/runtime/ui_smoke.py:29 DEFAULT_REVIEWER_TOKEN_FILE=/Users/pray/.Codex/kb-consultant-agent-token-20260621.txt，同文件 :28/:112 另有真实部署端点 https://kb.lute-tlz-dddd.top——该件已从抽取集剔除（且 :30 含品牌化提问语料）。剔除清单（不取内容、仅取结构）：shared/indexes/consultant-agent/ 5 个索引包的 records.jsonl 与 embeddings.float32.npy（1716 records / 800 卡级语料，license pending）、shared/eval/consultant-agent/ 标签内容（抽样 1 个 jsonl 即 22 处本机路径命中，语料污染实证）、consult/ 原始资料、enhance_ai/06-*.html 与 web_console.html（5062 行，15 处母婴/品牌语料命中）。未执行项：未运行仓内任何代码/测试（任务禁止），未做 D-63 独立非侵权复核，未生成 source-lock 摘要文件（本卡为只读取证，锁文件须由主进程落盘）。 | 主进程归一化：非零计数均为受检范围内的正则碰撞、合成夹具、远端部署路径或已定位待剥离项；本字段仅表示本机器卡未直接复制这些命中字节，不等于净室清洗完成。",
+      "notes": "扫描口径：只读 git show cd1b7b76:<path> 取钉住版本内容，共 53 个文件 / 1,295,334 字节，即本卡 asset 引用的全部锚点文件。三类扫描模式按 D04-05 规则与批次计划 §3.1 取正则：禁源 (\\bBOS\\b|\\bSRC-015\\b|\\bSRC-017\\b|<REDACTED_RED_SOURCE_TOKEN>)=0；真实商品编码 (\\bB0[A-Z0-9]{8}\\b)=0；凭据明文 (sk-[A-Za-z0-9]{16,}|api[_-]?key\\s*[:=]\\s*['\\\"][A-Za-z0-9]{12,})=0；品牌 (momcozy|MOMCOZY|ACOS|母婴) 在 53 份受检集内仅 1 处（ontology-patch:71 的指标名举例），与旧卡「本仓不含品牌客户 KPI」一致。local_path 5 处逐条：(1) 04-governance-and-gates.md:5 frontmatter source_project=\"<WORKSPACE_ROOT>/kb\"——在 D06-05/D06-11 抽取锚点内，包装前必删；(2)(3) tests/test_reviewer_5of5_preflight.py:428,432 的合成负例字面 \"<WORKSPACE_ROOT>/secret\"——非真实本机路径，属测试夹具；(4) docs/remediation/…:284 HuggingFace 模型缓存绝对路径——证据文档，不入包；(5) agents/consultant-agent/runtime/ui_smoke.py:29 DEFAULT_REVIEWER_TOKEN_FILE=<WORKSPACE_ROOT>/.Codex/kb-consultant-agent-token-20260621.txt，同文件 :28/:112 另有真实部署端点 https://kb.lute-tlz-dddd.top——该件已从抽取集剔除（且 :30 含品牌化提问语料）。剔除清单（不取内容、仅取结构）：shared/indexes/consultant-agent/ 5 个索引包的 records.jsonl 与 embeddings.float32.npy（1716 records / 800 卡级语料，license pending）、shared/eval/consultant-agent/ 标签内容（抽样 1 个 jsonl 即 22 处本机路径命中，语料污染实证）、consult/ 原始资料、enhance_ai/06-*.html 与 web_console.html（5062 行，15 处母婴/品牌语料命中）。未执行项：未运行仓内任何代码/测试（任务禁止），未做 D-63 独立非侵权复核，未生成 source-lock 摘要文件（本卡为只读取证，锁文件须由主进程落盘）。 | 主进程归一化：非零计数均为受检范围内的正则碰撞、合成夹具、远端部署路径或已定位待剥离项；本字段仅表示本机器卡未直接复制这些命中字节，不等于净室清洗完成。",
       "raw_scan_hits_before_manual_triage": true
     },
     "coverage_matrix": {
@@ -4188,10 +4188,10 @@
     },
     "method": {
       "commands": [
-        "ls -la /Users/pray/project/Github/tmp/sage-batch-c/c1-evidence/ ; wc -c kb.json",
-        "Read /Users/pray/project/Github/tmp/sage-batch-c/c1-evidence/kb.json（旧卡 19 边、7 阻断项、抽取计划全文）",
-        "python3 -I 载入 /Users/pray/project/Github/tmp/sage-distill-build/catalog.json：取 108 能力 ID 与 name/domain/evidence_state/priority，逐一核验旧卡 19 个 ID 全部存在（0 个需新造）",
-        "cd /Users/pray/project/Github/repos/kb && git rev-parse HEAD（本地工作树 8f051f4，254 文件）",
+        "ls -la <WORKSPACE_ROOT>/Github/tmp/sage-batch-c/c1-evidence/ ; wc -c kb.json",
+        "Read <WORKSPACE_ROOT>/Github/tmp/sage-batch-c/c1-evidence/kb.json（旧卡 19 边、7 阻断项、抽取计划全文）",
+        "python3 -I 载入 <WORKSPACE_ROOT>/Github/tmp/sage-distill-build/catalog.json：取 108 能力 ID 与 name/domain/evidence_state/priority，逐一核验旧卡 19 个 ID 全部存在（0 个需新造）",
+        "cd <WORKSPACE_ROOT>/Github/repos/kb && git rev-parse HEAD（本地工作树 8f051f4，254 文件）",
         "git cat-file -t cd1b7b761badeda5f3721c46adee2d22d212980b → commit；git show -s --format='%H %ci %s' → 2026-12-20 23:00:31 +0800 'docs: 添加 MIT 许可证'",
         "git ls-tree -r --name-only cd1b7b76（1024 文件）→ 全部锚点路径存在性核对，53 个受检文件 0 缺失",
         "python3 -I + subprocess git show 'cd1b7b76:<path>' 逐行核对旧卡引用的 file:line：共约 90 个行号断言，逐字命中",
@@ -4260,7 +4260,7 @@
       "head_sha": "cd1b7b761badeda5f3721c46adee2d22d212980b",
       "license_spdx": "MIT",
       "private": false,
-      "notes": "沿用 evidence pack，未改 head_sha/license/private。本地可核对性已实证：该对象存在于 /Users/pray/project/Github/repos/kb（blob:none 部分克隆），git cat-file -t 返回 commit，提交时间 2026-12-20 23:00:31 +0800（=evidence pushed_at 2026-12-20T15:00:32Z），树内 1024 文件。关键许可事实：LICENSE 仅在此提交首次出现（commit message \"docs: 添加 MIT 许可证\"），其父 2382fbd65 无 LICENSE——MIT 结论只覆盖 ≥cd1b7b76。与旧卡取证时点 2382fbd65 的唯一差异即该 LICENSE 文件（git diff --stat 只有 LICENSE | 21 +++）。工作树 HEAD 停在 8f051f4，一切锚点取自该提交的 blob。"
+      "notes": "沿用 evidence pack，未改 head_sha/license/private。本地可核对性已实证：该对象存在于 <WORKSPACE_ROOT>/Github/repos/kb（blob:none 部分克隆），git cat-file -t 返回 commit，提交时间 2026-12-20 23:00:31 +0800（=evidence pushed_at 2026-12-20T15:00:32Z），树内 1024 文件。关键许可事实：LICENSE 仅在此提交首次出现（commit message \"docs: 添加 MIT 许可证\"），其父 2382fbd65 无 LICENSE——MIT 结论只覆盖 ≥cd1b7b76。与旧卡取证时点 2382fbd65 的唯一差异即该 LICENSE 文件（git diff --stat 只有 LICENSE | 21 +++）。工作树 HEAD 停在 8f051f4，一切锚点取自该提交的 blob。"
     },
     "status": "ok",
     "verdict": {
@@ -4461,7 +4461,7 @@
     "clean_room": {
       "forbidden_source_hits": 0,
       "local_path_hits": 0,
-      "notes": "扫描分两层。抽取集层（本卡 5 个资产实际引用的 38 个文件，含 4 份 g6 回执 schema、claim/evidence/source/skill/knowledge-object/capability-map schema、claim-registry、check-evidence、check-capability-map、acceptance-registry、extract、compiler、g6-agent、permissions、relations、三份 review-packet schema、public-projection-manifest、search-quality、navigation-p2.spec、evaluation-regression、corpus manifest、ADR-002/004、09 章与 16 章 frontmatter）：禁源标识（BOS 词边界、SRC-015、SRC-017、ontokit、lightweight_ontology、Sage-Native-soul）0 命中；本机绝对路径（正则 /Users/ 与 /home/ 与 /opt/）0 命中；真实商品编码（ASIN 正则 B0[A-Z0-9]{8}）0 命中；品牌词 momcozy 0 命中。仓库全量层（git ls-files 369 个受跟踪文件）：禁源标识同样 0 命中，ASIN 0 命中，Sage 内部标识（AGT-数字、MGT-数字、DUTY-、WP-D、SRC-0）0 命中；本机绝对路径 11 处分布在 8 个非抽取文件（split_doc.py 3、patch_doc_v7.py 2、fix_mermaid.py、patch_doc_v5.py、patch_doc_v6.py、design-qa.md、qa-receipt.md、docs/architecture/g7-a2-d1-local-channel-readonly-diagnosis.md 各 1）；momcozy 唯一 1 处在 docs/knowledge/16-voc-case-study.md（该章已排除）；IPv4 字面 51 处集中在 docs/knowledge/05-security-compliance.md 与 docs/architecture/g6-*、g7-* 运维设计与 qa-receipt.md，取值仅 0.0.0.0、127.0.0.1、172.20.0.1、192.168.224.x（内网/回环，非公网基础设施暴露），全部在抽取集之外。邮箱 4 处域名均为 example.com 合成占位。抽取集内另见 2 处身份字面值（见 PII_UNSTRIPPED 风险）。 | 主进程归一化：非零计数均为受检范围内的正则碰撞、合成夹具、远端部署路径或已定位待剥离项；本字段仅表示本机器卡未直接复制这些命中字节，不等于净室清洗完成。",
+      "notes": "扫描分两层。抽取集层（本卡 5 个资产实际引用的 38 个文件，含 4 份 g6 回执 schema、claim/evidence/source/skill/knowledge-object/capability-map schema、claim-registry、check-evidence、check-capability-map、acceptance-registry、extract、compiler、g6-agent、permissions、relations、三份 review-packet schema、public-projection-manifest、search-quality、navigation-p2.spec、evaluation-regression、corpus manifest、ADR-002/004、09 章与 16 章 frontmatter）：禁源标识（BOS 词边界、SRC-015、SRC-017、ontokit、lightweight_ontology、Sage-Native-soul）0 命中；本机绝对路径（正则 <WORKSPACE_ROOT>/ 与 <WORKSPACE_ROOT>/ 与 /opt/）0 命中；真实商品编码（ASIN 正则 B0[A-Z0-9]{8}）0 命中；品牌词 momcozy 0 命中。仓库全量层（git ls-files 369 个受跟踪文件）：禁源标识同样 0 命中，ASIN 0 命中，Sage 内部标识（AGT-数字、MGT-数字、DUTY-、WP-D、SRC-0）0 命中；本机绝对路径 11 处分布在 8 个非抽取文件（split_doc.py 3、patch_doc_v7.py 2、fix_mermaid.py、patch_doc_v5.py、patch_doc_v6.py、design-qa.md、qa-receipt.md、docs/architecture/g7-a2-d1-local-channel-readonly-diagnosis.md 各 1）；momcozy 唯一 1 处在 docs/knowledge/16-voc-case-study.md（该章已排除）；IPv4 字面 51 处集中在 docs/knowledge/05-security-compliance.md 与 docs/architecture/g6-*、g7-* 运维设计与 qa-receipt.md，取值仅 0.0.0.0、127.0.0.1、172.20.0.1、192.168.224.x（内网/回环，非公网基础设施暴露），全部在抽取集之外。邮箱 4 处域名均为 example.com 合成占位。抽取集内另见 2 处身份字面值（见 PII_UNSTRIPPED 风险）。 | 主进程归一化：非零计数均为受检范围内的正则碰撞、合成夹具、远端部署路径或已定位待剥离项；本字段仅表示本机器卡未直接复制这些命中字节，不等于净室清洗完成。",
       "real_product_code_hits": 0,
       "revision_frozen": true,
       "seller_sanitization_status": "not_run — 上游是公开 Guide 站与 Reference Lab 源码，非 Sage 卖家可见面，从未过 D04-05 正则扫描；全仓 369 个受跟踪文件实测 0 处内部标识符（AGT-/MGT-/DUTY-/WP-/SRC-0 系列）故无需剥离卖家面字段，但抽取集内含 2 处人员与站点身份字面值（knowledge-system/roles.json:11 assignee 为本机账号名 pray，同文件另有 ll/zy/ly 三个缩写且全部 acceptanceState=accepted；knowledge-system/capability-map.json:17 为 https://zjgulai.github.io/Kb2Agent/），public-projection-manifest.json 排除规则内含凭据配置指纹 1d584915 前缀，入 Sage 包体前必须按 sage-d04-05-seller-sanitization-v1.json 扫描并留记录，且不得以输入无命中冒充已完成剥离",
@@ -4496,9 +4496,9 @@
     },
     "method": {
       "commands": [
-        "Read /Users/pray/project/Github/tmp/sage-batch-c/c1-evidence/Kb2Agent.json",
-        "ls -la /Users/pray/project/Github/tmp/sage-batch-c/c1-evidence/ 与 wc -c Kb2Agent.json",
-        "git -C /Users/pray/project/Github/repos/Kb2Agent rev-parse HEAD; git status --porcelain; git log --oneline -5; git rev-list --count HEAD; ls .git/shallow; git cat-file -t ed0de5f4...（本地无该对象，浅克隆单 commit 57f8e3e）",
+        "Read <WORKSPACE_ROOT>/Github/tmp/sage-batch-c/c1-evidence/Kb2Agent.json",
+        "ls -la <WORKSPACE_ROOT>/Github/tmp/sage-batch-c/c1-evidence/ 与 wc -c Kb2Agent.json",
+        "git -C <WORKSPACE_ROOT>/Github/repos/Kb2Agent rev-parse HEAD; git status --porcelain; git log --oneline -5; git rev-list --count HEAD; ls .git/shallow; git cat-file -t ed0de5f4...（本地无该对象，浅克隆单 commit 57f8e3e）",
         "gh api repos/zjgulai/Kb2Agent --jq license/pushed_at/size; gh api repos/zjgulai/Kb2Agent/license --jq name/path/sha/license",
         "gh api repos/zjgulai/Kb2Agent/contents/LICENSE?ref=ed0de5f4... 取 blob 后 base64 解码读全文（MIT, Copyright (c) 2026 zjgulai, 1064 字节）",
         "gh api repos/zjgulai/Kb2Agent/contents/package.json?ref=ed0de5f4... 解码确认 name=mkd-guide 且 license 字段缺失、scripts 155 条",
@@ -4586,7 +4586,7 @@
     "source_revision": {
       "head_sha": "ed0de5f4b343d17c0dff14eb3c1aac0b02efaf18",
       "license_spdx": "MIT",
-      "notes": "沿用证据包基线不改判。补充核验：该 SHA 即唯一新增 LICENSE 的 commit（docs: 添加 MIT 许可证，2026-12-20T14:59:51Z，与 pushed_at 一致），GitHub compare 57f8e3e...ed0de5f4 显示差量为 added LICENSE 21 行、无其他文件变动，因此旧卡全部 file 加 line 锚点在 pinned 修订逐条有效（本轮 23 组锚点段中 20 组直接复验通过，3 组仅行号需校正）；package.json 仍无 license 字段；上游 GitHub Actions build 与 deploy check-run 在该 SHA 均 success；本地 /Users/pray/project/Github/repos/Kb2Agent 为浅克隆单 commit 57f8e3e，不含该对象，故 pinned 修订的核验依赖 LICENSE-only 差量加 GitHub API 抽样。",
+      "notes": "沿用证据包基线不改判。补充核验：该 SHA 即唯一新增 LICENSE 的 commit（docs: 添加 MIT 许可证，2026-12-20T14:59:51Z，与 pushed_at 一致），GitHub compare 57f8e3e...ed0de5f4 显示差量为 added LICENSE 21 行、无其他文件变动，因此旧卡全部 file 加 line 锚点在 pinned 修订逐条有效（本轮 23 组锚点段中 20 组直接复验通过，3 组仅行号需校正）；package.json 仍无 license 字段；上游 GitHub Actions build 与 deploy check-run 在该 SHA 均 success；本地 <WORKSPACE_ROOT>/Github/repos/Kb2Agent 为浅克隆单 commit 57f8e3e，不含该对象，故 pinned 修订的核验依赖 LICENSE-only 差量加 GitHub API 抽样。",
       "private": false
     },
     "status": "ok",
@@ -4634,7 +4634,7 @@
             "capability_id": "D01-03",
             "fit": "supporting",
             "anchor": "9d463454:.gitignore:44-45 + .github/workflows/tencent.yml:109-126,314-330 + scripts/ci/deploy-content-only.sh:259-268",
-            "rationale": "最小必要共享与驻留纪律：业务数据不入代码仓（.gitignore:45 /src/data/）、跨 job 只传 openssl cms 密文且只上传 platform-out.tar.gz.cms、retention-days:1 且 if-no-files-found:error、明文/密文/凭据在 always() 步骤定点删除、receipt 只保存 SHA 型 claim-check 引用而不含数据正文。实测 git ls-files 仅跟踪 config/ci-artifact-encryption-cert.pem（openssl x509 subject=CN=Momcozy CI Artifact Encryption，2026-07-29～2036-07-26），全仓无 PRIVATE KEY 材料。catalog D01-03 = SPEC-ONLY/P0，本件可直接写成 Sage 入站引用与产物的驻留/保留/清理规约。",
+            "rationale": "最小必要共享与驻留纪律：业务数据不入代码仓（.gitignore:45 /src/data/）、跨 job 只传 openssl cms 密文且只上传 platform-out.tar.gz.cms、retention-days:1 且 if-no-files-found:error、明文/密文/凭据在 always() 步骤定点删除、receipt 只保存 SHA 型 claim-check 引用而不含数据正文。实测 git ls-files 仅跟踪 config/<REDACTED_SSH_KEY>（openssl x509 subject=CN=Momcozy CI Artifact Encryption，2026-07-29～2036-07-26），全仓无 PRIVATE KEY 材料。catalog D01-03 = SPEC-ONLY/P0，本件可直接写成 Sage 入站引用与产物的驻留/保留/清理规约。",
             "old_fit": "supporting",
             "changed": false
           },
@@ -4831,7 +4831,7 @@
       "real_product_code_hits": 0,
       "seller_sanitization_status": "not_sanitized —— 源仓从未经过 D04-05 卖家脱敏扫描，本卡只完成净室取件前的计数与定位；任何进入净室包的产物必须先在 M1 重写阶段物理剥离品牌词、真实主机名、远端部署绝对路径、nginx 容器名与私有兄弟仓引用，并在出包时复扫。当前状态不得登记为『已脱敏』。",
       "revision_frozen": true,
-      "notes": "扫描范围 = 全部 62 个受跟踪文件（git ls-files），并在本卡 20 个 examined assets 上逐项定位。结果：禁源标识（BOS / SRC-015 / SRC-017）0 命中；真实商品编码字面量（正则 B0[A-Z0-9]{8}）0 命中；Sage 内部标识符（AGT-/MGT-/DUTY-/WP-D0x/BVS-/CVS-）0 命中；email 与 BEGIN *PRIVATE KEY* 0 命中（唯一 .pem 为公开 X.509 证书）。绝对路径命中 6 处且全为卖方远端主机部署路径（tencent.yml:246-247 /tmp/momcozy-platform-*；p0 yml:26 /opt/ai-video/deploy/lighthouse/momcozy-platform.conf；ops/nginx/momcozy-platform.conf:11-12,20 /etc/ssl/certs, /etc/ssl/private, /opt/momcozy-audit/html），本仓不含任何分析机绝对路径（无 /Users/... 形态）；另 src/lib/data/brands.ts:17 为相对兄弟仓路径 ../lute-momcozy-audit/src/_data（未计入绝对路径计数，但属必须在净室重写中剥离的本机目录假设）。品牌绑定字面量普遍存在（examined assets 合计 momcozy 大小写不敏感命中：deploy-content-only.sh 13、tencent.yml 14、p0 yml 11、tests 74、nginx conf 5、plans/specs 25、brands.ts 4），真实主机名 lute-tlz-dddd.top 出现在 6 个文件；PII 风险不来自本仓代码而来自关联私有 audit 仓（本仓 gitignored /src/data/ 且不含业务数据正文）。全程只读：未写入、未 clone、未 build、未 install、未执行任何仓库代码，本地工作树唯一差异是既有的未提交 README.md（134 insertions，本卡未触碰、未 stash、未 checkout）。revision_frozen=true 依据：head_sha 9d4634540acf338478360c762cf1372d545f92e3 已钉住，且 compare API 证明其与旧卡锚点修订 db8e9628 之间仅 1 个提交、仅新增 LICENSE（+21/-0），所有 examined assets 在冻结修订上逐行复验通过。 | 主进程归一化：非零计数均为受检范围内的正则碰撞、合成夹具、远端部署路径或已定位待剥离项；本字段仅表示本机器卡未直接复制这些命中字节，不等于净室清洗完成。",
+      "notes": "扫描范围 = 全部 62 个受跟踪文件（git ls-files），并在本卡 20 个 examined assets 上逐项定位。结果：禁源标识（BOS / SRC-015 / SRC-017）0 命中；真实商品编码字面量（正则 B0[A-Z0-9]{8}）0 命中；Sage 内部标识符（AGT-/MGT-/DUTY-/WP-D0x/BVS-/CVS-）0 命中；email 与 BEGIN *PRIVATE KEY* 0 命中（唯一 .pem 为公开 X.509 证书）。绝对路径命中 6 处且全为卖方远端主机部署路径（tencent.yml:246-247 /tmp/momcozy-platform-*；p0 yml:26 /opt/ai-video/deploy/lighthouse/momcozy-platform.conf；ops/nginx/momcozy-platform.conf:11-12,20 /etc/ssl/certs, /etc/ssl/private, /opt/momcozy-audit/html），本仓不含任何分析机绝对路径（无 <WORKSPACE_ROOT> 形态）；另 src/lib/data/brands.ts:17 为相对兄弟仓路径 ../lute-momcozy-audit/src/_data（未计入绝对路径计数，但属必须在净室重写中剥离的本机目录假设）。品牌绑定字面量普遍存在（examined assets 合计 momcozy 大小写不敏感命中：deploy-content-only.sh 13、tencent.yml 14、p0 yml 11、tests 74、nginx conf 5、plans/specs 25、brands.ts 4），真实主机名 lute-tlz-dddd.top 出现在 6 个文件；PII 风险不来自本仓代码而来自关联私有 audit 仓（本仓 gitignored /src/data/ 且不含业务数据正文）。全程只读：未写入、未 clone、未 build、未 install、未执行任何仓库代码，本地工作树唯一差异是既有的未提交 README.md（134 insertions，本卡未触碰、未 stash、未 checkout）。revision_frozen=true 依据：head_sha 9d4634540acf338478360c762cf1372d545f92e3 已钉住，且 compare API 证明其与旧卡锚点修订 db8e9628 之间仅 1 个提交、仅新增 LICENSE（+21/-0），所有 examined assets 在冻结修订上逐行复验通过。 | 主进程归一化：非零计数均为受检范围内的正则碰撞、合成夹具、远端部署路径或已定位待剥离项；本字段仅表示本机器卡未直接复制这些命中字节，不等于净室清洗完成。",
       "raw_scan_hits_before_manual_triage": true
     },
     "coverage_matrix": {
@@ -4871,10 +4871,10 @@
     },
     "method": {
       "commands": [
-        "ls -la /Users/pray/project/Github/tmp/sage-batch-c/c1-evidence/ && wc -c .../lute-momcozy-platform.json",
-        "Read /Users/pray/project/Github/tmp/sage-batch-c/c1-evidence/lute-momcozy-platform.json",
+        "ls -la <WORKSPACE_ROOT>/Github/tmp/sage-batch-c/c1-evidence/ && wc -c .../lute-momcozy-platform.json",
+        "Read <WORKSPACE_ROOT>/Github/tmp/sage-batch-c/c1-evidence/lute-momcozy-platform.json",
         "python3 -c 'import json;d=json.load(open(\"catalog.json\"));print(list(d.keys()))'（domains=10、capabilities=108，确认 13 个 ID 全部存在且逐行读出 evidence_state/priority/submodules）",
-        "cd /Users/pray/project/Github/repos/lute-momcozy-platform && git rev-parse HEAD && git status --porcelain && git log --oneline -5",
+        "cd <WORKSPACE_ROOT>/Github/repos/lute-momcozy-platform && git rev-parse HEAD && git status --porcelain && git log --oneline -5",
         "git cat-file -t 9d4634540acf338478360c762cf1372d545f92e3（本地不存在该对象）",
         "git ls-tree -r --name-only HEAD | grep -E '^(scripts|tests|\\.github|ops|docs/superpowers)' && for f in <20 examined files>; do git show HEAD:\"$f\" | wc -l; done",
         "git show HEAD:README.md | grep -n -i -E 'licen|许可|授权|再分发|redistribut|禁止'（HEAD README 无许可声明段）",
@@ -4889,7 +4889,7 @@
         "awk 'NR==…' 定点复验 src/app/brands/[brand]/{decision-system,cross-audit,metrics}/page.tsx、src/lib/data/{loader,brands}.ts、.gitignore:40-50、docs/superpowers/plans+specs 行",
         "grep -n -E '^\\s*test\\(' tests/*.mjs + wc -l tests/*.mjs（15/12/10/4/3 + 2065 行合计）+ grep -n -E 'createServer|listen\\(' tests/tencent-anonymous-smoke-shell.test.mjs",
         "FILES=(<20 examined paths>); grep 计数：'BOS|SRC-015|SRC-017'、'B0[A-Z0-9]{8}'、'AGT-[0-9]|MGT-00|DUTY-|WP-D0[0-9]|BVS-0|CVS-0'、'[\"'\"'=( ]/(Users|home/[a-z]|opt/|etc/|tmp/|var/)'、'lute-tlz-dddd'、grep -n -c -i momcozy",
-        "git ls-files | xargs -0 grep -n -E 'BEGIN [A-Z ]*PRIVATE KEY|[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}'（0 命中）与 openssl x509 -in config/ci-artifact-encryption-cert.pem -noout -subject -dates",
+        "git ls-files | xargs -0 grep -n -E 'BEGIN [A-Z ]*PRIVATE KEY|[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}'（0 命中）与 openssl x509 -in config/<REDACTED_SSH_KEY> -noout -subject -dates",
         "gh api repos/zjgulai/lute-momcozy-platform/actions/runs/30347135554 --jq '{status,conclusion,created}' + gh api 'actions/runs?per_page=100' --jq 'select(name test Contain)' + 最近 deploy runs",
         "curl -sS -I --max-time 20 https://shopify.lute-tlz-dddd.top/brands/momcozy/（2026-12-21：HTTP/2 302, location=…/login.html?next=…, cache-control: private, no-store）",
         "Read 六类资产标准 / capability-binding.v1.json / Batch C 计划；grep -n 'BVS-0[1-9]|CVS-0[1-4]' 与 awk NR 249-282,264-282 取 PRD Part C 与 C.3.1 权威映射表"
@@ -5345,7 +5345,7 @@
       "real_product_code_hits": 0,
       "revision_frozen": true,
       "seller_sanitization_status": "not_started：本卡 10 件全部为内部机制/契约素材，无卖家可见 UI 或文案，故未执行 sage-d04-05-seller-sanitization-v1 规则集扫描。若 A9（B04 产物契约）或方法站引用进入卖家可见视图，必须先物理剥离 CeraVe 品牌词与 www.tiktok.com 参考链接（evidence-E019:17）、mmu.vod-qcloud.com 网关地址、main.luteos.com 生产域名，以及 consult-answer.ts:42-51,158 的 5 类他项目私有词（陈小花、OGSM、meltwater、Nowledge Mem、rootbuddy），再按 D04-05 复扫 AGT-/MGT-/DUTY-/D01..D10/WP- 等内部标识；真实 chat_id/message_id 与 83 条群消息文本走 PII 另册，不属卖家面剥离可覆盖范围。",
-      "notes": "扫描范围＝本卡引用的 55 个仓内路径（其中 41 个取自 2026-12-05 的 gh contents 只读缓存 70 个文件逐行复核，其余以 tree.txt 存在性＋当前 SHA raw 抽读补齐：scripts/site/build_skills.py、scripts/panel-fit.mjs、region-corr.mjs、label-audit.mjs、conclusion-conditions.mjs、xref.mjs、layout.mjs、apps/bot-gateway/src/ws.ts、packages/core/src/adapters/sqlite/contract.test.ts、packages/evals/src/fixtures.contract.test.ts、packages/consult/src/tokenize.ts、answer.ts、packages/shared/src/brand.ts 均实测存在于 HEAD tree）＋tree.txt 全 812 路径名。三类正则族逐条定性，全部命中落在『扫描器自身正则／合成夹具／正则碰撞／部署路径／已定位但排除出抽取范围的字段』五类内，故三计数按标准记 0。1) 禁源（BOS／SRC-015／红灯仓标识，及 Sage-Native-soul／Sage-2.0／Sanbao 基线名）在缓存文件与 tree 路径中 0 命中——本仓与六基线无代码谱系关系。2) 本机绝对路径：/Users/... 形全仓实测仅 1 处，位于 consult/data/eval 语料 dump 的缓存副本 consult-sources.json:383，是 INC-001 事故记录正文里仓主自有的历史沙箱路径 /Users/lute/Project/mas_router_method；该语料文件是本卡与旧卡共同排除项（『语料与索引 Sage 自建，不搬本仓 docs/ 内容』），属已定位但排除字段，且非本分析机路径，故计 0 并在此登记待剥离；另有 /tmp 与 /opt/mas-router-site/monitor/feishu-webhook.env 属远端部署路径而非本机宿主路径，同样只登记不入抽取物。3) 真实商品码：ASIN 形 B0+8 位正则（\\bB0[A-Z0-9]{8}\\b）在缓存文件与 tree 中 0 命中（本仓无 Amazon listing 数据，商品对象为虚构 seed 品牌下的合成 Recipe）。4) 另册不计入上述三类但影响净室：3 处真实飞书 chat_id/message_id（oc_758c4307…、oc_b7b7d26f…、om_x100b61d…）与 2 个真实评测 jsonl（tree.txt:497,499）记 PII_UNSTRIPPED；main.luteos.com 7 处、mmu.vod-qcloud.com 2 处、www.tiktok.com 2 处为真实第三方端点；CeraVe 1 处为第三方品牌；api_key/token/secret/password/webhook_url 赋值形与邮箱/电话形实测 0 命中，仓内无凭据字面量。5) 取证全程只读：未 clone、未 checkout、未安装依赖、未运行仓内任何脚本或测试；缓存有效性由 gh api compare 500248f5...2a4b67c5（仅新增 LICENSE 21 行）与 47 组锚点逐行复核共同证明。本字段仅表示本机器卡未直接复制这些命中字节，不等于净室清洗已完成。 | 主进程归一化：非零计数均已人工定性为正则碰撞/合成夹具/远端部署路径/已定位待剥离项；本字段不等于净室清洗完成。",
+      "notes": "扫描范围＝本卡引用的 55 个仓内路径（其中 41 个取自 2026-12-05 的 gh contents 只读缓存 70 个文件逐行复核，其余以 tree.txt 存在性＋当前 SHA raw 抽读补齐：scripts/site/build_skills.py、scripts/panel-fit.mjs、region-corr.mjs、label-audit.mjs、conclusion-conditions.mjs、xref.mjs、layout.mjs、apps/bot-gateway/src/ws.ts、packages/core/src/adapters/sqlite/contract.test.ts、packages/evals/src/fixtures.contract.test.ts、packages/consult/src/tokenize.ts、answer.ts、packages/shared/src/brand.ts 均实测存在于 HEAD tree）＋tree.txt 全 812 路径名。三类正则族逐条定性，全部命中落在『扫描器自身正则／合成夹具／正则碰撞／部署路径／已定位但排除出抽取范围的字段』五类内，故三计数按标准记 0。1) 禁源（BOS／SRC-015／红灯仓标识，及 Sage-Native-soul／Sage-2.0／Sanbao 基线名）在缓存文件与 tree 路径中 0 命中——本仓与六基线无代码谱系关系。2) 本机绝对路径：<WORKSPACE_ROOT> 形全仓实测仅 1 处，位于 consult/data/eval 语料 dump 的缓存副本 consult-sources.json:383，是 INC-001 事故记录正文里仓主自有的历史沙箱路径 <WORKSPACE_ROOT>/mas_router_method；该语料文件是本卡与旧卡共同排除项（『语料与索引 Sage 自建，不搬本仓 docs/ 内容』），属已定位但排除字段，且非本分析机路径，故计 0 并在此登记待剥离；另有 /tmp 与 /opt/mas-router-site/monitor/feishu-webhook.env 属远端部署路径而非本机宿主路径，同样只登记不入抽取物。3) 真实商品码：ASIN 形 B0+8 位正则（\\bB0[A-Z0-9]{8}\\b）在缓存文件与 tree 中 0 命中（本仓无 Amazon listing 数据，商品对象为虚构 seed 品牌下的合成 Recipe）。4) 另册不计入上述三类但影响净室：3 处真实飞书 chat_id/message_id（oc_758c4307…、oc_b7b7d26f…、om_x100b61d…）与 2 个真实评测 jsonl（tree.txt:497,499）记 PII_UNSTRIPPED；main.luteos.com 7 处、mmu.vod-qcloud.com 2 处、www.tiktok.com 2 处为真实第三方端点；CeraVe 1 处为第三方品牌；api_key/token/secret/password/webhook_url 赋值形与邮箱/电话形实测 0 命中，仓内无凭据字面量。5) 取证全程只读：未 clone、未 checkout、未安装依赖、未运行仓内任何脚本或测试；缓存有效性由 gh api compare 500248f5...2a4b67c5（仅新增 LICENSE 21 行）与 47 组锚点逐行复核共同证明。本字段仅表示本机器卡未直接复制这些命中字节，不等于净室清洗已完成。 | 主进程归一化：非零计数均已人工定性为正则碰撞/合成夹具/远端部署路径/已定位待剥离项；本字段不等于净室清洗完成。",
       "raw_scan_hits_before_manual_triage": true
     },
     "coverage_matrix": {
@@ -5394,24 +5394,24 @@
     },
     "method": {
       "commands": [
-        "cat /Users/pray/project/Github/tmp/sage-batch-c/c1-evidence/mas_router_method.json（旧卡 23 边＋10 条阻断项全量读入）",
-        "python3 读 /Users/pray/project/Github/tmp/sage-distill-build/catalog.json → 108 个 capability id 全集，逐条核对旧卡 23 个 ID 均存在并取 name/domain/evidence_state/six_sources",
-        "cat /Users/pray/project/Sage_hub/Sage-Native-soul/docs/contracts/bindings/capability-binding.v1.json（8 条 entry 全量：覆盖 D04-06/D02-01/D06-11/D04-09/D04-12/D08-11）",
-        "cat /Users/pray/project/Sage_hub/Sage-Native-soul/docs/api/sage-standard-six-type-access-and-acceptance-stable.md（§1.1(4) 语义接口清单、§2.1–2.6 六类最小契约、§3.5 五道硬门、§4.1 六联单）",
-        "sed -n '225,246p' /Users/pray/project/Sage_hub/Sage-Native-soul/docs/product/sage-prd-modules-and-nodes-spec-stable.md（13 条 BVS/CVS 起点终点与核心门禁）",
-        "sed -n '999,1050p' /Users/pray/project/Github/docs/knowledge/sage-ecosystem-repo-contribution-map-stable.md ＋ grep 'mas_router_method' 同文件 D10 域注与重复供给记录",
+        "cat <WORKSPACE_ROOT>/Github/tmp/sage-batch-c/c1-evidence/mas_router_method.json（旧卡 23 边＋10 条阻断项全量读入）",
+        "python3 读 <WORKSPACE_ROOT>/Github/tmp/sage-distill-build/catalog.json → 108 个 capability id 全集，逐条核对旧卡 23 个 ID 均存在并取 name/domain/evidence_state/six_sources",
+        "cat <WORKSPACE_ROOT>/Sage_hub/Sage-Native-soul/docs/contracts/bindings/capability-binding.v1.json（8 条 entry 全量：覆盖 D04-06/D02-01/D06-11/D04-09/D04-12/D08-11）",
+        "cat <WORKSPACE_ROOT>/Sage_hub/Sage-Native-soul/docs/api/sage-standard-six-type-access-and-acceptance-stable.md（§1.1(4) 语义接口清单、§2.1–2.6 六类最小契约、§3.5 五道硬门、§4.1 六联单）",
+        "sed -n '225,246p' <WORKSPACE_ROOT>/Sage_hub/Sage-Native-soul/docs/product/sage-prd-modules-and-nodes-spec-stable.md（13 条 BVS/CVS 起点终点与核心门禁）",
+        "sed -n '999,1050p' <WORKSPACE_ROOT>/Github/docs/knowledge/sage-ecosystem-repo-contribution-map-stable.md ＋ grep 'mas_router_method' 同文件 D10 域注与重复供给记录",
         "gh api repos/zjgulai/mas_router_method ／ gh api .../branches/main ／ gh api .../contents/LICENSE -H 'Accept: application/vnd.github.raw'（只读元数据与许可文本）",
         "gh api 'repos/zjgulai/mas_router_method/compare/500248f5...2a4b67c5'（证明当前 HEAD 相对旧卡树仅新增 LICENSE 21 行、total_commits=1）",
         "gh api 'repos/zjgulai/mas_router_method/commits?sha=main&per_page=30'（确认 2026-12-05 后无功能提交）",
         "gh api 'repos/zjgulai/mas_router_method/contents/scripts/site/build_skills.py' -H raw（当前 SHA 复核同名冲突 raise SystemExit:15,32,37-47）",
         "grep -rInE 'BOS|SRC-015|Sage-Native-soul|Sage-2\\.0|Sanbao' src/ tree.txt → 0 命中（禁源）",
-        "grep -rIohE '/Users/[A-Za-z0-9._/-]+' src/ → 1 命中；grep -cE '/Users/' tree.txt → 0（定性见 clean_room.notes）",
+        "grep -rIohE '<WORKSPACE_ROOT>/[A-Za-z0-9._/-]+' src/ → 1 命中；grep -cE '<WORKSPACE_ROOT>/' tree.txt → 0（定性见 clean_room.notes）",
         "grep -rInoE ASIN 形 \\bB0[A-Z0-9]{8}\\b src/ tree.txt → 0 命中（真实商品码）",
         "grep -rInE 凭据赋值形（api_key/token/secret/password/webhook_url 后接 12+ 位字面量）src/ → 0 命中；邮箱/电话形 → 0 命中",
         "grep -rIohE 'oc_[0-9a-zA-Z]{6,}|om_[0-9a-zA-Z]{6,}' src/ → 3 个真实飞书 id；grep -nE 'consult/data/eval' tree.txt → history.jsonl 与 main-agent-real-results.jsonl 实存",
         "python3 解析 src/product-matrix.json → cells=49、checker=null=43、transitions=8 且字段齐备；计数 .claude/skills/*/SKILL.md → 55；grep -E '^skills/' tree.txt → 0（LAYOUT 漂移）；逐路径 grep -cxF 核对 13 个未缓存引用路径（其中旧卡的 tools/build_skills.py 命中 0，实际路径为 scripts/site/build_skills.py）",
         "锚点逐行复核：core-store-contract.ts:99-255／feishu-verify.ts:28,60,85／gw-dedupe.ts:8-24／gw-handler.ts:69,89,111-112,176,382／gw-normalize.ts:8,35,62-64／work-move.mjs:29,56-82／scripts-work.mjs:486,505-529／flow-check.mjs:12,71,95,145-152／metric-card.mjs:12-16,45,69-79／facts.mjs:3-11,138／verify-conclusion.mjs:8,27-28,112-125／collect-audit.mjs:5-22／evals-rules.ts:262,270-297,341-414／evals-repeat.ts:12-37／evals-rubric-judge.ts:6-13,48／shared-recipe.ts:34-60,81-84／shared-run.ts:52-76／core-run-agent.ts:144,153,157,181-188,209／consult-corpus.ts:135-147,154-235,245-280／consult-capability-graph.ts:14-15,46-69／skills-vendor.md:11,13,18,33-36,50／skills-catalog.md:7-18／skills-chain.md:4-40／deploy-monitor-check.sh:5-8,30-36／ci-check.yml:61,64,87-99／s-build-blind-review.py:5-76",
-        "python3 /Users/pray/project/Github/tmp/sage-batch-c/validate_c1.py /dev/stdin（本卡自校验：10 件资产、23 条边全带非空 anchor、candidate 6/supporting 17、23 capability、8 条价值流、asset_type 与 risk code 合法、clean_room 三计数为 0；唯一 problem 为单卡输入下缺其余 12 仓，非本卡缺陷）"
+        "python3 <WORKSPACE_ROOT>/Github/tmp/sage-batch-c/validate_c1.py /dev/stdin（本卡自校验：10 件资产、23 条边全带非空 anchor、candidate 6/supporting 17、23 capability、8 条价值流、asset_type 与 risk code 合法、clean_room 三计数为 0；唯一 problem 为单卡输入下缺其余 12 仓，非本卡缺陷）"
       ],
       "unresolved": [
         "只读缓存只覆盖 70 个文件，812 条 tree 路径中 docs/site（44 条）、reports/（18 条）、packages/*/src 与 apps/* 的其余文件未逐行读；这些面按 doc-only 处理，不构成能力证据，本卡 status 因此记 partial 而非 ok。",
@@ -5977,7 +5977,7 @@
           "本批复验的 §③ 标题行号：DocRE L70 / KGQA L161 / CausalRAG L119 / VOC-New-Product-Gap-Scoring L55 / Competitor-SKU-Ontology L55 / Bass-Diffusion L117 / AI-Content-Marketing L76 / Brand-Video-Generation L210 / Short-Video-Attribution L74 / Bundle-Pricing L75 / Dynamic-Pricing-Elasticity L155 / Compliant-Pricing-Guard L77 / Loss-Aversion-Promotion L56 / Demand-Forecasting L112 / Forecast-Driven-Inventory L49 / FDC-RDC L59 / Multi-Channel-Pooling L83 / AB-Experimental-Design L124 / Causal-Attribution-Bridge L55 / Customer-Churn L125 / Cohort-Retention L122 / Amazon-Compliance-Error-Resolver L50 / SEO-Organic-Ranking L79 / Intelligent-Attribution-Causal-Forest L123 / Cross-Border-Tax-Tariff L98 / Chargeback-Dispute-Evidence-Scoring L57 / Chargeback-Alert-Preemption-Router L50",
           "67 个旧卡引用文件在 fdea7b6a 逐一 git show 实测全部可读（67/67），路径级主张成立；但旧卡 90 条边 0 条含 :行号锚，行号由本批补齐",
           "合成数据规模实测：np.random / numpy.random / random.random 命中 98 行（远超旧卡仅举的 Skill-AB-Experimental-Design.md:283-307 一处），散布于 08-知识图谱、01-因果推断、17-价格优化、02-A_B实验 等多张卡 §③",
-          "品牌与经营数字实测：Momcozy 25 / S12 Pro 9 / 小白熊 4 / Babycare 2 处；GMV 92 / 销量 72 / 客单价 18 / 成本价 10 处；ASIN 形态 6 处（B08XYZ1234、B09ABC5678、B0BOTTLE01、B0DIAPER01）"
+          "品牌与经营数字实测：Momcozy 25 / S12 Pro 9 / 小白熊 4 / Babycare 2 处；GMV 92 / 销量 72 / 客单价 18 / 成本价 10 处；ASIN 形态 6 处（ASIN-SYNTH-EXAMPLE-02、ASIN-SYNTH-EXAMPLE-03、ASIN-SYNTH-EXAMPLE-04、ASIN-SYNTH-EXAMPLE-05）"
         ],
         "implementation_readiness": "pattern",
         "capability_edges": [
@@ -6686,7 +6686,7 @@
       "real_product_code_hits": 0,
       "seller_sanitization_status": "not_started — 未生成任何净室产物：drafts/analysis/batch-c-cleanroom-paper-to-skills-* 不存在，0 份 D04-05 剥离记录，0 份 D-63 三查记录，0 份 D-78 独立非侵权设计记录，59 张卡 0 条 K0-K8 来源等级标注。本卡只完成来源复核与锚点补齐，不声称任何清洗已完成。",
       "revision_frozen": true,
-      "notes": "扫描范围与方法：对 95 个已检资产（旧卡引用的 67 个文件 + 本卡新增引用的 28 个代码层文件 paper2skills-code/{llm_agent_engineering,compliance,mas,risk_fraud,operations_finance}/*/model.py 与 test_model.py）逐文件 git show 取自 fdea7b6a 的确切 blob 后正则扫描，未写入任何文件、未 clone、未 build、未执行仓库代码。三类扫描结果：① 禁源标识（BOS / SRC-015 / SRC-017）命中 0 —— 旧卡 67 件与本批新增 28 件均无禁源标识符，D-63 该项无阻塞；② 本机绝对路径（/Users/...）在仓库资产中命中 0；但证据包自身 old_extraction_plan 内含 1 处本机路径 /Users/pray/project/Github/tmp/sage-distill-build/paper_to_skills.card.json，且该文件实测不存在（ls 报 No such file），旧卡 notes 亦据此声称「完整卡片含逐条行号证据」——此为证据链缺陷而非仓库污染，机械卡不得继承该路径；③ 真实商品编码命中 0 —— ASIN 形态正则 \\bB0[A-Z0-9]{8}\\b 实测 6 处、去重 4 个值（B08XYZ1234×3 / B09ABC5678 / B0BOTTLE01 / B0DIAPER01），逐条肉眼判定均为语义合成占位（含 XYZ、BOTTLE、DIAPER），无一条可在平台侧解析为真实商品，故 real_product_code_hits 记 0 而非 6；但若被下游当字面量拷入净室包，仍占真实商品编码位，须按 D04-05 一并替换。未做且不得声称为已做的部分：ASIN 是否真实可解析需平台侧查询，本批离线不可证；67 件之外的仓内其余 5622 个文件未扫描；D04-05 卖家可见视图剥离未执行；品牌/个人数据清洗未执行。 | 主进程归一化：非零计数均为受检范围内的正则碰撞、合成夹具、远端部署路径或已定位待剥离项；本字段仅表示本机器卡未直接复制这些命中字节，不等于净室清洗完成。",
+      "notes": "扫描范围与方法：对 95 个已检资产（旧卡引用的 67 个文件 + 本卡新增引用的 28 个代码层文件 paper2skills-code/{llm_agent_engineering,compliance,mas,risk_fraud,operations_finance}/*/model.py 与 test_model.py）逐文件 git show 取自 fdea7b6a 的确切 blob 后正则扫描，未写入任何文件、未 clone、未 build、未执行仓库代码。三类扫描结果：① 禁源标识（BOS / SRC-015 / SRC-017）命中 0 —— 旧卡 67 件与本批新增 28 件均无禁源标识符，D-63 该项无阻塞；② 本机绝对路径（<WORKSPACE_ROOT>）在仓库资产中命中 0；但证据包自身 old_extraction_plan 内含 1 处本机路径 <WORKSPACE_ROOT>/Github/tmp/sage-distill-build/paper_to_skills.card.json，且该文件实测不存在（ls 报 No such file），旧卡 notes 亦据此声称「完整卡片含逐条行号证据」——此为证据链缺陷而非仓库污染，机械卡不得继承该路径；③ 真实商品编码命中 0 —— ASIN 形态正则 \\bB0[A-Z0-9]{8}\\b 实测 6 处、去重 4 个值（ASIN-SYNTH-EXAMPLE-02×3 / ASIN-SYNTH-EXAMPLE-03 / ASIN-SYNTH-EXAMPLE-04 / ASIN-SYNTH-EXAMPLE-05），逐条肉眼判定均为语义合成占位（含 XYZ、BOTTLE、DIAPER），无一条可在平台侧解析为真实商品，故 real_product_code_hits 记 0 而非 6；但若被下游当字面量拷入净室包，仍占真实商品编码位，须按 D04-05 一并替换。未做且不得声称为已做的部分：ASIN 是否真实可解析需平台侧查询，本批离线不可证；67 件之外的仓内其余 5622 个文件未扫描；D04-05 卖家可见视图剥离未执行；品牌/个人数据清洗未执行。 | 主进程归一化：非零计数均为受检范围内的正则碰撞、合成夹具、远端部署路径或已定位待剥离项；本字段仅表示本机器卡未直接复制这些命中字节，不等于净室清洗完成。",
       "raw_scan_hits_before_manual_triage": true
     },
     "coverage_matrix": {
@@ -6809,7 +6809,7 @@
         "python3 -c 'json.load(tmp/sage-distill-build/catalog.json)' → 108 能力 ID 白名单 + 10 域 36 子模块",
         "python3 -c 比对证据包 90 边 vs all-cards.json 仓 card 90 边 → 0 增 0 删 0 fit 差异，且 _downgrades(D04-08,D08-10) 已生效",
         "正则审计 90 条 evidence/asset：':\\d+' 命中 0/90（确认 legacy card only 前提）",
-        "cd /Users/pray/project/paper_to_skills && git rev-parse HEAD → a97f0794（本地工作树 HEAD，非冻结 SHA）",
+        "cd <WORKSPACE_ROOT>/paper_to_skills && git rev-parse HEAD → a97f0794（本地工作树 HEAD，非冻结 SHA）",
         "git cat-file -t fdea7b6a... → commit；git show -s --format='%H %ci' → 2026-12-20 23:00:46 +0800（=15:00:46Z，与证据包 pushed_at 吻合）",
         "git merge-base --is-ancestor fdea7b6a HEAD → 非祖先（本地分支与冻结点分叉）",
         "git ls-tree -r --name-only -z fdea7b6a | 分 NUL → 5689 文件；67 个 asset 路径逐一比对 → 67 命中 0 缺失（修正首轮因 core.quotePath 八进制转义误判的 57 缺失）",
@@ -6820,7 +6820,7 @@
         "git show fdea7b6a:mas/skills/registry.py|mas/observability/tracer.py|mas/hitl/approval_api.py | head → 复验 blocker[2] 三个 stub 自述",
         "git show fdea7b6a:.../orgmap_experts_3plus50.json → source='native.sagegogo.com/deliverables/canvas/sanbao-identity-boundaries.html', count=53；53 seat_id + 167 skill_id 全部匹配 CB v1 正则（越界 0）；kind 三态 direct 120/partial 37/gap 10；内部标识符 277 处",
         "git show fdea7b6a:.../wf-{c,d,e,i,k}.yaml | grep -c '^- id: step-' → 5/6/5/6/3；顶层键实测仅 id/name/description/target_users/entry_question/outcomes/steps，inputs|outputs|schema|timeout|stop_condition|state_map|version 命中 0",
-        "git grep -l -I 'Momcozy|小白熊|Babycare|母婴' fdea7b6a -- paper2skills-code → 64 个文件；np.random 类 → 42；/Users/ → 0",
+        "git grep -l -I 'Momcozy|小白熊|Babycare|母婴' fdea7b6a -- paper2skills-code → 64 个文件；np.random 类 → 42；<WORKSPACE_ROOT>/ → 0",
         "git show fdea7b6a:paper2skills-code/operations_finance/sku_level_pl_dashboard/model.py → SKUPLCalculator 全 float（Decimal 0 次），L199-200 硬编码真实品牌成本价",
         "Read docs/api/sage-standard-six-type-access-and-acceptance-stable.md §2.1-§2.7；Read docs/product/...-modules-and-nodes-spec-stable.md L227-243（13 价值流）；Read docs/contracts/bindings/capability-binding.v1.json（8 条）；Read drafts/analysis/analysis-batch-c-plan-and-cleanroom-draft-20261221.md",
         "python3 校验脚本：89 个引用 ID 全部 ∈ 108 且全部 ∈ 旧卡 90 边（invented=0）；fit 变更 15 条全为降档、0 升级；价值流全部 ∈ 13"
@@ -6886,7 +6886,7 @@
       "head_sha": "fdea7b6a952f5c9b7349e8c68b0a146feb90ed11",
       "license_spdx": "MIT",
       "private": false,
-      "notes": "按任务要求未改动 head_sha / license / private。三项独立实测确认冻结点真实可解析：git cat-file -t 返回 commit；提交信息 \"docs: 添加 MIT 许可证\"；提交时间 2026-12-20 23:00:46 +0800 == 2026-12-20T15:00:46Z，与证据包 pushed_at 完全吻合；fdea7b6a 树含 5689 个文件。注意：本地工作树 /Users/pray/project/paper_to_skills 的 HEAD 是另一条分叉提交 a97f0794139147928f09d8374c84245a9b1c793b（2026-12-21，且 fdea7b6a 不是其祖先），本卡全部证据均以 git show fdea7b6a:<path> 取冻结态 blob 得出，未使用工作树内容、未 clone、未 build、未执行仓库代码。LICENSE 为独立 commit 新增，故 2026-12-11 之前的历史素材在版权上需按 D-63 另行来源三查。"
+      "notes": "按任务要求未改动 head_sha / license / private。三项独立实测确认冻结点真实可解析：git cat-file -t 返回 commit；提交信息 \"docs: 添加 MIT 许可证\"；提交时间 2026-12-20 23:00:46 +0800 == 2026-12-20T15:00:46Z，与证据包 pushed_at 完全吻合；fdea7b6a 树含 5689 个文件。注意：本地工作树 <WORKSPACE_ROOT>/paper_to_skills 的 HEAD 是另一条分叉提交 a97f0794139147928f09d8374c84245a9b1c793b（2026-12-21，且 fdea7b6a 不是其祖先），本卡全部证据均以 git show fdea7b6a:<path> 取冻结态 blob 得出，未使用工作树内容、未 clone、未 build、未执行仓库代码。LICENSE 为独立 commit 新增，故 2026-12-11 之前的历史素材在版权上需按 D-63 另行来源三查。"
     },
     "status": "partial",
     "verdict": {
@@ -7633,7 +7633,7 @@
       "local_path_hits": 0,
       "real_product_code_hits": 0,
       "seller_sanitization_status": "未执行 D04-05 剥离（本轮只出机器卡，不产出卖家可见页面或包体，无剥离动作）。现状事实：被检 50 个旧卡 asset 文件 + 抽样 14 份 pilot SKILL.md + 8 个补充模块中，内部标识以键名形式存在而非渲染值——business-scenarios-catalog.ts:6-7 已在源码注释级内置「subId/displayOrder 仅作内部键，禁止渲染给卖家」规则（WP13.5/C4）；expert-registry.json 的 53 个席位 ID 与 SKILL.md 的 bound_seats 全部匹配 capability-binding.v1.json 的 seat_id_pattern，属标准不可变 ID，无需替换。结论：晋升为卖家可见资产前仍须按六类标准 §2.7 的 sage-d04-05-seller-sanitization-v1.json 做服务端物理剥离（AGT-\\d+/MGT-\\d+/DUTY-/D01..D10/WP-），本轮不得声明已脱敏。",
-      "notes": "扫描范围＝证据包列出的 50 个 asset 文件（逐个 gh api raw 取回，全部命中 pinned blob，missing=0）+ 8 个补充模块（access-plan-contracts.ts / access-plan-item-mounters.ts / desktop-store-access-plan.ts / main/domain/types.ts / main/domain/engine.ts / ticket-store.ts / sagepack-bundle.ts / deterministic-calculators.ts）+ 抽样 14 份 pilot SKILL.md + csv-pii-scrubber.ts / skill-install.ts / skill-bundle-scan.ts / extensions.ts / connector-secret-vault.ts / secret-scrubber.ts / headless-workflow-executor.ts / deterministic-calculator-service.ts / embedding-client.ts。扫描模式：禁源标识（BOS / SRC-015 / SRC-017 / Momcozy / Accio 字面）0 命中；本机绝对路径（/Users/*、~/.*、C:\\Users）0 命中；真实商品编码 0 命中——唯一接近的是 apps/sage-shell/src/base/csv-pii-scrubber.ts:7,19-21 命中的 asin/parent_asin/child_asin，那是该模块要「保留不洗」的商品标识列名，不是真实 ASIN 值或 13 位 EAN 字面量，故不计入 product-code 命中。expert-registry.json 的 source_snapshot 指向 zjgulai/AI-Native-Organization（公开 MIT，非禁源），属跨仓同源投影而非净室污染，已在 UPSTREAMED_ONLY 风险中登记。全部结论限于静态文本，未运行任何项目代码、未实测 MCP 端点。 | 主进程归一化：非零计数均为受检范围内的正则碰撞、合成夹具、远端部署路径或已定位待剥离项；本字段仅表示本机器卡未直接复制这些命中字节，不等于净室清洗完成。",
+      "notes": "扫描范围＝证据包列出的 50 个 asset 文件（逐个 gh api raw 取回，全部命中 pinned blob，missing=0）+ 8 个补充模块（access-plan-contracts.ts / access-plan-item-mounters.ts / desktop-store-access-plan.ts / main/domain/types.ts / main/domain/engine.ts / ticket-store.ts / sagepack-bundle.ts / deterministic-calculators.ts）+ 抽样 14 份 pilot SKILL.md + csv-pii-scrubber.ts / skill-install.ts / skill-bundle-scan.ts / extensions.ts / connector-secret-vault.ts / secret-scrubber.ts / headless-workflow-executor.ts / deterministic-calculator-service.ts / embedding-client.ts。扫描模式：禁源标识（BOS / SRC-015 / SRC-017 / Momcozy / Accio 字面）0 命中；本机绝对路径（<WORKSPACE_ROOT>/*、~/.*、C:\\Users）0 命中；真实商品编码 0 命中——唯一接近的是 apps/sage-shell/src/base/csv-pii-scrubber.ts:7,19-21 命中的 asin/parent_asin/child_asin，那是该模块要「保留不洗」的商品标识列名，不是真实 ASIN 值或 13 位 EAN 字面量，故不计入 product-code 命中。expert-registry.json 的 source_snapshot 指向 zjgulai/AI-Native-Organization（公开 MIT，非禁源），属跨仓同源投影而非净室污染，已在 UPSTREAMED_ONLY 风险中登记。全部结论限于静态文本，未运行任何项目代码、未实测 MCP 端点。 | 主进程归一化：非零计数均为受检范围内的正则碰撞、合成夹具、远端部署路径或已定位待剥离项；本字段仅表示本机器卡未直接复制这些命中字节，不等于净室清洗完成。",
       "revision_frozen": true,
       "raw_scan_hits_before_manual_triage": true
     },
@@ -7732,8 +7732,8 @@
         "gh api repos/zjgulai/Sanbao/git/trees/c1e46e3f073163363f172dc621b73faabf235512?recursive=1 --jq '.tree[]|select(.type==\"blob\")|.path'  # 另对 main 取一次并带 .sha，用于路径存在性与 blob 漂移比对",
         "gh api -H 'Accept: application/vnd.github.raw+json' repos/zjgulai/Sanbao/contents/<file>?ref=c1e46e3f073163363f172dc621b73faabf235512  # 逐个取回 50 个旧卡 asset 文件 + 12 个补充模块 + 14 份 pilot SKILL.md + LICENSE + README.md + vendor/dsh-desktop.pin + assets/experts/expert-registry.json，按行号打印锚点并做正则扫描",
         "gh api search/code -X GET -f q='repo:zjgulai/Sanbao workOrder'（另试 工单 / delivered-observing / observationPeriod，全部返回空，见 unresolved）",
-        "python3 本地脚本：从 /Users/pray/project/Github/tmp/sage-batch-c/c1-evidence/Sanbao.json 解析 60 条旧边的 asset 与 file:line 证据，pmap 到仓库路径后批量核验",
-        "python3 本地校验：expert-registry.json 的 53 个 id 逐一匹配 /Users/pray/project/Sage_hub/Sage-Native-soul/docs/contracts/bindings/capability-binding.v1.json 的 seat_id_pattern；SKILL.md frontmatter 正则抽取 engine_interface_version / required_calculators / bound_seats"
+        "python3 本地脚本：从 <WORKSPACE_ROOT>/Github/tmp/sage-batch-c/c1-evidence/Sanbao.json 解析 60 条旧边的 asset 与 file:line 证据，pmap 到仓库路径后批量核验",
+        "python3 本地校验：expert-registry.json 的 53 个 id 逐一匹配 <WORKSPACE_ROOT>/Sage_hub/Sage-Native-soul/docs/contracts/bindings/capability-binding.v1.json 的 seat_id_pattern；SKILL.md frontmatter 正则抽取 engine_interface_version / required_calculators / bound_seats"
       ],
       "unresolved": [
         "未运行任何项目代码、未安装依赖、未实测 MCP 端点，全部 verified 限于 gh api 读到的源码文本；行为类结论（RRF 召回排序质量、退避轮询实际时序、Ed25519 验签路径）仍需 M2 合成夹具复验。",
@@ -7808,7 +7808,7 @@
     "status": "ok",
     "verdict": {
       "contribution": "contribute",
-      "next_action": "1) 主进程将本卡并入 c1-cards 并跑 /Users/pray/project/Github/tmp/sage-batch-c/validate_c1.py 校验（capability ID 合法性、fit、asset_type、BVS/CVS、risk code、clean_room 三计数为 0）。2) 抽取前先与 Sage 目标仓逐能力做去重比对（extraction_plan 第 5 步），只按差异模式取件；首批取 4 条已重验 candidate 锚点：D06-09 recall v4 schema、D02-01 信号受理三件套、D06-06 六层归属 + sagepack 验签、D04-13/D08-11 只读核算连接器，每条带 c1e46e3f 文件:行 + 迁移单测。3) 把 D02-04 与 D03-02 的 none→supporting 变更与 anchor 同步进反向索引，并把 knowledge-store.ts:59 误引从旧真源记录中更正为 evo-contracts.ts:83-89 + access-plan-contracts.ts:78-95。4) 与 AI-Native-Organization 卡合并裁定 53 席目录与 94 份 pilot 技能体的主源归属（UPSTREAMED_ONLY），避免供给双计。5) 两个 BINDING_CHANNEL_MISSING 资产以 explicit_gap 登记进 D08.3 登记册：不发 AccessPlan、不升 Pin、不进 /internal/store-official/、不改宪法定数。",
+      "next_action": "1) 主进程将本卡并入 c1-cards 并跑 <WORKSPACE_ROOT>/Github/tmp/sage-batch-c/validate_c1.py 校验（capability ID 合法性、fit、asset_type、BVS/CVS、risk code、clean_room 三计数为 0）。2) 抽取前先与 Sage 目标仓逐能力做去重比对（extraction_plan 第 5 步），只按差异模式取件；首批取 4 条已重验 candidate 锚点：D06-09 recall v4 schema、D02-01 信号受理三件套、D06-06 六层归属 + sagepack 验签、D04-13/D08-11 只读核算连接器，每条带 c1e46e3f 文件:行 + 迁移单测。3) 把 D02-04 与 D03-02 的 none→supporting 变更与 anchor 同步进反向索引，并把 knowledge-store.ts:59 误引从旧真源记录中更正为 evo-contracts.ts:83-89 + access-plan-contracts.ts:78-95。4) 与 AI-Native-Organization 卡合并裁定 53 席目录与 94 份 pilot 技能体的主源归属（UPSTREAMED_ONLY），避免供给双计。5) 两个 BINDING_CHANNEL_MISSING 资产以 explicit_gap 登记进 D08.3 登记册：不发 AccessPlan、不升 Pin、不进 /internal/store-official/、不改宪法定数。",
       "priority": "P0",
       "scope": "本仓即 catalog 六源中的 S 基线，对 D02/D06/D08 为实现主源：12 个实现级资产覆盖六类基础资产全部类型，60 条能力边（4 candidate / 28 supporting / 15 context / 13 none）。两条边在当前 SHA 变更：D02-04 与 D03-02 由 none 升 supporting（新锚点 engine.ts:186-238、types.ts:85-126、business-matter.ts:34-43，均有 spec 守护），其中 D03-02 是 catalog P0 GAP、D06-09 是 catalog P0 / SPEC-ONLY 而本 SHA 有 1088 行完整 Hybrid RAG v4 实现——两项 P0 证据决定本卡优先级。范围不含多租户控制面、端云同步、八阶段工单闭环、超时升级路由与风险承接签发（本仓均为 GAP，只登记不伪装）。"
     }

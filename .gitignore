@@ -32,5 +32,6 @@ __pycache__/
 !/tmp/sage-batch-c/d-topn-final.json
 !/tmp/sage-batch-c/e-final-audit.json
 !/tmp/sage-batch-c/retention-prioritization.json
+!/tmp/sage-batch-c/ontokit-cleanroom-source-lock.json
 /tmp/sage-distill-build/*
 !/tmp/sage-distill-build/catalog.json

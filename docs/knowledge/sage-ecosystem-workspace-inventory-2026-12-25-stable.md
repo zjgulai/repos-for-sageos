@@ -12,7 +12,7 @@ source: ai
 
 # SageOS 仓库能力集群 · 工作区深度盘点（2026-12-25）
 
-> 盘点对象：`/Users/pray/project/Github` 工作区（Sage 生态二次规划交付、2026-08 README 治理证据、本地仓库克隆、tmp 机器真源）。  
+> 盘点对象：`<WORKSPACE_ROOT>/Github` 工作区（Sage 生态二次规划交付、2026-08 README 治理证据、本地仓库克隆、tmp 机器真源）。  
 > 数据时点：2026-12-25（Asia/Shanghai）；Sage 二次规划基线快照 2026-12-20T17:42:12Z；README 治理证据 2026-08-22/23。  
 > 方法：只读文件审计 + 本机 git 只读检查 + GitHub REST/GraphQL 只读查询。除本次发布（README、本报告、git 提交/push）外未做任何写入或远端变更。同日后续按 owner 指示完成 T14–T16 一致性修订（见 §7），其余既有 stable 文档未改。
 
@@ -28,43 +28,45 @@ source: ai
 
 | 目录 | 大小 | 规模 | 本次入仓 | 说明 |
 |---|---:|---|---|---|
-| `docs/knowledge/` | 2.0 MB | 6 份 | 是（原样） | Sage 二次规划正式知识文档 |
+| `docs/knowledge/` | 2.0 MB | 7 份（不含本报告） | 是（2026-12-25 脱敏同步） | Sage 二次规划正式知识文档与 2026-12-25 Owner 裁定台账 |
 | `docs/github-readme-program-execution-ledger.md` | 14 KB | 1 份 | 否 | 8 月 README 治理执行台账（停在 Phase 5–6） |
 | `artifacts/github-readme-program/` | 1.2 MB | 143 个业务文件（+1 个 `.DS_Store`） | 否 | 8 月 README 治理证据：round 1–8、preflight 脚本与测试、dot-github 模板 |
 | `drafts/` | 32 KB | 1 份 | 否 | 8 月 README 治理计划草稿；`drafts/analysis/` 为空 |
 | `.kiro/plan/` | 108 KB | 3 份 | 否 | 8 月 README 治理本地计划（task_plan / progress / findings） |
 | `repos/` | 1.76 GB | 36 个 git 克隆（65,172 文件） | 否 | 本地克隆：30 有检出、6 个 `--no-checkout`；含私有仓与 node_modules |
-| `tmp/` | 142 MB | 4,275 文件 | 仅 12 份机器真源 JSON | 含 6 个 batch-B 克隆（98 MB）、extracts（28 MB）、私有仓抓取（50 仓）等 |
+| `tmp/` | 142 MB | 4,276 文件 | 仅 13 份机器真源 JSON | 含 6 个 batch-B 克隆（98 MB）、extracts（28 MB）、私有仓抓取（50 仓）及 `ontokit-cleanroom-source-lock.json` |
 | `.claude/` | 0 | — | 否 | 仅空目录 |
 | 根 `.DS_Store` | 6 KB | 1 | 否 | macOS 元数据 |
 
-### 2.1 正式知识文档（docs/knowledge，6 份，原样入仓）
+### 2.1 正式知识文档（docs/knowledge，7 份，含 2026-12-25 脱敏与 Owner 裁定台账）
 
 | 文件 | 行 | 字节 | SHA-256 | 说明 |
 |---|---:|---:|---|---|
 | `github-account-project-map-stable.md` | 182 | 22,919 | `15e6755fe60c200282a2a98ab8a3789c338aa98b089254f76c0a53d225a02819` | 2026-12-15 账号 131 仓项目地图（旧口径；12-25 校订） |
-| `sage-ecosystem-repo-baseline-catalog-stable.md` | 106 | 8,302 | `765b28c708b6b1039abc93fda1eb7e11c7efe978731686e4a3786a4a059145f4` | 批次 A 仓源基线说明（12-25 修订 hash/证据注记） |
-| `sage-ecosystem-repo-baseline-catalog-stable.json` | 5,257 | 175,068 | `de636b82e2621550932b7a129b58c8ccb9b5055272a27e9ef08e670096d563ff` | 138 仓基线机器真源（2026-12-20T17:42:12Z） |
-| `sage-ecosystem-repo-contribution-map-stable.md` | 4,252 | 1,794,980 | `2f5d2bd601fc5859976c70c4a9a56ced9533909c11a00c6907088c19e10494ea` | 114 仓贡献蒸馏施工单（旧 114 口径；12-25 加 superseded 注） |
-| `sage-ecosystem-secondary-plan-v2-stable.md` | 161 | 14,367 | `c7405e2fcc97c1d7b89c3a8a07dfa9e27c8f85ce57c0622331414cf193d0ea3b` | 二次规划 MECE 终稿（唯一权威副本；12-25 修订） |
+| `sage-ecosystem-owner-rulings-2026-12-25-stable.md` | 59 | 8,991 | `8074b7f1920cb59ed16341325a465771691bed0dd6f1283b05d08e5904a9ff43` | 2026-12-25 Owner 对 T01–T04 与主源冲突的正式裁定及条件包分波台账 |
+| `sage-ecosystem-repo-baseline-catalog-stable.md` | 106 | 8,354 | `9e730b65036663677b769da33d782d52254499da56b57ea075ff2f4bd5fd2c6b` | 批次 A 仓源基线说明（12-25 脱敏与 hash 同步） |
+| `sage-ecosystem-repo-baseline-catalog-stable.json` | 5,257 | 175,043 | `391d5339f9866b0b7129329461a3904b6daba110b1fcd23f940dafdd3d7695a6` | 138 仓基线机器真源（2026-12-20T17:42:12Z；12-25 脱敏） |
+| `sage-ecosystem-repo-contribution-map-stable.md` | 4,252 | 1,795,088 | `d29c431eaa69147c7f931f253f423fd139b96c3bae2302f5194ddc7c3c5cd7ba` | 114 仓贡献蒸馏施工单（旧 114 口径；12-25 加 superseded 注并脱敏） |
+| `sage-ecosystem-secondary-plan-v2-stable.md` | 161 | 14,367 | `c7405e2fcc97c1d7b89c3a8a07dfa9e27c8f85ce57c0622331414cf193d0ea3b` | 二次规划 MECE 终稿（唯一权威副本；12-25 修订，零改动冻结） |
 | `sage-extraction-license-strip-decision-stable.md` | 92 | 8,180 | `2eaad1df1625e3658ffb3b5e0d2ff9d9df944193558bc8294d3e371d8cc94c32` | 抽取授权与剥离决策清单（12-16；12-25 校订） |
 
-### 2.2 本次入仓的二次规划机器真源（12 份，原样入仓、路径照搬工作区）
+### 2.2 本次入仓的二次规划机器真源（13 份，2026-12-25 脱敏同步并增补净室源锁）
 
 | 文件 | 字节 | SHA-256 |
 |---|---:|---|
-| `tmp/sage-batch-b/cards.json` | 260,863 | `e9c38f81e6fa8ebca05e40831e604c47efd616441e9b4a92eae746deac668735` |
-| `tmp/sage-batch-c/c1-cards.json` | 706,885 | `b71a40543e959d04dfd3a3badf1ab4f9fa5a77a15b06bb2de8b05c2b2c4773ab` |
+| `tmp/sage-batch-b/cards.json` | 260,779 | `c2fe07969f466f11bd13f14b6ee81e825bbc6e3b889ccd3e4baee318ecc3bc0b` |
+| `tmp/sage-batch-c/c1-cards.json` | 707,016 | `8ecb08a83320969976a362eb2173d3c39fcf24096554f36fc104e6e8aca085c1` |
 | `tmp/sage-batch-c/c2-cards.json` | 210,514 | `e7d70746f9e2df7fc546aa8cbad1337716ee8a3b2a990821e81cd216556b606b` |
-| `tmp/sage-batch-c/c3-c4-rejection-cards.json` | 183,421 | `d3d072fe3c0f539d047112c2af12a81cbaa04e77eeab19c61be292ac07e4412a` |
+| `tmp/sage-batch-c/c3-c4-rejection-cards.json` | 183,468 | `68e092b552559da513ff06e52356465d8dab2ab4de8e1250683534cd4cb6ba5d` |
 | `tmp/sage-batch-c/all-110-coverage-matrix.json` | 43,121 | `79319ce35e27110c0dd91176e6e838c0b71211a826b51b169d5786b9de15bbc0` |
 | `tmp/sage-batch-c/c1-coverage-matrix.json` | 33,002 | `8224a401317656aa8eebc07e37e70f0c62c87d3e10568dd4c5fbf9ad49bdf4c5` |
-| `tmp/sage-batch-c/topn-ranked-assets.json` | 581,410 | `931db5b215dbc446c1224440b58934d454d259e09e588b1b4997a27b9b982e4f` |
-| `tmp/sage-batch-c/d-review.json` | 50,466 | `45518f038108fa1ac01c8916235ba60a9502bcff64ca2cbf102a3060dcfeecfd` |
-| `tmp/sage-batch-c/d-topn-final.json` | 55,854 | `c054aa2cd4d40e4d44c127add3426ead43ec5aa3519473936c3e366475fbe84d` |
-| `tmp/sage-batch-c/e-final-audit.json` | 42,365 | `568459fdb6ec89390a7f8610c46878662c4de74d7dec8e248160198721ee7bc0` |
+| `tmp/sage-batch-c/topn-ranked-assets.json` | 581,398 | `7bb8cd8e46e8644ed466852edb85e6b775db2f3479bf497529106574b999ba42` |
+| `tmp/sage-batch-c/d-review.json` | 50,361 | `b2802736b58b53114a9135000d650a2ed7c94f5708371774517699ab4a48afc1` |
+| `tmp/sage-batch-c/d-topn-final.json` | 55,749 | `63e947bb8917b8b43e8df28a7f41a475e9316d36d66585a42a6b7e005e099380` |
+| `tmp/sage-batch-c/e-final-audit.json` | 42,205 | `1ed9b2a55c3c5cd18034a2ae68d29dc7fd0bcedd5ae667d5069b97802f5d1e3f` |
 | `tmp/sage-batch-c/retention-prioritization.json` | 31,812 | `5ba83adcbdf35059752a8e076c08c0cc389167c14c16558b382729fce92a9933` |
-| `tmp/sage-distill-build/catalog.json` | 114,365 | `62cac37187f2e7c08b9cab378e75d46c2fcea5e3d15df6515cc016a99ee8e016` |
+| `tmp/sage-batch-c/ontokit-cleanroom-source-lock.json` | 19,463 | `a67931d99c272a76e0ec988cd8e7d99796e2f370ccf1987bc1a3a8ff4cfd01ad` |
+| `tmp/sage-distill-build/catalog.json` | 114,359 | `f1af88382ddf7e544bcdf47250fe53b393e9b6068493c6a2a7080584454e61d6` |
 
 > 原 plan §9 声明这些 tmp 文件是“会话级快照，清理即失效”。本次入仓即冻结；上表 SHA-256 为冻结指纹。原工作区校验脚本（`validate_all.py`、`validate_c1.py`、`validate_cards.py`）硬编码原路径，未随仓发布。
 
@@ -211,9 +213,9 @@ source: ai
 ## 6. 本次发布说明
 
 - 目标仓库 `zjgulai/repos-for-sageos`（public，2026-12-25 创建）原本只有首个 MIT LICENSE 提交（`81be1f0a05c652902ba45c343e3559f185cb1231`）。本次在其上追加提交，**不 force push**、保留该 LICENSE 首提交。
-- 入仓：`README.md`、本报告、`docs/knowledge/` 6 份文档（经 2026-12-25 一致性修订，见 §7）、`tmp/` 12 份机器真源（§2.1/§2.2）。
+- 入仓：`README.md`、本报告、`docs/knowledge/` 7 份文档（含 2026-12-25 一致性修订、脱敏同步与 Owner 裁定台账）、`tmp/` 13 份机器真源（含 `ontokit-cleanroom-source-lock.json`，见 §2.1/§2.2）。
 - 未入仓：`repos/`（36 克隆 / 1.76 GB，含私有仓）、`artifacts/github-readme-program/`、`.kiro/plan/`、`tmp/` 其余抓取与克隆（含 50 个私有仓抓取）、`__pycache__`、`.DS_Store`。
-- **敏感提示**：按 owner 确认原样发布、未做脱敏。所选文档含本机绝对路径（`/Users/pray/...`）、生产 IP 与 SSH key 文件名、私有仓引用、第三方作者邮箱；对外传播前请重新评估。
+- **脱敏与隐私记录（2026-12-25 更新）**：初版曾原样入仓；同日已按 D04-05 `upstream-repo` 规则对本仓全部受跟踪文档、受跟踪 `tmp/` JSON 与本地 `docs/github-readme-program-execution-ledger.md` 完成无损原地脱敏清洗——本机绝对路径统一替换为 `<WORKSPACE_ROOT>/...`、生产公网 IPv4 替换为 `<REDACTED_PROD_IPV4>`、SSH 私钥 `.pem` 文件名替换为 `<REDACTED_SSH_KEY>`、邮箱替换为 `<REDACTED_EMAIL>`、非合成 ASIN 确定性替换为 `ASIN-SYNTH-EXAMPLE-XX`，并同步重算 §2.1/§2.2 全量 SHA-256 与字节数（`sage-ecosystem-secondary-plan-v2-stable.md` 保持零字节改动）。
 - 复核方式：`shasum -a 256` 对照 §2.1/§2.2；计数用 Python 读取对应 JSON 复算（如 `all-110-coverage-matrix.json` 的 cards/assets/edges/capabilities_touched）。
 - 同日一致性修订另同步了 `Sage-Native-soul/docs/knowledge/` 同名副本与 `docs/integration/sage-repo-contribution-pointer-stable.md` 的 plan pin（见 §7）。
 
@@ -240,7 +242,7 @@ source: ai
 | 15 | C2 status ok 23 / partial 16 | SN coverage report |
 | 16 | lock 未找到注记（01–04）；cleanroom-01 补 6/6 缺夹具勘误、去掉“可优先进入” | SN cleanroom 01–04 |
 
-修订后关键 SHA-256：plan v2 `c7405e2fcc97c1d7b89c3a8a07dfa9e27c8f85ce57c0622331414cf193d0ea3b`；baseline md `765b28c708b6b1039abc93fda1eb7e11c7efe978731686e4a3786a4a059145f4`；baseline json `de636b82…`（未改）；license strip `2eaad1df…`；account map `15e6755f…`；contribution map `2f5d2bd6…`；d-topn-final.json `c054aa2c…`。完整值见 §2.1/§2.2。
+T14–T16 初次修订后历史 SHA-256（脱敏前快照）：plan v2 `c7405e2fcc97c1d7b89c3a8a07dfa9e27c8f85ce57c0622331414cf193d0ea3b`（脱敏前后零改动）；baseline md `765b28c7…`；baseline json `de636b82…`；license strip `2eaad1df…`；account map `15e6755f…`；contribution map `2f5d2bd6…`；d-topn-final.json `c054aa2c…`。2026-12-25 脱敏与净室源锁/Owner 裁定增补后的现行完整值以 §2.1/§2.2 为准。
 
 未纳入本次修订：`e-final-audit.json` / `d-review.json` 原始审计输出不改（含 `e-final-audit[4]` 称 `inverse_engineer` 带 15 条能力边的误记——实际 `c1-cards.json` 该卡为 18 条边：13 supporting / 4 candidate / 1 context，以此注为准）；基线未重新抓取（138/110 仍是 12-20 快照，重算属 T10）；`artifacts/`、`.kiro/`、`repos/` 未入仓不在范围。
 

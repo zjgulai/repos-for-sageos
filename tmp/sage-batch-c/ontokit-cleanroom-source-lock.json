@@ -1,0 +1,408 @@
+{
+  "lock_schema": "sage.ontokit_cleanroom_source_lock.v1",
+  "generated_at": "2026-12-25",
+  "upstream_repo": {
+    "repo_slug": "zjgulai/lightweight_ontology",
+    "logical_root": "lightweight_ontology",
+    "pinned_commit": "92a42930cf6096f174d995d59406771aef39e016",
+    "license": "MIT",
+    "visibility": "public",
+    "is_fork": false,
+    "unique_locked_file_count": 15
+  },
+  "owner_ruling_t01": {
+    "ruling_id": "T01",
+    "ruled_at": "2026-12-25",
+    "ruling_doc": "docs/knowledge/sage-ecosystem-owner-rulings-2026-12-25-stable.md",
+    "target_conditional_packages": [
+      "D-M2-01",
+      "D-M2-02"
+    ],
+    "mandatory_strip_scope": {
+      "private_diff_lines_to_strip": 47,
+      "internal_paths_to_strip": 42,
+      "customer_and_brand_values_policy": "HARD_STRIP_ZERO_CARRYOVER"
+    },
+    "enforced_serial_verification_order": [
+      "cleanroom-04",
+      "cleanroom-02",
+      "cleanroom-01",
+      "cleanroom-03"
+    ],
+    "release_gate_note": "No D-M2-01/D-M2-02 package is unblocked until all 4 serial specs pass Sage-side synthetic fixtures and independent D-78 signoff."
+  },
+  "serial_cleanroom_specs": [
+    {
+      "verification_step": 1,
+      "spec_id": "cleanroom-04",
+      "title": "S0-S6 标准 SOP 与四步锁步发版列车",
+      "draft_spec": {
+        "logical_path": "Sage-Native-soul/drafts/analysis/analysis-batch-c-cleanroom-ontokit-04-draft-20261221.md",
+        "repo_relative_path": "drafts/analysis/analysis-batch-c-cleanroom-ontokit-04-draft-20261221.md",
+        "size_bytes": 4776,
+        "sha256": "724ea1250274e9045429e081b7f116812b1d9c6b19481df6ded40a116d1ff88a",
+        "source_status": "LOCKED_LOCAL_VERIFIED"
+      },
+      "upstream_source_files": [
+        {
+          "logical_path": "lightweight_ontology/docs/workflows/lightweight-ontology-sop-v4.md",
+          "repo_relative_path": "docs/workflows/lightweight-ontology-sop-v4.md",
+          "size_bytes": 18220,
+          "sha256": "69f712c2abf5122b429b465fdd87ea477ea10af5e69994bfa845448e9cc2409b",
+          "source_status": "LOCKED_LOCAL_VERIFIED",
+          "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+        },
+        {
+          "logical_path": "lightweight_ontology/docs/architecture/sage-native-soul-integration-adr.md",
+          "repo_relative_path": "docs/architecture/sage-native-soul-integration-adr.md",
+          "size_bytes": 7509,
+          "sha256": "0ef95eb2a6642b2e700e7d3b490101d5e7dba7797dbd40bff6a3c224e0a60e6e",
+          "source_status": "LOCKED_LOCAL_VERIFIED",
+          "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+        },
+        {
+          "logical_path": "lightweight_ontology/artifacts/soul_bridge/soul-contracts-pin.fragment.json",
+          "repo_relative_path": "artifacts/soul_bridge/soul-contracts-pin.fragment.json",
+          "size_bytes": 2098,
+          "sha256": "c9dd8b729ff90b5c351b8a0ad8eabb6e90f89bb9bb1f756c8eb1c6f85ea2ce42",
+          "source_status": "LOCKED_LOCAL_VERIFIED",
+          "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+        },
+        {
+          "logical_path": "lightweight_ontology/scripts/verify_all.py",
+          "repo_relative_path": "scripts/verify_all.py",
+          "size_bytes": 33019,
+          "sha256": "70a5af9ac744efd2d2feab4921dd6194356cade3d59c9616ea115410569d21a4",
+          "source_status": "LOCKED_LOCAL_VERIFIED",
+          "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+        }
+      ]
+    },
+    {
+      "verification_step": 2,
+      "spec_id": "cleanroom-02",
+      "title": "fail-closed 契约运行时与 provenance 回执",
+      "draft_spec": {
+        "logical_path": "Sage-Native-soul/drafts/analysis/analysis-batch-c-cleanroom-ontokit-02-draft-20261221.md",
+        "repo_relative_path": "drafts/analysis/analysis-batch-c-cleanroom-ontokit-02-draft-20261221.md",
+        "size_bytes": 4903,
+        "sha256": "cf5022ed32825bb7d55532b7e1c2f0ac4a65d2bb6933dab0181ccde1c3216852",
+        "source_status": "LOCKED_LOCAL_VERIFIED"
+      },
+      "upstream_source_files": [
+        {
+          "logical_path": "lightweight_ontology/src/ontokit/schema.py",
+          "repo_relative_path": "src/ontokit/schema.py",
+          "size_bytes": 18194,
+          "sha256": "5207a73329345722450ff54d9e822a5bbf530cef206f715e214849fc0656a8f4",
+          "source_status": "LOCKED_LOCAL_VERIFIED",
+          "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+        },
+        {
+          "logical_path": "lightweight_ontology/src/ontokit/compiler.py",
+          "repo_relative_path": "src/ontokit/compiler.py",
+          "size_bytes": 21831,
+          "sha256": "fc2d0378966d07498917c7480f6df37691b0aa49369b83b2511c57e75796c9bc",
+          "source_status": "LOCKED_LOCAL_VERIFIED",
+          "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+        },
+        {
+          "logical_path": "lightweight_ontology/src/ontokit/ast_probes.py",
+          "repo_relative_path": "src/ontokit/ast_probes.py",
+          "size_bytes": 23394,
+          "sha256": "b7fc4fdab4544f86cc4785cf7de0d4e2f8f3a50bc453b2726afe2e5d6e994100",
+          "source_status": "LOCKED_LOCAL_VERIFIED",
+          "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+        },
+        {
+          "logical_path": "lightweight_ontology/src/ontokit/independent_checker.py",
+          "repo_relative_path": "src/ontokit/independent_checker.py",
+          "size_bytes": 32083,
+          "sha256": "33339f80ad432c13b1de0389006e4dde79c2411cb0e3a7980e8f14d35503f8db",
+          "source_status": "LOCKED_LOCAL_VERIFIED",
+          "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+        }
+      ]
+    },
+    {
+      "verification_step": 3,
+      "spec_id": "cleanroom-01",
+      "title": "零共享独立复核核与反假绿套件",
+      "draft_spec": {
+        "logical_path": "Sage-Native-soul/drafts/analysis/analysis-batch-c-cleanroom-ontokit-01-draft-20261221.md",
+        "repo_relative_path": "drafts/analysis/analysis-batch-c-cleanroom-ontokit-01-draft-20261221.md",
+        "size_bytes": 6135,
+        "sha256": "68b14b362687e16a7eaf739f33322a1fb547d7e729969b769938c61064923988",
+        "source_status": "LOCKED_LOCAL_VERIFIED"
+      },
+      "upstream_source_files": [
+        {
+          "logical_path": "lightweight_ontology/src/ontokit/schema.py",
+          "repo_relative_path": "src/ontokit/schema.py",
+          "size_bytes": 18194,
+          "sha256": "5207a73329345722450ff54d9e822a5bbf530cef206f715e214849fc0656a8f4",
+          "source_status": "LOCKED_LOCAL_VERIFIED",
+          "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+        },
+        {
+          "logical_path": "lightweight_ontology/src/ontokit/independent_checker.py",
+          "repo_relative_path": "src/ontokit/independent_checker.py",
+          "size_bytes": 32083,
+          "sha256": "33339f80ad432c13b1de0389006e4dde79c2411cb0e3a7980e8f14d35503f8db",
+          "source_status": "LOCKED_LOCAL_VERIFIED",
+          "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+        },
+        {
+          "logical_path": "lightweight_ontology/src/ontokit/ast_probes.py",
+          "repo_relative_path": "src/ontokit/ast_probes.py",
+          "size_bytes": 23394,
+          "sha256": "b7fc4fdab4544f86cc4785cf7de0d4e2f8f3a50bc453b2726afe2e5d6e994100",
+          "source_status": "LOCKED_LOCAL_VERIFIED",
+          "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+        },
+        {
+          "logical_path": "lightweight_ontology/src/ontokit/mutate_runner.py",
+          "repo_relative_path": "src/ontokit/mutate_runner.py",
+          "size_bytes": 30385,
+          "sha256": "b28efb79fd783570c8996fb3e4f700a5051223cac814bbdb225fcb2e90675966",
+          "source_status": "LOCKED_LOCAL_VERIFIED",
+          "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+        },
+        {
+          "logical_path": "lightweight_ontology/scripts/verify_all.py",
+          "repo_relative_path": "scripts/verify_all.py",
+          "size_bytes": 33019,
+          "sha256": "70a5af9ac744efd2d2feab4921dd6194356cade3d59c9616ea115410569d21a4",
+          "source_status": "LOCKED_LOCAL_VERIFIED",
+          "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+        },
+        {
+          "logical_path": "lightweight_ontology/domains/ad_performance_attribution/dist/contracts.py",
+          "repo_relative_path": "domains/ad_performance_attribution/dist/contracts.py",
+          "size_bytes": 6079,
+          "sha256": "9c644ce18e83488f43da317941cd57590cd41f3ad413596891312deeada0256a",
+          "source_status": "LOCKED_LOCAL_VERIFIED",
+          "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+        },
+        {
+          "logical_path": "lightweight_ontology/tests/test_zero_shared_logic.py",
+          "repo_relative_path": "tests/test_zero_shared_logic.py",
+          "size_bytes": 3556,
+          "sha256": "cdd1fdd193ba291909523e64331456bb7fed030eb22845d43576ee11f5a76577",
+          "source_status": "LOCKED_LOCAL_VERIFIED",
+          "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+        }
+      ]
+    },
+    {
+      "verification_step": 4,
+      "spec_id": "cleanroom-03",
+      "title": "Sage L2 语义桥接包与 D04-05 剥离门禁",
+      "draft_spec": {
+        "logical_path": "Sage-Native-soul/drafts/analysis/analysis-batch-c-cleanroom-ontokit-03-draft-20261221.md",
+        "repo_relative_path": "drafts/analysis/analysis-batch-c-cleanroom-ontokit-03-draft-20261221.md",
+        "size_bytes": 4914,
+        "sha256": "0ff86814ccdf9c985345d261cae1cc8085e35cef5801bc54051200b28a6d4660",
+        "source_status": "LOCKED_LOCAL_VERIFIED"
+      },
+      "upstream_source_files": [
+        {
+          "logical_path": "lightweight_ontology/src/ontokit/soul_bridge.py",
+          "repo_relative_path": "src/ontokit/soul_bridge.py",
+          "size_bytes": 34003,
+          "sha256": "72c25adf7da7c5063c82f66fcee967569b63a88ce65fec27836fae9520a4bf1c",
+          "source_status": "LOCKED_LOCAL_VERIFIED",
+          "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+        },
+        {
+          "logical_path": "lightweight_ontology/schemas/sage-l2-semantic-pack-v1.schema.json",
+          "repo_relative_path": "schemas/sage-l2-semantic-pack-v1.schema.json",
+          "size_bytes": 14390,
+          "sha256": "c9cc5f245143bbe0180207184197ee70e22bf2d25e471521b0af9d6601a9ffec",
+          "source_status": "LOCKED_LOCAL_VERIFIED",
+          "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+        },
+        {
+          "logical_path": "lightweight_ontology/artifacts/soul_bridge/sage-app-seller-cards.json",
+          "repo_relative_path": "artifacts/soul_bridge/sage-app-seller-cards.json",
+          "size_bytes": 13007,
+          "sha256": "cd01eee555867a9ccd19b521064b25b6f802b634c92bc92c71d5c6d0533d0df5",
+          "source_status": "LOCKED_LOCAL_VERIFIED",
+          "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+        },
+        {
+          "logical_path": "lightweight_ontology/artifacts/soul_bridge/sage-store-semantic-packs.json",
+          "repo_relative_path": "artifacts/soul_bridge/sage-store-semantic-packs.json",
+          "size_bytes": 8659,
+          "sha256": "d48021e4eb62e33ea2b063e8d4b3bbb34d1a16fb843ede8f2ab19d53faeeff5f",
+          "source_status": "LOCKED_LOCAL_VERIFIED",
+          "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+        },
+        {
+          "logical_path": "lightweight_ontology/artifacts/soul_bridge/soul-contracts-pin.fragment.json",
+          "repo_relative_path": "artifacts/soul_bridge/soul-contracts-pin.fragment.json",
+          "size_bytes": 2098,
+          "sha256": "c9dd8b729ff90b5c351b8a0ad8eabb6e90f89bb9bb1f756c8eb1c6f85ea2ce42",
+          "source_status": "LOCKED_LOCAL_VERIFIED",
+          "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+        }
+      ]
+    }
+  ],
+  "upstream_files_index": [
+    {
+      "logical_path": "lightweight_ontology/artifacts/soul_bridge/sage-app-seller-cards.json",
+      "repo_relative_path": "artifacts/soul_bridge/sage-app-seller-cards.json",
+      "size_bytes": 13007,
+      "sha256": "cd01eee555867a9ccd19b521064b25b6f802b634c92bc92c71d5c6d0533d0df5",
+      "source_status": "LOCKED_LOCAL_VERIFIED",
+      "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+    },
+    {
+      "logical_path": "lightweight_ontology/artifacts/soul_bridge/sage-store-semantic-packs.json",
+      "repo_relative_path": "artifacts/soul_bridge/sage-store-semantic-packs.json",
+      "size_bytes": 8659,
+      "sha256": "d48021e4eb62e33ea2b063e8d4b3bbb34d1a16fb843ede8f2ab19d53faeeff5f",
+      "source_status": "LOCKED_LOCAL_VERIFIED",
+      "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+    },
+    {
+      "logical_path": "lightweight_ontology/artifacts/soul_bridge/soul-contracts-pin.fragment.json",
+      "repo_relative_path": "artifacts/soul_bridge/soul-contracts-pin.fragment.json",
+      "size_bytes": 2098,
+      "sha256": "c9dd8b729ff90b5c351b8a0ad8eabb6e90f89bb9bb1f756c8eb1c6f85ea2ce42",
+      "source_status": "LOCKED_LOCAL_VERIFIED",
+      "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+    },
+    {
+      "logical_path": "lightweight_ontology/docs/architecture/sage-native-soul-integration-adr.md",
+      "repo_relative_path": "docs/architecture/sage-native-soul-integration-adr.md",
+      "size_bytes": 7509,
+      "sha256": "0ef95eb2a6642b2e700e7d3b490101d5e7dba7797dbd40bff6a3c224e0a60e6e",
+      "source_status": "LOCKED_LOCAL_VERIFIED",
+      "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+    },
+    {
+      "logical_path": "lightweight_ontology/docs/workflows/lightweight-ontology-sop-v4.md",
+      "repo_relative_path": "docs/workflows/lightweight-ontology-sop-v4.md",
+      "size_bytes": 18220,
+      "sha256": "69f712c2abf5122b429b465fdd87ea477ea10af5e69994bfa845448e9cc2409b",
+      "source_status": "LOCKED_LOCAL_VERIFIED",
+      "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+    },
+    {
+      "logical_path": "lightweight_ontology/domains/ad_performance_attribution/dist/contracts.py",
+      "repo_relative_path": "domains/ad_performance_attribution/dist/contracts.py",
+      "size_bytes": 6079,
+      "sha256": "9c644ce18e83488f43da317941cd57590cd41f3ad413596891312deeada0256a",
+      "source_status": "LOCKED_LOCAL_VERIFIED",
+      "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+    },
+    {
+      "logical_path": "lightweight_ontology/schemas/sage-l2-semantic-pack-v1.schema.json",
+      "repo_relative_path": "schemas/sage-l2-semantic-pack-v1.schema.json",
+      "size_bytes": 14390,
+      "sha256": "c9cc5f245143bbe0180207184197ee70e22bf2d25e471521b0af9d6601a9ffec",
+      "source_status": "LOCKED_LOCAL_VERIFIED",
+      "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+    },
+    {
+      "logical_path": "lightweight_ontology/scripts/verify_all.py",
+      "repo_relative_path": "scripts/verify_all.py",
+      "size_bytes": 33019,
+      "sha256": "70a5af9ac744efd2d2feab4921dd6194356cade3d59c9616ea115410569d21a4",
+      "source_status": "LOCKED_LOCAL_VERIFIED",
+      "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+    },
+    {
+      "logical_path": "lightweight_ontology/src/ontokit/ast_probes.py",
+      "repo_relative_path": "src/ontokit/ast_probes.py",
+      "size_bytes": 23394,
+      "sha256": "b7fc4fdab4544f86cc4785cf7de0d4e2f8f3a50bc453b2726afe2e5d6e994100",
+      "source_status": "LOCKED_LOCAL_VERIFIED",
+      "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+    },
+    {
+      "logical_path": "lightweight_ontology/src/ontokit/compiler.py",
+      "repo_relative_path": "src/ontokit/compiler.py",
+      "size_bytes": 21831,
+      "sha256": "fc2d0378966d07498917c7480f6df37691b0aa49369b83b2511c57e75796c9bc",
+      "source_status": "LOCKED_LOCAL_VERIFIED",
+      "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+    },
+    {
+      "logical_path": "lightweight_ontology/src/ontokit/independent_checker.py",
+      "repo_relative_path": "src/ontokit/independent_checker.py",
+      "size_bytes": 32083,
+      "sha256": "33339f80ad432c13b1de0389006e4dde79c2411cb0e3a7980e8f14d35503f8db",
+      "source_status": "LOCKED_LOCAL_VERIFIED",
+      "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+    },
+    {
+      "logical_path": "lightweight_ontology/src/ontokit/mutate_runner.py",
+      "repo_relative_path": "src/ontokit/mutate_runner.py",
+      "size_bytes": 30385,
+      "sha256": "b28efb79fd783570c8996fb3e4f700a5051223cac814bbdb225fcb2e90675966",
+      "source_status": "LOCKED_LOCAL_VERIFIED",
+      "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+    },
+    {
+      "logical_path": "lightweight_ontology/src/ontokit/schema.py",
+      "repo_relative_path": "src/ontokit/schema.py",
+      "size_bytes": 18194,
+      "sha256": "5207a73329345722450ff54d9e822a5bbf530cef206f715e214849fc0656a8f4",
+      "source_status": "LOCKED_LOCAL_VERIFIED",
+      "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+    },
+    {
+      "logical_path": "lightweight_ontology/src/ontokit/soul_bridge.py",
+      "repo_relative_path": "src/ontokit/soul_bridge.py",
+      "size_bytes": 34003,
+      "sha256": "72c25adf7da7c5063c82f66fcee967569b63a88ce65fec27836fae9520a4bf1c",
+      "source_status": "LOCKED_LOCAL_VERIFIED",
+      "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+    },
+    {
+      "logical_path": "lightweight_ontology/tests/test_zero_shared_logic.py",
+      "repo_relative_path": "tests/test_zero_shared_logic.py",
+      "size_bytes": 3556,
+      "sha256": "cdd1fdd193ba291909523e64331456bb7fed030eb22845d43576ee11f5a76577",
+      "source_status": "LOCKED_LOCAL_VERIFIED",
+      "verified_against_commit": "92a42930cf6096f174d995d59406771aef39e016"
+    }
+  ],
+  "pending_cleanroom_rebuild_artifacts": [
+    {
+      "artifact_id": "D-M2-01",
+      "kind": "target_m2_package",
+      "description": "OntoKit read-only REST/CLI semantic microkernel (cleanroom-rebuilt Sage M2 package)",
+      "source_status": "PENDING_CLEANROOM_REBUILD",
+      "sha256": null,
+      "size_bytes": null
+    },
+    {
+      "artifact_id": "D-M2-02",
+      "kind": "target_m2_package",
+      "description": "Sage L2 semantic bridge exporter (cleanroom-rebuilt Sage M2 package)",
+      "source_status": "PENDING_CLEANROOM_REBUILD",
+      "sha256": null,
+      "size_bytes": null
+    },
+    {
+      "artifact_id": "cleanroom-01:mutation:conflict_topic_mismatch",
+      "kind": "missing_mutation_fixture_class",
+      "description": "Missing 1 of 2 mutation fixture classes needed to close 6/6 capture ratio for cleanroom-01",
+      "source_status": "PENDING_CLEANROOM_REBUILD",
+      "sha256": null,
+      "size_bytes": null
+    },
+    {
+      "artifact_id": "cleanroom-01:mutation:missing_crosswalk_note",
+      "kind": "missing_mutation_fixture_class",
+      "description": "Missing 2 of 2 mutation fixture classes needed to close 6/6 capture ratio for cleanroom-01",
+      "source_status": "PENDING_CLEANROOM_REBUILD",
+      "sha256": null,
+      "size_bytes": null
+    }
+  ]
+}

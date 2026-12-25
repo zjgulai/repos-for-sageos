@@ -1902,7 +1902,7 @@
     "title": "Logto OIDC 身份打通与桌面 Bearer 校验 + 存量用户迁移器（identity_link / oidc_rp / desktop_auth / import_logto_users）",
     "cap_score": 48,
     "readiness": "implement",
-    "binding_channel": "zjgulai/Sage-2.0@main a1357d51（MIT，identity_link.py 与 fork 内同尺寸 6945 字节）+ 本地 /Users/pray/project/Sage_hub/Sage-2.0@cc86a07f",
+    "binding_channel": "zjgulai/Sage-2.0@main a1357d51（MIT，identity_link.py 与 fork 内同尺寸 6945 字节）+ 本地 <WORKSPACE_ROOT>/Sage_hub/Sage-2.0@cc86a07f",
     "risk_penalty": 4,
     "value_streams": [
       "CVS-03",
@@ -2087,7 +2087,7 @@
     "title": "Sage Store 远程 MCP 服务面 + 设备码授权 Key 生命周期（store_mcp / store_keys）",
     "cap_score": 45,
     "readiness": "implement",
-    "binding_channel": "zjgulai/Sage-2.0@main a1357d51678a58c00f45f5e95953e2564b7619b8（MIT，含同一实现且已增长）与本地 /Users/pray/project/Sage_hub/Sage-2.0；本 fork 分支经上游 PR #6 投递，PR 仍 open 未合入 upstream/main",
+    "binding_channel": "zjgulai/Sage-2.0@main a1357d51678a58c00f45f5e95953e2564b7619b8（MIT，含同一实现且已增长）与本地 <WORKSPACE_ROOT>/Sage_hub/Sage-2.0；本 fork 分支经上游 PR #6 投递，PR 仍 open 未合入 upstream/main",
     "risk_penalty": 4,
     "value_streams": [
       "CVS-03",
@@ -3634,7 +3634,7 @@
         "capability_id": "D01-03",
         "fit": "supporting",
         "anchor": "9d463454:.gitignore:44-45 + .github/workflows/tencent.yml:109-126,314-330 + scripts/ci/deploy-content-only.sh:259-268",
-        "rationale": "最小必要共享与驻留纪律：业务数据不入代码仓（.gitignore:45 /src/data/）、跨 job 只传 openssl cms 密文且只上传 platform-out.tar.gz.cms、retention-days:1 且 if-no-files-found:error、明文/密文/凭据在 always() 步骤定点删除、receipt 只保存 SHA 型 claim-check 引用而不含数据正文。实测 git ls-files 仅跟踪 config/ci-artifact-encryption-cert.pem（openssl x509 subject=CN=Momcozy CI Artifact Encryption，2026-07-29～2036-07-26），全仓无 PRIVATE KEY 材料。catalog D01-03 = SPEC-ONLY/P0，本件可直接写成 Sage 入站引用与产物的驻留/保留/清理规约。",
+        "rationale": "最小必要共享与驻留纪律：业务数据不入代码仓（.gitignore:45 /src/data/）、跨 job 只传 openssl cms 密文且只上传 platform-out.tar.gz.cms、retention-days:1 且 if-no-files-found:error、明文/密文/凭据在 always() 步骤定点删除、receipt 只保存 SHA 型 claim-check 引用而不含数据正文。实测 git ls-files 仅跟踪 config/<REDACTED_SSH_KEY>（openssl x509 subject=CN=Momcozy CI Artifact Encryption，2026-07-29～2036-07-26），全仓无 PRIVATE KEY 材料。catalog D01-03 = SPEC-ONLY/P0，本件可直接写成 Sage 入站引用与产物的驻留/保留/清理规约。",
         "old_fit": "supporting",
         "changed": false
       },
@@ -8346,7 +8346,7 @@
     "title": "Agent 侧 Sage Store 接入 SOP（设备码申请 Key + 远程 MCP 自配，install/market.md）",
     "cap_score": 21,
     "readiness": "pattern",
-    "binding_channel": "zjgulai/Sage-2.0@main a1357d51 install/market.md（7496 字节，比 fork 内 7340 字节更新）；本地 /Users/pray/project/Sage_hub/Sage-2.0 已含该文件",
+    "binding_channel": "zjgulai/Sage-2.0@main a1357d51 install/market.md（7496 字节，比 fork 内 7340 字节更新）；本地 <WORKSPACE_ROOT>/Sage_hub/Sage-2.0 已含该文件",
     "risk_penalty": 4,
     "value_streams": [
       "CVS-02",
@@ -9539,7 +9539,7 @@
         "changed": false,
         "fit": "candidate",
         "old_fit": "candidate",
-        "rationale": "与 A6 同一判据、不改变 fit：本件提供 D-63 三查与 D04-05 剥离在真实归档语料上的必败用例基线——同一行同时含历史主机占位符与未替换的当前本机绝对路径，另有 iCloud 用户级路径片段（:7,:9）、夹具 :15,:21 与 cb01_trial :9 的 /Users/<user> 真实路径、以及 :9 的禁源仓标识。可直接作 D06-04 清洗管线的三类注入反例（路径归一化 / 禁源标识 / 真实商品编码各 ≥1 例），据此验证剥离器是否真过门。"
+        "rationale": "与 A6 同一判据、不改变 fit：本件提供 D-63 三查与 D04-05 剥离在真实归档语料上的必败用例基线——同一行同时含历史主机占位符与未替换的当前本机绝对路径，另有 iCloud 用户级路径片段（:7,:9）、夹具 :15,:21 与 cb01_trial :9 的 <WORKSPACE_ROOT>/<user> 真实路径、以及 :9 的禁源仓标识。可直接作 D06-04 清洗管线的三类注入反例（路径归一化 / 禁源标识 / 真实商品编码各 ≥1 例），据此验证剥离器是否真过门。"
       },
       {
         "anchor": "2e703ad67593c0256061352eff3e27efdf745e20:skill-library/skills/02026-competition-dpapi-credential-chain/metadata.json",

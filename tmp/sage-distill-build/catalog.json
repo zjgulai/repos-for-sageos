@@ -1,6 +1,6 @@
 {
- "source": "/Users/pray/project/Sage_hub/Sage-Native-soul/docs/architecture/sage-audit-six-repo-mece-capabilities-stable.md",
- "d61_source": "/Users/pray/project/Sage_hub/Sage-Native-soul/drafts/analysis/analysis-six-repo-capability-mapping-draft-20261215.md",
+ "source": "<WORKSPACE_ROOT>/Sage_hub/Sage-Native-soul/docs/architecture/sage-audit-six-repo-mece-capabilities-stable.md",
+ "d61_source": "<WORKSPACE_ROOT>/Sage_hub/Sage-Native-soul/drafts/analysis/analysis-six-repo-capability-mapping-draft-20261215.md",
  "domains": {
   "D01": {
    "title": "企业租户、主体、多维配置与目标组合",

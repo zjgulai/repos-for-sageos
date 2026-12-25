@@ -12,7 +12,7 @@ source: ai
 
 # GitHub 可访问仓近一年基线目录（二次规划批次 A）
 
-> 本文件是「Sage & Sage Store 体系能力二次规划」批次 A 的仓源基线。它只固化可核验的仓源事实、有效期、所有权、许可与 fork 自研信号；不把任何仓晋升为 D-61 能力来源基线，不宣称能力已抽取、已接入、已验收或已上架。全量逐仓机器真源为 [sage-ecosystem-repo-baseline-catalog-stable.json](sage-ecosystem-repo-baseline-catalog-stable.json)，SHA-256：`sha256:de636b82e2621550932b7a129b58c8ccb9b5055272a27e9ef08e670096d563ff`（2026-12-21 17:26 快照；批次 B 已将 `zjgulai/dsh-desktop` 从 `excluded_pure_fork_mirror` 移出；此前哈希 `fa004c8e`、`1b7b7a86` 已废弃）。2026-12-25 的仓集与可见性漂移见 [sage-ecosystem-workspace-inventory-2026-12-25-stable.md](sage-ecosystem-workspace-inventory-2026-12-25-stable.md) §3.2。
+> 本文件是「Sage & Sage Store 体系能力二次规划」批次 A 的仓源基线。它只固化可核验的仓源事实、有效期、所有权、许可与 fork 自研信号；不把任何仓晋升为 D-61 能力来源基线，不宣称能力已抽取、已接入、已验收或已上架。全量逐仓机器真源为 [sage-ecosystem-repo-baseline-catalog-stable.json](sage-ecosystem-repo-baseline-catalog-stable.json)，SHA-256：`sha256:391d5339f9866b0b7129329461a3904b6daba110b1fcd23f940dafdd3d7695a6`（2026-12-25 D04-05 脱敏后快照；原 2026-12-21 17:26 脱敏前哈希 `de636b82` 及此前哈希 `fa004c8e`、`1b7b7a86` 已废弃；批次 B 已将 `zjgulai/dsh-desktop` 从 `excluded_pure_fork_mirror` 移出）。2026-12-25 的仓集与可见性漂移见 [sage-ecosystem-workspace-inventory-2026-12-25-stable.md](sage-ecosystem-workspace-inventory-2026-12-25-stable.md) §3.2。
 
 ## 1. 已确认口径
 
@@ -80,9 +80,9 @@ D-84 三仓映射：
 
 | 逻辑仓 | 本地路径 | GitHub remote | 当前 GitHub HEAD | 是否计入 138 |
 |---|---|---|---|---:|
-| `Sage` | `/Users/pray/project/Sage_hub/Sage` | `zjgulai/Sanbao` | `c1e46e3f073163363f172dc621b73faabf235512` | 是 |
-| `Sage-2.0` | `/Users/pray/project/Sage_hub/Sage-2.0` | `lillian-maker/Sage-2.0` | `11e8d3f432ead52d757ac9388713eba2d1284e98` | 否 |
-| `Sage-Native-soul` | `/Users/pray/project/Sage_hub/Sage-Native-soul` | `zjgulai/Sage-Native-soul` | `1f98992830e0333293bc084c61ca49fa7073f221` | 是 |
+| `Sage` | `<WORKSPACE_ROOT>/Sage_hub/Sage` | `zjgulai/Sanbao` | `c1e46e3f073163363f172dc621b73faabf235512` | 是 |
+| `Sage-2.0` | `<WORKSPACE_ROOT>/Sage_hub/Sage-2.0` | `lillian-maker/Sage-2.0` | `11e8d3f432ead52d757ac9388713eba2d1284e98` | 否 |
+| `Sage-Native-soul` | `<WORKSPACE_ROOT>/Sage_hub/Sage-Native-soul` | `zjgulai/Sage-Native-soul` | `1f98992830e0333293bc084c61ca49fa7073f221` | 是 |
 
 本地 `Sage-2.0` 当前分支 HEAD `cc86a07fe07b09885721a239790a3af53a64872d` 与远端 `main` 不一致（2026-12-25 实读本地 main HEAD 已为 `b78992c5ac9ae8a01f2fcd7cf9ad669989c71a8d`；本句为 12-21 快照）。批次 B 若把它作为产品事实，必须先裁定 intended source revision；不得用本地工作树 SHA 冒充 GitHub 仓版本。
 
