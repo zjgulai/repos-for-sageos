@@ -244,4 +244,4 @@ source: ai
 
 未纳入本次修订：`e-final-audit.json` / `d-review.json` 原始审计输出不改（含 `e-final-audit[4]` 称 `inverse_engineer` 带 15 条能力边的误记——实际 `c1-cards.json` 该卡为 18 条边：13 supporting / 4 candidate / 1 context，以此注为准）；基线未重新抓取（138/110 仍是 12-20 快照，重算属 T10）；`artifacts/`、`.kiro/`、`repos/` 未入仓不在范围。
 
-修订提交：`zjgulai/repos-for-sageos@6c9c3e8`（本次后补注见后续提交）、`Sage-Native-soul@283d4f8`（同步 plan v2、pointer pin 与草稿）。
+修订提交：`zjgulai/repos-for-sageos@6c9c3e8`（一致性修订）、`@2f02151`（本条补注）；`Sage-Native-soul@283d4f8`（同步 plan v2、pointer pin 与草稿）。
