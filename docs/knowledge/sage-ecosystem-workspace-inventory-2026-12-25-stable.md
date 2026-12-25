@@ -242,4 +242,6 @@ source: ai
 
 修订后关键 SHA-256：plan v2 `c7405e2fcc97c1d7b89c3a8a07dfa9e27c8f85ce57c0622331414cf193d0ea3b`；baseline md `765b28c708b6b1039abc93fda1eb7e11c7efe978731686e4a3786a4a059145f4`；baseline json `de636b82…`（未改）；license strip `2eaad1df…`；account map `15e6755f…`；contribution map `2f5d2bd6…`；d-topn-final.json `c054aa2c…`。完整值见 §2.1/§2.2。
 
-未纳入本次修订：`e-final-audit.json` / `d-review.json` 原始审计输出不改；基线未重新抓取（138/110 仍是 12-20 快照，重算属 T10）；`artifacts/`、`.kiro/`、`repos/` 未入仓不在范围。
+未纳入本次修订：`e-final-audit.json` / `d-review.json` 原始审计输出不改（含 `e-final-audit[4]` 称 `inverse_engineer` 带 15 条能力边的误记——实际 `c1-cards.json` 该卡为 18 条边：13 supporting / 4 candidate / 1 context，以此注为准）；基线未重新抓取（138/110 仍是 12-20 快照，重算属 T10）；`artifacts/`、`.kiro/`、`repos/` 未入仓不在范围。
+
+修订提交：`zjgulai/repos-for-sageos@6c9c3e8`（本次后补注见后续提交）、`Sage-Native-soul@283d4f8`（同步 plan v2、pointer pin 与草稿）。
