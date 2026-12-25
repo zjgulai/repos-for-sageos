@@ -1,0 +1,1661 @@
+{
+  "scope": "C1 13 仓；C1 机器卡覆盖矩阵，不代表全部110仓",
+  "totals": {
+    "cards": 13,
+    "assets": 113,
+    "edges": 450,
+    "capabilities_touched": 108,
+    "capability_ids_expected": 108,
+    "missing_capability_ids": [],
+    "streams": {
+      "BVS-04": 22,
+      "BVS-01": 22,
+      "CVS-02": 55,
+      "BVS-09": 15,
+      "BVS-08": 24,
+      "BVS-05": 16,
+      "BVS-06": 16,
+      "CVS-03": 34,
+      "CVS-01": 22,
+      "BVS-03": 12,
+      "CVS-04": 49,
+      "BVS-02": 19,
+      "BVS-07": 20
+    }
+  },
+  "capability_fit_distribution": {
+    "candidate": 33,
+    "supporting": 85,
+    "context": 43,
+    "none": 16
+  },
+  "capability_index": [
+    {
+      "capability_id": "D01-01",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "context": 1,
+        "none": 2
+      },
+      "repos": [
+        "AI-Native-Organization"
+      ]
+    },
+    {
+      "capability_id": "D01-02",
+      "priority": "P0",
+      "evidence_state": "SPEC-ONLY",
+      "fits": {
+        "candidate": 3,
+        "supporting": 1,
+        "none": 1
+      },
+      "repos": [
+        "audits",
+        "kb",
+        "lute-momcozy-platform",
+        "mas_router_method"
+      ]
+    },
+    {
+      "capability_id": "D01-03",
+      "priority": "P0",
+      "evidence_state": "SPEC-ONLY",
+      "fits": {
+        "supporting": 5
+      },
+      "repos": [
+        "Kb2Agent",
+        "Sanbao",
+        "flowagentic-training-playbook",
+        "lute-momcozy-platform",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D01-04",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 6
+      },
+      "repos": [
+        "ABI-Shopify",
+        "AI-Native-Organization",
+        "Career_map",
+        "Insight_hub",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D01-05",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "context": 1,
+        "none": 1
+      },
+      "repos": [
+        "Career_map"
+      ]
+    },
+    {
+      "capability_id": "D01-06",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 4
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D01-07",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "candidate": 1,
+        "none": 1
+      },
+      "repos": [
+        "AI-Native-Organization"
+      ]
+    },
+    {
+      "capability_id": "D01-08",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 1,
+        "none": 1
+      },
+      "repos": [
+        "AI-Native-Organization"
+      ]
+    },
+    {
+      "capability_id": "D01-09",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 2
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D01-10",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D01-11",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 5
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "mas_router_method",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D02-01",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 2,
+        "context": 1,
+        "candidate": 2
+      },
+      "repos": [
+        "ABI-Shopify",
+        "Sanbao",
+        "mas_router_method",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D02-02",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 8
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "Insight_hub",
+        "inverse_engineer",
+        "lute-momcozy-platform",
+        "mas_router_method",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D02-03",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 4
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "mas_router_method",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D02-04",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "context": 1,
+        "supporting": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao"
+      ]
+    },
+    {
+      "capability_id": "D02-05",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D02-06",
+      "priority": "P0",
+      "evidence_state": "IMPL-GATE",
+      "fits": {
+        "supporting": 1,
+        "none": 1
+      },
+      "repos": [
+        "mas_router_method"
+      ]
+    },
+    {
+      "capability_id": "D02-07",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 4,
+        "candidate": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "lute-momcozy-platform",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D02-08",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "context": 2,
+        "supporting": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Insight_hub",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D02-09",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 1
+      },
+      "repos": [
+        "AI-Native-Organization"
+      ]
+    },
+    {
+      "capability_id": "D03-01",
+      "priority": "P0",
+      "evidence_state": "IMPL-GATE",
+      "fits": {
+        "supporting": 2,
+        "candidate": 1,
+        "none": 1
+      },
+      "repos": [
+        "ABI-Shopify",
+        "audits",
+        "kb"
+      ]
+    },
+    {
+      "capability_id": "D03-02",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 2,
+        "candidate": 2
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "audits",
+        "mas_router_method"
+      ]
+    },
+    {
+      "capability_id": "D03-03",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "context": 3
+      },
+      "repos": [
+        "Career_map",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D03-04",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D03-05",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 6
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Insight_hub",
+        "inverse_engineer",
+        "mas_router_method",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D03-06",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "context": 2,
+        "supporting": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "mas_router_method",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D03-07",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "context": 3
+      },
+      "repos": [
+        "Career_map",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D03-08",
+      "priority": "P1",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 3
+      },
+      "repos": [
+        "Sanbao",
+        "mas_router_method",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D03-09",
+      "priority": "P1",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 1,
+        "context": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D03-10",
+      "priority": "P2",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 4
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "kb",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D03-11",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "context": 3
+      },
+      "repos": [
+        "Career_map",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D03-12",
+      "priority": "P1",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 3
+      },
+      "repos": [
+        "Career_map",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D04-01",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 1,
+        "context": 1
+      },
+      "repos": [
+        "Career_map",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D04-02",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "candidate": 1,
+        "supporting": 3
+      },
+      "repos": [
+        "ABI-Shopify",
+        "AI-Native-Organization",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D04-03",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 1,
+        "context": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D04-04",
+      "priority": "P0",
+      "evidence_state": "IMPL-GATE",
+      "fits": {
+        "supporting": 1,
+        "context": 2
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D04-05",
+      "priority": "P0",
+      "evidence_state": "IMPL-GATE",
+      "fits": {
+        "none": 1
+      },
+      "repos": []
+    },
+    {
+      "capability_id": "D04-06",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "candidate": 2,
+        "context": 1,
+        "supporting": 2
+      },
+      "repos": [
+        "Career_map",
+        "Insight_hub",
+        "flowagentic-training-playbook",
+        "inverse_engineer",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D04-07",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D04-08",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 4,
+        "context": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "audits",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D04-09",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 4,
+        "context": 2,
+        "none": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "flowagentic-training-playbook",
+        "inverse_engineer",
+        "mas_router_method",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D04-10",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D04-11",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D04-12",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D04-13",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "candidate": 2,
+        "supporting": 2
+      },
+      "repos": [
+        "ABI-Shopify",
+        "AI-Native-Organization",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D05-01",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 3,
+        "context": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D05-02",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "context": 2
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D05-03",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "context": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D05-04",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 4
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D05-05",
+      "priority": "P1",
+      "evidence_state": "GAP",
+      "fits": {
+        "none": 2
+      },
+      "repos": []
+    },
+    {
+      "capability_id": "D05-06",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "context": 2,
+        "supporting": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "inverse_engineer",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D05-07",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "context": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D05-08",
+      "priority": "P0",
+      "evidence_state": "SPEC-ONLY",
+      "fits": {
+        "context": 3,
+        "supporting": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "audits",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D05-09",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "none": 2
+      },
+      "repos": []
+    },
+    {
+      "capability_id": "D05-10",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "context": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D05-11",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "context": 4
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D05-12",
+      "priority": "P1",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 4
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D06-01",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 4,
+        "candidate": 1,
+        "context": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Insight_hub",
+        "kb",
+        "lute-momcozy-platform",
+        "mas_router_method",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D06-02",
+      "priority": "P0",
+      "evidence_state": "SPEC-ONLY",
+      "fits": {
+        "supporting": 1
+      },
+      "repos": [
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D06-03",
+      "priority": "P1",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "mas_router_method",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D06-04",
+      "priority": "P1",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 7,
+        "candidate": 4,
+        "context": 1
+      },
+      "repos": [
+        "ABI-Shopify",
+        "AI-Native-Organization",
+        "Career_map",
+        "Insight_hub",
+        "Kb2Agent",
+        "audits",
+        "flowagentic-training-playbook",
+        "inverse_engineer",
+        "kb",
+        "lute-momcozy-platform",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D06-05",
+      "priority": "P1",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 3,
+        "candidate": 1
+      },
+      "repos": [
+        "Kb2Agent",
+        "audits",
+        "kb",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D06-06",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "candidate": 3,
+        "supporting": 7
+      },
+      "repos": [
+        "ABI-Shopify",
+        "Career_map",
+        "Kb2Agent",
+        "Sanbao",
+        "audits",
+        "flowagentic-training-playbook",
+        "inverse_engineer",
+        "mas_router_method",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D06-07",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 6,
+        "candidate": 1,
+        "context": 1
+      },
+      "repos": [
+        "Career_map",
+        "Kb2Agent",
+        "audits",
+        "flowagentic-training-playbook",
+        "inverse_engineer",
+        "kb",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D06-08",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 4,
+        "candidate": 1
+      },
+      "repos": [
+        "Career_map",
+        "Sanbao",
+        "kb",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D06-09",
+      "priority": "P0",
+      "evidence_state": "SPEC-ONLY",
+      "fits": {
+        "candidate": 3,
+        "supporting": 4
+      },
+      "repos": [
+        "ABI-Shopify",
+        "Kb2Agent",
+        "Sanbao",
+        "inverse_engineer",
+        "kb",
+        "mas_router_method",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D06-10",
+      "priority": "P0",
+      "evidence_state": "SPEC-ONLY",
+      "fits": {
+        "supporting": 5
+      },
+      "repos": [
+        "ABI-Shopify",
+        "Sanbao",
+        "flowagentic-training-playbook",
+        "kb",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D06-11",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 7,
+        "candidate": 4
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "Insight_hub",
+        "Kb2Agent",
+        "audits",
+        "inverse_engineer",
+        "kb",
+        "lute-momcozy-platform",
+        "mas_router_method",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D07-01",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 5,
+        "candidate": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "Insight_hub",
+        "Kb2Agent",
+        "kb",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D07-02",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "candidate": 1,
+        "supporting": 3
+      },
+      "repos": [
+        "Career_map",
+        "audits",
+        "inverse_engineer",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D07-03",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "context": 1,
+        "supporting": 4,
+        "candidate": 2
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "inverse_engineer",
+        "lute-momcozy-platform",
+        "mas_router_method",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D07-04",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 3,
+        "candidate": 1,
+        "context": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "flowagentic-training-playbook",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D07-05",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D07-06",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 5
+      },
+      "repos": [
+        "ABI-Shopify",
+        "AI-Native-Organization",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D07-07",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 2
+      },
+      "repos": [
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D07-08",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 5
+      },
+      "repos": [
+        "ABI-Shopify",
+        "AI-Native-Organization",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D07-09",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 2,
+        "context": 2
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D07-10",
+      "priority": "P2",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 2
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D08-01",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "context": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D08-02",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "candidate": 2,
+        "supporting": 5
+      },
+      "repos": [
+        "ABI-Shopify",
+        "AI-Native-Organization",
+        "Kb2Agent",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D08-03",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 5
+      },
+      "repos": [
+        "ABI-Shopify",
+        "AI-Native-Organization",
+        "Sanbao",
+        "audits",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D08-04",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D08-05",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "context": 1,
+        "none": 1,
+        "candidate": 1,
+        "supporting": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "flowagentic-training-playbook",
+        "inverse_engineer"
+      ]
+    },
+    {
+      "capability_id": "D08-06",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "context": 3,
+        "supporting": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "inverse_engineer",
+        "kb",
+        "lute-momcozy-platform",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D08-07",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "candidate": 1,
+        "none": 1
+      },
+      "repos": [
+        "ABI-Shopify"
+      ]
+    },
+    {
+      "capability_id": "D08-08",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 4
+      },
+      "repos": [
+        "Sanbao",
+        "flowagentic-training-playbook",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D08-09",
+      "priority": "P1",
+      "evidence_state": "GAP",
+      "fits": {
+        "context": 3
+      },
+      "repos": [
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D08-10",
+      "priority": "P0",
+      "evidence_state": "IMPL-GATE",
+      "fits": {
+        "supporting": 9,
+        "candidate": 2,
+        "context": 1
+      },
+      "repos": [
+        "ABI-Shopify",
+        "AI-Native-Organization",
+        "Insight_hub",
+        "Kb2Agent",
+        "Sanbao",
+        "audits",
+        "flowagentic-training-playbook",
+        "inverse_engineer",
+        "kb",
+        "mas_router_method",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D08-11",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "candidate": 1,
+        "context": 1,
+        "supporting": 5
+      },
+      "repos": [
+        "ABI-Shopify",
+        "AI-Native-Organization",
+        "Sanbao",
+        "inverse_engineer",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D09-01",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "candidate": 3,
+        "supporting": 7
+      },
+      "repos": [
+        "ABI-Shopify",
+        "AI-Native-Organization",
+        "Sanbao",
+        "audits",
+        "kb",
+        "lute-momcozy-platform",
+        "mas_router_method",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D09-02",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 4
+      },
+      "repos": [
+        "Career_map",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D09-03",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 4
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D09-04",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "context": 1,
+        "candidate": 2
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D09-05",
+      "priority": "P1",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D09-06",
+      "priority": "P1",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 2
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D09-07",
+      "priority": "P1",
+      "evidence_state": "GAP",
+      "fits": {
+        "context": 2
+      },
+      "repos": [
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D09-08",
+      "priority": "P2",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 1,
+        "candidate": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D09-09",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "context": 1,
+        "supporting": 6
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "inverse_engineer",
+        "kb",
+        "mas_router_method",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D09-10",
+      "priority": "P1",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 4
+      },
+      "repos": [
+        "Sanbao",
+        "audits",
+        "flowagentic-training-playbook",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D10-01",
+      "priority": "P0",
+      "evidence_state": "IMPL-GATE",
+      "fits": {
+        "none": 1
+      },
+      "repos": []
+    },
+    {
+      "capability_id": "D10-02",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "none": 1
+      },
+      "repos": []
+    },
+    {
+      "capability_id": "D10-03",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 1,
+        "none": 1
+      },
+      "repos": [
+        "lute-momcozy-platform"
+      ]
+    },
+    {
+      "capability_id": "D10-04",
+      "priority": "P0",
+      "evidence_state": "IMPL-GATE",
+      "fits": {
+        "supporting": 2,
+        "candidate": 1,
+        "context": 2
+      },
+      "repos": [
+        "Sanbao",
+        "audits",
+        "kb",
+        "mas_router_method",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D10-05",
+      "priority": "P1",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 5
+      },
+      "repos": [
+        "Sanbao",
+        "audits",
+        "kb",
+        "mas_router_method",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D10-06",
+      "priority": "P0",
+      "evidence_state": "IMPL-GATE",
+      "fits": {
+        "candidate": 1,
+        "context": 2
+      },
+      "repos": [
+        "ABI-Shopify",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D10-07",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 9,
+        "context": 2,
+        "candidate": 5
+      },
+      "repos": [
+        "ABI-Shopify",
+        "AI-Native-Organization",
+        "Career_map",
+        "Insight_hub",
+        "Kb2Agent",
+        "audits",
+        "inverse_engineer",
+        "kb",
+        "lute-momcozy-platform",
+        "mas_router_method",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D10-08",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "candidate": 1,
+        "context": 4
+      },
+      "repos": [
+        "ABI-Shopify",
+        "Career_map",
+        "Sanbao",
+        "lute-momcozy-platform",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D10-09",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 2
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map"
+      ]
+    }
+  ],
+  "asset_type_by_stream": {
+    "BVS-01": [
+      "extension_package",
+      "knowledge_base",
+      "skill",
+      "tool_service",
+      "workbench",
+      "workflow"
+    ],
+    "BVS-02": [
+      "knowledge_base",
+      "skill",
+      "workbench",
+      "workflow"
+    ],
+    "BVS-03": [
+      "knowledge_base",
+      "skill",
+      "tool_service",
+      "workflow"
+    ],
+    "BVS-04": [
+      "extension_package",
+      "knowledge_base",
+      "skill",
+      "tool_service",
+      "workbench",
+      "workflow"
+    ],
+    "BVS-05": [
+      "knowledge_base",
+      "skill",
+      "tool_service",
+      "workbench",
+      "workflow"
+    ],
+    "BVS-06": [
+      "knowledge_base",
+      "skill",
+      "tool_service",
+      "workbench",
+      "workflow"
+    ],
+    "BVS-07": [
+      "extension_package",
+      "knowledge_base",
+      "skill",
+      "tool_service",
+      "workbench",
+      "workflow"
+    ],
+    "BVS-08": [
+      "knowledge_base",
+      "skill",
+      "tool_service",
+      "workbench",
+      "workflow"
+    ],
+    "BVS-09": [
+      "knowledge_base",
+      "skill",
+      "tool_service",
+      "workbench",
+      "workflow"
+    ],
+    "CVS-01": [
+      "extension_package",
+      "knowledge_base",
+      "skill",
+      "tool_service",
+      "workbench",
+      "workflow"
+    ],
+    "CVS-02": [
+      "extension_package",
+      "knowledge_base",
+      "skill",
+      "tool_service",
+      "workflow"
+    ],
+    "CVS-03": [
+      "extension_package",
+      "knowledge_base",
+      "skill",
+      "tool_service",
+      "workflow"
+    ],
+    "CVS-04": [
+      "extension_package",
+      "knowledge_base",
+      "skill",
+      "tool_service",
+      "workbench",
+      "workflow"
+    ]
+  }
+}

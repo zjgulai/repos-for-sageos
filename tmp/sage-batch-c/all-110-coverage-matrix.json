@@ -1,0 +1,2040 @@
+{
+  "scope": "all 110 included repos = 104 old-card derived + 6 batch-B new cards",
+  "cards": 110,
+  "assets": 178,
+  "edges": 865,
+  "capabilities_touched": 108,
+  "missing_capability_ids": [],
+  "fit_by_capability": {
+    "candidate": 141,
+    "supporting": 523,
+    "context": 182,
+    "none": 19
+  },
+  "streams": {
+    "BVS-01": 26,
+    "BVS-04": 27,
+    "BVS-05": 19,
+    "BVS-08": 28,
+    "BVS-09": 20,
+    "CVS-02": 64,
+    "BVS-06": 23,
+    "CVS-03": 86,
+    "CVS-01": 26,
+    "BVS-03": 14,
+    "CVS-04": 61,
+    "BVS-02": 24,
+    "BVS-07": 22
+  },
+  "asset_types": {
+    "knowledge_base": 37,
+    "tool_service": 73,
+    "workbench": 9,
+    "skill": 21,
+    "extension_package": 9,
+    "workflow": 29
+  },
+  "capability_index": [
+    {
+      "capability_id": "D01-01",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "context": 1,
+        "none": 2
+      },
+      "repos": [
+        "AI-Native-Organization"
+      ]
+    },
+    {
+      "capability_id": "D01-02",
+      "priority": "P0",
+      "evidence_state": "SPEC-ONLY",
+      "fits": {
+        "candidate": 5,
+        "supporting": 2,
+        "none": 1,
+        "context": 1
+      },
+      "repos": [
+        "Flowise",
+        "audits",
+        "kb",
+        "lute-dsh-platform",
+        "lute-momcozy-platform",
+        "mas_router_method",
+        "medical-audit",
+        "voc-workbench"
+      ]
+    },
+    {
+      "capability_id": "D01-03",
+      "priority": "P0",
+      "evidence_state": "SPEC-ONLY",
+      "fits": {
+        "supporting": 10,
+        "context": 1,
+        "candidate": 1
+      },
+      "repos": [
+        "Agent_hook",
+        "Flowise",
+        "Kb2Agent",
+        "Native-ai-organ",
+        "Sanbao",
+        "flowagentic-training-playbook",
+        "lute-momcozy-platform",
+        "paper_to_skills",
+        "scm",
+        "voc-workbench",
+        "wechat-article-exporter",
+        "zjgulai"
+      ]
+    },
+    {
+      "capability_id": "D01-04",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 9,
+        "context": 2
+      },
+      "repos": [
+        "ABI-Shopify",
+        "AI-Native-Organization",
+        "Career_map",
+        "Insight_hub",
+        "Sage-2.0-account-unification",
+        "Sanbao",
+        "ai_product_select",
+        "paper_to_skills",
+        "plugin_hub",
+        "scm",
+        "voc-workbench"
+      ]
+    },
+    {
+      "capability_id": "D01-05",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "context": 1,
+        "none": 1
+      },
+      "repos": [
+        "Career_map"
+      ]
+    },
+    {
+      "capability_id": "D01-06",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 6
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "Sage-Native-soul",
+        "Sanbao",
+        "lightweight_ontology",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D01-07",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "candidate": 1,
+        "none": 1
+      },
+      "repos": [
+        "AI-Native-Organization"
+      ]
+    },
+    {
+      "capability_id": "D01-08",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 1,
+        "none": 1
+      },
+      "repos": [
+        "AI-Native-Organization"
+      ]
+    },
+    {
+      "capability_id": "D01-09",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Native-ai-organ",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D01-10",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D01-11",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 5,
+        "context": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "kgraph",
+        "mas_router_method",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D02-01",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 5,
+        "context": 2,
+        "candidate": 5
+      },
+      "repos": [
+        "ABI-Shopify",
+        "Sanbao",
+        "any2skill",
+        "mas_router_method",
+        "medical-audit",
+        "melwater_ana",
+        "paper_to_skills",
+        "plugin_hub",
+        "voc-workbench",
+        "wechat-article-exporter"
+      ]
+    },
+    {
+      "capability_id": "D02-02",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 12,
+        "context": 1,
+        "candidate": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "Insight_hub",
+        "Sage-2.0-account-unification",
+        "agent-opc",
+        "any2skill",
+        "inverse_engineer",
+        "llm-compare-hub",
+        "lute-momcozy-platform",
+        "mas_router_method",
+        "paper_to_skills",
+        "plugin_hub",
+        "voc-workbench",
+        "wechat-article-exporter",
+        "zjgulai"
+      ]
+    },
+    {
+      "capability_id": "D02-03",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 6,
+        "candidate": 2
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sage-2.0",
+        "Sage-2.0-account-unification",
+        "mas_router_method",
+        "paper_to_skills",
+        "plugin_hub",
+        "voc-workbench"
+      ]
+    },
+    {
+      "capability_id": "D02-04",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "context": 1,
+        "supporting": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao"
+      ]
+    },
+    {
+      "capability_id": "D02-05",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D02-06",
+      "priority": "P0",
+      "evidence_state": "IMPL-GATE",
+      "fits": {
+        "supporting": 6,
+        "none": 1,
+        "candidate": 1
+      },
+      "repos": [
+        "AD-Growth",
+        "Sage-2.0-account-unification",
+        "llm-compare-hub",
+        "lute-dsh-platform",
+        "mas_router_method",
+        "plugin_hub",
+        "voc-workbench"
+      ]
+    },
+    {
+      "capability_id": "D02-07",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 6,
+        "candidate": 2,
+        "context": 2
+      },
+      "repos": [
+        "AD-Growth",
+        "AI-Native-Organization",
+        "SH-Agent",
+        "lute-momcozy-platform",
+        "medical-audit",
+        "paper_to_skills",
+        "vibecoding_config",
+        "wechat-article-exporter"
+      ]
+    },
+    {
+      "capability_id": "D02-08",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "context": 2,
+        "supporting": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Insight_hub",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D02-09",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 1
+      },
+      "repos": [
+        "AI-Native-Organization"
+      ]
+    },
+    {
+      "capability_id": "D03-01",
+      "priority": "P0",
+      "evidence_state": "IMPL-GATE",
+      "fits": {
+        "supporting": 5,
+        "candidate": 1,
+        "none": 1,
+        "context": 1
+      },
+      "repos": [
+        "ABI-Shopify",
+        "Flowise",
+        "agent-opc",
+        "audits",
+        "kb",
+        "voc-workbench"
+      ]
+    },
+    {
+      "capability_id": "D03-02",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 3,
+        "candidate": 2,
+        "context": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sage-Native-soul",
+        "Sanbao",
+        "audits",
+        "mas_router_method",
+        "medical-audit"
+      ]
+    },
+    {
+      "capability_id": "D03-03",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "context": 3
+      },
+      "repos": [
+        "Career_map",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D03-04",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D03-05",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 7,
+        "context": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Flowise",
+        "Insight_hub",
+        "any2skill",
+        "inverse_engineer",
+        "mas_router_method",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D03-06",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "context": 2,
+        "supporting": 2,
+        "candidate": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Flowise",
+        "agent-opc",
+        "mas_router_method",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D03-07",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "context": 4,
+        "supporting": 1,
+        "candidate": 1
+      },
+      "repos": [
+        "Agent_skills",
+        "Career_map",
+        "Sanbao",
+        "lute-dsh-platform",
+        "paper_to_skills",
+        "voc-workbench"
+      ]
+    },
+    {
+      "capability_id": "D03-08",
+      "priority": "P1",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 4,
+        "context": 1
+      },
+      "repos": [
+        "Sanbao",
+        "kgraph",
+        "mas_router_method",
+        "paper_to_skills",
+        "voc-workbench"
+      ]
+    },
+    {
+      "capability_id": "D03-09",
+      "priority": "P1",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 2,
+        "context": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Native-ai-organ",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D03-10",
+      "priority": "P2",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 4
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "kb",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D03-11",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "context": 3,
+        "supporting": 2
+      },
+      "repos": [
+        "Career_map",
+        "Sanbao",
+        "agent-opc",
+        "llm-compare-hub",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D03-12",
+      "priority": "P1",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 3,
+        "candidate": 1
+      },
+      "repos": [
+        "Career_map",
+        "Sanbao",
+        "paper_to_skills",
+        "voc-workbench"
+      ]
+    },
+    {
+      "capability_id": "D04-01",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 1,
+        "context": 1
+      },
+      "repos": [
+        "Career_map",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D04-02",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "candidate": 1,
+        "supporting": 4
+      },
+      "repos": [
+        "ABI-Shopify",
+        "AI-Native-Organization",
+        "Sage-Native-soul",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D04-03",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 4,
+        "context": 2
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Flowise",
+        "any2skill",
+        "lightweight_ontology",
+        "paper_to_skills",
+        "skills-library"
+      ]
+    },
+    {
+      "capability_id": "D04-04",
+      "priority": "P0",
+      "evidence_state": "IMPL-GATE",
+      "fits": {
+        "supporting": 1,
+        "context": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "lute-dsh-platform",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D04-05",
+      "priority": "P0",
+      "evidence_state": "IMPL-GATE",
+      "fits": {
+        "none": 1,
+        "supporting": 2,
+        "candidate": 2,
+        "context": 1
+      },
+      "repos": [
+        "Flowise",
+        "lightweight_ontology",
+        "sanbao_ui",
+        "voc-workbench"
+      ]
+    },
+    {
+      "capability_id": "D04-06",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "candidate": 3,
+        "context": 7,
+        "supporting": 4
+      },
+      "repos": [
+        "Career_map",
+        "Insight_hub",
+        "SageOS-Evo-Task",
+        "VOC",
+        "VOC_world_lute",
+        "ai-pm-library",
+        "ai_product_select",
+        "flowagentic-training-playbook",
+        "inverse_engineer",
+        "lute_voc_insight_center",
+        "paper_to_skills",
+        "plugin_hub",
+        "voc-workbench"
+      ]
+    },
+    {
+      "capability_id": "D04-07",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D04-08",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 4,
+        "context": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "audits",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D04-09",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 5,
+        "context": 3,
+        "none": 1,
+        "candidate": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "Native-ai-organ",
+        "flowagentic-training-playbook",
+        "inverse_engineer",
+        "lute-ai-company-demo",
+        "lute-dsh-platform",
+        "mas_router_method",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D04-10",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 3,
+        "context": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "data_analysis_expert",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D04-11",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 4,
+        "context": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "data_analysis_expert",
+        "paper_to_skills",
+        "scm"
+      ]
+    },
+    {
+      "capability_id": "D04-12",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 4,
+        "context": 1,
+        "candidate": 2
+      },
+      "repos": [
+        "AD-Growth",
+        "AI-Native-Organization",
+        "Career_map",
+        "data_analysis_expert",
+        "lute_data_agent_plus",
+        "melwater_ana",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D04-13",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "candidate": 2,
+        "supporting": 2,
+        "context": 1
+      },
+      "repos": [
+        "ABI-Shopify",
+        "AI-Native-Organization",
+        "Sanbao",
+        "ai-pm-library",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D05-01",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 5,
+        "context": 5,
+        "candidate": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "Sage-2.0",
+        "Sage-Native-soul",
+        "Sanbao",
+        "Sanbao_Web",
+        "agent-opc",
+        "ai-digital-person",
+        "data_analysis_expert",
+        "paper_to_skills",
+        "skills-library"
+      ]
+    },
+    {
+      "capability_id": "D05-02",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "context": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sage-2.0",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D05-03",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "context": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D05-04",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 5
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "paper_to_skills",
+        "scm"
+      ]
+    },
+    {
+      "capability_id": "D05-05",
+      "priority": "P1",
+      "evidence_state": "GAP",
+      "fits": {
+        "none": 2,
+        "supporting": 1
+      },
+      "repos": [
+        "skills-library"
+      ]
+    },
+    {
+      "capability_id": "D05-06",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "context": 2,
+        "supporting": 4,
+        "candidate": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Flowise",
+        "inverse_engineer",
+        "lightweight_ontology",
+        "lute-dsh-platform",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D05-07",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "context": 3,
+        "supporting": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "paper_to_skills",
+        "voc-workbench"
+      ]
+    },
+    {
+      "capability_id": "D05-08",
+      "priority": "P0",
+      "evidence_state": "SPEC-ONLY",
+      "fits": {
+        "context": 3,
+        "supporting": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "audits",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D05-09",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "none": 2
+      },
+      "repos": []
+    },
+    {
+      "capability_id": "D05-10",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "context": 4,
+        "supporting": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Native-ai-organ",
+        "Sage-Native-soul",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D05-11",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "context": 4
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D05-12",
+      "priority": "P1",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 5
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "paper_to_skills",
+        "skills-library"
+      ]
+    },
+    {
+      "capability_id": "D06-01",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 8,
+        "candidate": 4,
+        "context": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Flowise",
+        "Insight_hub",
+        "Native-ai-organ",
+        "Sage-Native-soul",
+        "data_analysis_expert",
+        "kb",
+        "lightweight_ontology",
+        "lute-momcozy-platform",
+        "mas_router_method",
+        "paper_to_skills",
+        "scm",
+        "voc-workbench"
+      ]
+    },
+    {
+      "capability_id": "D06-02",
+      "priority": "P0",
+      "evidence_state": "SPEC-ONLY",
+      "fits": {
+        "supporting": 4,
+        "context": 1,
+        "candidate": 1
+      },
+      "repos": [
+        "SageOS-Evo-Task",
+        "lightweight_ontology",
+        "lute_data_agent_plus",
+        "paper_to_skills",
+        "scm",
+        "voc-workbench"
+      ]
+    },
+    {
+      "capability_id": "D06-03",
+      "priority": "P1",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 6,
+        "context": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Native-ai-organ",
+        "Sage-Native-soul",
+        "lightweight_ontology",
+        "lute-momcozy-audit-history",
+        "mas_router_method",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D06-04",
+      "priority": "P1",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 16,
+        "candidate": 10,
+        "context": 2
+      },
+      "repos": [
+        "ABI-Shopify",
+        "AI-Native-Organization",
+        "Career_map",
+        "Flowise",
+        "Insight_hub",
+        "Kb2Agent",
+        "SH-Agent",
+        "Sanbao_Web",
+        "agent-opc",
+        "ai-pm-library",
+        "any2skill",
+        "audits",
+        "dsh_sage_playbook",
+        "flowagentic-training-playbook",
+        "inverse_engineer",
+        "kb",
+        "kgraph",
+        "lightweight_ontology",
+        "llm-compare-hub",
+        "lute-momcozy-platform",
+        "lute_voc_insight_center",
+        "medical-audit",
+        "paper_to_skills",
+        "scm",
+        "voc-workbench",
+        "wechat-article-exporter"
+      ]
+    },
+    {
+      "capability_id": "D06-05",
+      "priority": "P1",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 3,
+        "candidate": 3
+      },
+      "repos": [
+        "Kb2Agent",
+        "audits",
+        "kb",
+        "paper_to_skills",
+        "voc-workbench",
+        "wechat-article-exporter"
+      ]
+    },
+    {
+      "capability_id": "D06-06",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "candidate": 5,
+        "supporting": 16,
+        "context": 3
+      },
+      "repos": [
+        "ABI-Shopify",
+        "Career_map",
+        "Flowise",
+        "Kb2Agent",
+        "Sage-Native-soul",
+        "Sanbao",
+        "VOS_PR",
+        "agent-opc",
+        "ai-digital-person",
+        "ai-pm-library",
+        "any2skill",
+        "audits",
+        "data_analysis_expert",
+        "dsh_sage_playbook",
+        "flowagentic-training-playbook",
+        "inverse_engineer",
+        "kgraph",
+        "lightweight_ontology",
+        "lute-skills-create",
+        "mas_router_method",
+        "melwater_ana",
+        "paper_to_skills",
+        "voc-workbench"
+      ]
+    },
+    {
+      "capability_id": "D06-07",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 10,
+        "candidate": 4,
+        "context": 6
+      },
+      "repos": [
+        "Career_map",
+        "Kb2Agent",
+        "Native-ai-organ",
+        "SH-Agent",
+        "agent-opc",
+        "any2skill",
+        "audits",
+        "dsh_sage_playbook",
+        "flowagentic-training-playbook",
+        "inverse_engineer",
+        "kb",
+        "lightweight_ontology",
+        "lute-ai-company-demo",
+        "lute-dsh-platform",
+        "paper_to_skills",
+        "skills-library",
+        "vibecoding_config",
+        "voc-workbench",
+        "wechat-article-exporter"
+      ]
+    },
+    {
+      "capability_id": "D06-08",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 5,
+        "candidate": 1
+      },
+      "repos": [
+        "Career_map",
+        "Sanbao",
+        "any2skill",
+        "kb",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D06-09",
+      "priority": "P0",
+      "evidence_state": "SPEC-ONLY",
+      "fits": {
+        "candidate": 3,
+        "supporting": 6
+      },
+      "repos": [
+        "ABI-Shopify",
+        "Kb2Agent",
+        "Sanbao",
+        "inverse_engineer",
+        "kb",
+        "kgraph",
+        "mas_router_method",
+        "medical-audit",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D06-10",
+      "priority": "P0",
+      "evidence_state": "SPEC-ONLY",
+      "fits": {
+        "supporting": 11,
+        "context": 1,
+        "candidate": 1
+      },
+      "repos": [
+        "ABI-Shopify",
+        "Agent_skills",
+        "Flowise",
+        "SH-Agent",
+        "SageOS-Evo-Task",
+        "Sanbao",
+        "any2skill",
+        "data_analysis_expert",
+        "flowagentic-training-playbook",
+        "kb",
+        "lightweight_ontology",
+        "lute-dsh-platform",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D06-11",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 19,
+        "candidate": 7,
+        "context": 6
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "Insight_hub",
+        "Kb2Agent",
+        "SageOS-Evo-Task",
+        "Sanbao_Web",
+        "VOC",
+        "VOC_world_lute",
+        "agent-opc",
+        "ai_product_select",
+        "any2skill",
+        "audits",
+        "inverse_engineer",
+        "kb",
+        "kgraph",
+        "llm-compare-hub",
+        "lute-dsh-platform",
+        "lute-momcozy-audit-history",
+        "lute-momcozy-platform",
+        "lute-skills-create",
+        "mas_router_method",
+        "medical-audit",
+        "paper_to_skills",
+        "plugin_hub",
+        "scm",
+        "vibecoding_config",
+        "voc-workbench",
+        "wechat-article-exporter",
+        "zjgulai"
+      ]
+    },
+    {
+      "capability_id": "D07-01",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 10,
+        "candidate": 4,
+        "context": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "Insight_hub",
+        "Kb2Agent",
+        "SageOS-Evo-Task",
+        "agent-opc",
+        "any2skill",
+        "data_analysis_expert",
+        "kb",
+        "lightweight_ontology",
+        "lute-ai-company-demo",
+        "paper_to_skills",
+        "vibecoding_config"
+      ]
+    },
+    {
+      "capability_id": "D07-02",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "candidate": 1,
+        "supporting": 5,
+        "context": 1
+      },
+      "repos": [
+        "Career_map",
+        "Flowise",
+        "SH-Agent",
+        "audits",
+        "inverse_engineer",
+        "medical-audit",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D07-03",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "context": 3,
+        "supporting": 7,
+        "candidate": 4
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "Flowise",
+        "VOC",
+        "agent-opc",
+        "data_analysis_expert",
+        "inverse_engineer",
+        "lightweight_ontology",
+        "lute-dsh-platform",
+        "lute-momcozy-platform",
+        "mas_router_method",
+        "medical-audit",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D07-04",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 7,
+        "candidate": 2,
+        "context": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Flowise",
+        "Sanbao",
+        "agent-opc",
+        "any2skill",
+        "flowagentic-training-playbook",
+        "lightweight_ontology",
+        "medical-audit",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D07-05",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D07-06",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 6,
+        "candidate": 1
+      },
+      "repos": [
+        "ABI-Shopify",
+        "AI-Native-Organization",
+        "Sanbao",
+        "lightweight_ontology",
+        "lute-dsh-platform",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D07-07",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 2
+      },
+      "repos": [
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D07-08",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 7
+      },
+      "repos": [
+        "ABI-Shopify",
+        "AI-Native-Organization",
+        "Sanbao",
+        "lightweight_ontology",
+        "paper_to_skills",
+        "scm"
+      ]
+    },
+    {
+      "capability_id": "D07-09",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 2,
+        "context": 2
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D07-10",
+      "priority": "P2",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Native-ai-organ",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D08-01",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "context": 4,
+        "candidate": 1,
+        "supporting": 4
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Flowise",
+        "Sage-2.0",
+        "Sage-2.0-account-unification",
+        "Sanbao",
+        "paper_to_skills",
+        "voc-workbench"
+      ]
+    },
+    {
+      "capability_id": "D08-02",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "candidate": 5,
+        "supporting": 10,
+        "context": 1
+      },
+      "repos": [
+        "ABI-Shopify",
+        "AI-Native-Organization",
+        "Flowise",
+        "Kb2Agent",
+        "Sage-2.0-account-unification",
+        "SageOS-Evo-Task",
+        "Sanbao",
+        "VOS_PR",
+        "agent-opc",
+        "lute-dsh-platform",
+        "paper_to_skills",
+        "scm",
+        "voc-workbench",
+        "wechat-article-exporter"
+      ]
+    },
+    {
+      "capability_id": "D08-03",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 13,
+        "context": 3,
+        "candidate": 2
+      },
+      "repos": [
+        "ABI-Shopify",
+        "AI-Native-Organization",
+        "Agent_hook",
+        "Flowise",
+        "SH-Agent",
+        "SageOS-Evo-Task",
+        "Sanbao",
+        "agent-opc",
+        "audits",
+        "dsh_sage_playbook",
+        "kgraph",
+        "lightweight_ontology",
+        "paper_to_skills",
+        "sage_workflow",
+        "scm",
+        "skills-library",
+        "voc-workbench",
+        "wechat-article-exporter"
+      ]
+    },
+    {
+      "capability_id": "D08-04",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 4
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sage-2.0-account-unification",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D08-05",
+      "priority": "P0",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "context": 1,
+        "none": 1,
+        "candidate": 2,
+        "supporting": 2
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sage-2.0",
+        "Sage-2.0-account-unification",
+        "flowagentic-training-playbook",
+        "inverse_engineer"
+      ]
+    },
+    {
+      "capability_id": "D08-06",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "context": 3,
+        "supporting": 5,
+        "candidate": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Flowise",
+        "Sage-2.0-account-unification",
+        "Sanbao",
+        "inverse_engineer",
+        "kb",
+        "lute-momcozy-platform",
+        "paper_to_skills",
+        "voc-workbench"
+      ]
+    },
+    {
+      "capability_id": "D08-07",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "candidate": 2,
+        "none": 1,
+        "supporting": 5,
+        "context": 1
+      },
+      "repos": [
+        "ABI-Shopify",
+        "Agent_hook",
+        "Flowise",
+        "SH-Agent",
+        "any2skill",
+        "lightweight_ontology",
+        "scm",
+        "wechat-article-exporter"
+      ]
+    },
+    {
+      "capability_id": "D08-08",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 5,
+        "candidate": 1
+      },
+      "repos": [
+        "Sage-2.0-account-unification",
+        "SageOS-Evo-Task",
+        "Sanbao",
+        "flowagentic-training-playbook",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D08-09",
+      "priority": "P1",
+      "evidence_state": "GAP",
+      "fits": {
+        "context": 3
+      },
+      "repos": [
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D08-10",
+      "priority": "P0",
+      "evidence_state": "IMPL-GATE",
+      "fits": {
+        "supporting": 27,
+        "candidate": 9,
+        "context": 5
+      },
+      "repos": [
+        "ABI-Shopify",
+        "AD-Growth",
+        "AI-Native-Organization",
+        "Agent_hook",
+        "Agent_mcp",
+        "Agent_skills",
+        "Flowise",
+        "Insight_hub",
+        "Kb2Agent",
+        "Sage-2.0",
+        "Sage-2.0-account-unification",
+        "Sage-Native-soul",
+        "SageOS-Evo-Task",
+        "Sanbao",
+        "VOS_PR",
+        "agent-opc",
+        "ai-pm-library",
+        "any2skill",
+        "audits",
+        "data_analysis_expert",
+        "dsh_sage_playbook",
+        "flowagentic-training-playbook",
+        "inverse_engineer",
+        "kb",
+        "kgraph",
+        "lightweight_ontology",
+        "lute-dsh-platform",
+        "lute-skills-create",
+        "mas_router_method",
+        "medical-audit",
+        "paper_to_skills",
+        "plugin_hub",
+        "sage_workflow",
+        "sanbao_ui",
+        "skills-library",
+        "vibecoding_config",
+        "voc-workbench"
+      ]
+    },
+    {
+      "capability_id": "D08-11",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "candidate": 2,
+        "context": 1,
+        "supporting": 12
+      },
+      "repos": [
+        "ABI-Shopify",
+        "AD-Growth",
+        "AI-Native-Organization",
+        "Flowise",
+        "Sage-2.0",
+        "Sage-2.0-account-unification",
+        "Sanbao",
+        "inverse_engineer",
+        "lute-dsh-platform",
+        "paper_to_skills",
+        "voc-workbench",
+        "wechat-article-exporter"
+      ]
+    },
+    {
+      "capability_id": "D09-01",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "candidate": 4,
+        "supporting": 13,
+        "context": 3
+      },
+      "repos": [
+        "ABI-Shopify",
+        "AD-Growth",
+        "AI-Native-Organization",
+        "Agent_hook",
+        "Agent_mcp",
+        "Sage-2.0-account-unification",
+        "Sanbao",
+        "audits",
+        "dsh_sage_playbook",
+        "kb",
+        "llm-compare-hub",
+        "lute-dsh-platform",
+        "lute-momcozy-platform",
+        "lute-skills-create",
+        "mas_router_method",
+        "paper_to_skills",
+        "sanbao_ui",
+        "voc-workbench"
+      ]
+    },
+    {
+      "capability_id": "D09-02",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 4
+      },
+      "repos": [
+        "Career_map",
+        "Sanbao",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D09-03",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 5
+      },
+      "repos": [
+        "AD-Growth",
+        "AI-Native-Organization",
+        "Career_map",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D09-04",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "context": 2,
+        "candidate": 4,
+        "supporting": 2
+      },
+      "repos": [
+        "AD-Growth",
+        "AI-Native-Organization",
+        "Career_map",
+        "agent-opc",
+        "any2skill",
+        "data_analysis_expert",
+        "paper_to_skills",
+        "voc-workbench"
+      ]
+    },
+    {
+      "capability_id": "D09-05",
+      "priority": "P1",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 5,
+        "candidate": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "data_analysis_expert",
+        "lute-dsh-platform",
+        "lute_data_agent_plus",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D09-06",
+      "priority": "P1",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 2
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D09-07",
+      "priority": "P1",
+      "evidence_state": "GAP",
+      "fits": {
+        "context": 3
+      },
+      "repos": [
+        "Sanbao",
+        "paper_to_skills",
+        "zjgulai"
+      ]
+    },
+    {
+      "capability_id": "D09-08",
+      "priority": "P2",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 1,
+        "candidate": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D09-09",
+      "priority": "P0",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "context": 1,
+        "supporting": 9,
+        "candidate": 1
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Sanbao",
+        "any2skill",
+        "inverse_engineer",
+        "kb",
+        "mas_router_method",
+        "paper_to_skills",
+        "plugin_hub",
+        "scm",
+        "voc-workbench"
+      ]
+    },
+    {
+      "capability_id": "D09-10",
+      "priority": "P1",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 10,
+        "context": 2,
+        "candidate": 2
+      },
+      "repos": [
+        "Flowise",
+        "Sage-2.0",
+        "Sage-Native-soul",
+        "SageOS-Evo-Task",
+        "Sanbao",
+        "agent-opc",
+        "audits",
+        "flowagentic-training-playbook",
+        "lightweight_ontology",
+        "llm-compare-hub",
+        "paper_to_skills",
+        "plugin_hub",
+        "scm",
+        "voc-workbench"
+      ]
+    },
+    {
+      "capability_id": "D10-01",
+      "priority": "P0",
+      "evidence_state": "IMPL-GATE",
+      "fits": {
+        "none": 1,
+        "context": 5
+      },
+      "repos": [
+        "SageOS-Evo-Task",
+        "dsh-desktop",
+        "lute-dsh-platform",
+        "magpie-horch",
+        "sanbao_ui"
+      ]
+    },
+    {
+      "capability_id": "D10-02",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "none": 1,
+        "context": 2,
+        "supporting": 1
+      },
+      "repos": [
+        "Sage-2.0",
+        "Sage-2.0-account-unification",
+        "kgraph"
+      ]
+    },
+    {
+      "capability_id": "D10-03",
+      "priority": "P0",
+      "evidence_state": "GAP",
+      "fits": {
+        "supporting": 2,
+        "none": 1,
+        "context": 1
+      },
+      "repos": [
+        "kgraph",
+        "lute-momcozy-platform",
+        "sanbao_ui"
+      ]
+    },
+    {
+      "capability_id": "D10-04",
+      "priority": "P0",
+      "evidence_state": "IMPL-GATE",
+      "fits": {
+        "supporting": 7,
+        "candidate": 2,
+        "context": 11
+      },
+      "repos": [
+        "Agent_mcp",
+        "Agent_skills",
+        "Native-ai-organ",
+        "Sage-2.0",
+        "Sage-2.0-account-unification",
+        "Sanbao",
+        "abi_dsh",
+        "any2skill",
+        "audits",
+        "dsh-desktop",
+        "dsh_sage_playbook",
+        "kb",
+        "llm-compare-hub",
+        "lute-dsh-platform",
+        "magpie-horch",
+        "mas_router_method",
+        "paper_to_skills",
+        "sage_workflow",
+        "sanbao_ui",
+        "skills-library"
+      ]
+    },
+    {
+      "capability_id": "D10-05",
+      "priority": "P1",
+      "evidence_state": "IMPL-PART",
+      "fits": {
+        "supporting": 9,
+        "context": 4
+      },
+      "repos": [
+        "Agent_hook",
+        "Native-ai-organ",
+        "Sanbao",
+        "agent-opc",
+        "any2skill",
+        "audits",
+        "dsh_sage_playbook",
+        "kb",
+        "llm-compare-hub",
+        "lute-dsh-platform",
+        "mas_router_method",
+        "paper_to_skills",
+        "vibecoding_config"
+      ]
+    },
+    {
+      "capability_id": "D10-06",
+      "priority": "P0",
+      "evidence_state": "IMPL-GATE",
+      "fits": {
+        "candidate": 1,
+        "context": 5,
+        "supporting": 3
+      },
+      "repos": [
+        "ABI-Shopify",
+        "Sage-2.0-account-unification",
+        "Sanbao",
+        "data_analysis_expert",
+        "kgraph",
+        "lightweight_ontology",
+        "paper_to_skills",
+        "sanbao_ui",
+        "voc-workbench"
+      ]
+    },
+    {
+      "capability_id": "D10-07",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 23,
+        "context": 5,
+        "candidate": 9
+      },
+      "repos": [
+        "ABI-Shopify",
+        "AI-Native-Organization",
+        "Agent_hook",
+        "Agent_skills",
+        "Career_map",
+        "Flowise",
+        "Insight_hub",
+        "Kb2Agent",
+        "Native-ai-organ",
+        "Sage-2.0-account-unification",
+        "Sage-Native-soul",
+        "agent-opc",
+        "any2skill",
+        "audits",
+        "dsh-desktop",
+        "inverse_engineer",
+        "kb",
+        "lightweight_ontology",
+        "llm-compare-hub",
+        "lute-dsh-platform",
+        "lute-momcozy-platform",
+        "lute-skills-create",
+        "magpie-horch",
+        "mas_router_method",
+        "medical-audit",
+        "paper_to_skills",
+        "sage_workflow",
+        "sanbao_ui",
+        "scm",
+        "skills-library",
+        "vibecoding_config",
+        "wechat-article-exporter"
+      ]
+    },
+    {
+      "capability_id": "D10-08",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "candidate": 1,
+        "context": 6,
+        "supporting": 1
+      },
+      "repos": [
+        "ABI-Shopify",
+        "Career_map",
+        "Native-ai-organ",
+        "Sanbao",
+        "lute-dsh-platform",
+        "lute-momcozy-platform",
+        "magpie-horch",
+        "paper_to_skills"
+      ]
+    },
+    {
+      "capability_id": "D10-09",
+      "priority": "P1",
+      "evidence_state": "DESIGN",
+      "fits": {
+        "supporting": 3
+      },
+      "repos": [
+        "AI-Native-Organization",
+        "Career_map",
+        "dsh_sage_playbook"
+      ]
+    }
+  ]
+}

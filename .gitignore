@@ -1,0 +1,36 @@
+# OS metadata
+.DS_Store
+**/.DS_Store
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Local clones and workspace-only material (not part of the published set)
+/repos/
+/artifacts/
+/drafts/
+/.kiro/
+/.claude/
+/docs/github-readme-program-execution-ledger.md
+
+# tmp: only the frozen Sage machine-truth snapshots are tracked
+/tmp/*
+!/tmp/sage-batch-b/
+!/tmp/sage-batch-c/
+!/tmp/sage-distill-build/
+/tmp/sage-batch-b/*
+!/tmp/sage-batch-b/cards.json
+/tmp/sage-batch-c/*
+!/tmp/sage-batch-c/c1-cards.json
+!/tmp/sage-batch-c/c2-cards.json
+!/tmp/sage-batch-c/c3-c4-rejection-cards.json
+!/tmp/sage-batch-c/all-110-coverage-matrix.json
+!/tmp/sage-batch-c/c1-coverage-matrix.json
+!/tmp/sage-batch-c/topn-ranked-assets.json
+!/tmp/sage-batch-c/d-review.json
+!/tmp/sage-batch-c/d-topn-final.json
+!/tmp/sage-batch-c/e-final-audit.json
+!/tmp/sage-batch-c/retention-prioritization.json
+/tmp/sage-distill-build/*
+!/tmp/sage-distill-build/catalog.json

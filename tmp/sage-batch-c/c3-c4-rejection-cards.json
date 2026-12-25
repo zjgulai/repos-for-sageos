@@ -1,0 +1,4279 @@
+[
+  {
+    "repo": "zjgulai/-",
+    "name": "-",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "9a9eb0b7101e0b2ad4a03823831d2899f6218600",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "reference",
+      "level": "context",
+      "capability_edge_count": 3,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE"
+      ],
+      "blockers": [
+        "无产物导出链路：ImageCanvas.tsx 仅 DOM 覆盖渲染，实测全仓无 toBlob/toDataURL/html2canvas/download，「高保真本地化」只能看不能交付。",
+        "浏览器端直连模型、密钥前端注入，无法作为 Sage 服务侧组件复用。",
+        "无测试、无评测集，OCR/翻译保真度仅为 metadata.json 自述（\"高精度排版与术语保留\"），未见任何指标。",
+        "仓库名为占位符 \"-\"、repo description（\"图像多模态文字识别\"）与 metadata.json 应用名（\"高保真图像本地化专家\"）不一致，检索与归位成本高。"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/-AI",
+    "name": "-AI",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "c67a3e5de14326e93bb4dcdad53dd939d2d718d9",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "archive",
+      "level": "none",
+      "capability_edge_count": 0,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "PII_UNSTRIPPED",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "PII_UNSTRIPPED"
+      ],
+      "blockers": [
+        "App.tsx:53-54 源码内嵌真实 Neo4j Aura 实例地址（neo4j+s://23ab6cda.databases.neo4j.io）与登录口令（工具视图已脱敏）——凭据泄漏，该实例口令须先轮换，且不得作为可分发资产被任何抽取路径带入。"
+      ]
+    },
+    "verdict": {
+      "contribution": "archive",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/AD-Agent",
+    "name": "AD-Agent",
+    "bucket": "C3-license-or-pii-blocked",
+    "source_revision": {
+      "head_sha": "18c58d30b9091d03d32a80e41408fb94e86699f5",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T1",
+      "verdict": "contribute",
+      "level": "candidate",
+      "capability_edge_count": 16,
+      "candidate_edge_count": 3,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "THIRD_PARTY_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "PII_UNSTRIPPED",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "STALE_SOURCE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "L0 isolation: private/license/PII gate unresolved",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "THIRD_PARTY_LICENSE",
+        "PII_UNSTRIPPED",
+        "BRAND_BOUND",
+        "STALE_SOURCE"
+      ],
+      "blockers": [
+        "非基线仓上限：三条 candidate（D06-10/D06-01/D02-03）只代表「仓内有真实可读源码 + 实测端点」，不认定 Sage 已实现或生产可用；接入必须移植后在 Sage 侧重新自测与验收。本卡全程只读取证，未 clone、未装依赖、未运行仓内任何代码。",
+        "brand-specific（最高优先阻断）：business-context 集群 13 张卡 + cards/fundamentals/momcozy-internal-metrics.md + cards/platform-ops/momcozy-* + CONFLICTS.md 的口径数值列含客户真实经营数据与内部考核阈值（ROAS≥4.0、CAC≤¥150、广告费率 15–20%、US ROAS 1.60/13.65、GMV 费比 10.9%、四国投放复盘、TikTok 目标 8.0），只能抽机制与格式，内容一律不迁。",
+        "机密材料未脱敏：drafts/wiki-distill/plan_v12_preview.pdf（1.09MB）+ plan_v12_text.txt（122KB，内部年报正文提取）与 pr-opt/飞书智能体体验报告_v2.html（72KB，真实飞书问答）属内部件，抽取前需单独判密，默认不入任何可外发面。",
+        "license/来源：src/kb_ops/retrieval.py:3-4 声明 vendored from YesIamGodt/knowledge-pipline (MIT)，lint_semantic.py:1 亦借鉴同仓模式 → 移植产物必须保留第三方来源与许可声明；本仓 retrieval.py 属二次派生，不应被当作 BM25 主源。",
+        "stale-history：状态翻转以 tiered-batch 批量标 stable 且自述「非逐卡人工抽查」（playbook:176-177）；QUERY.md:90 自述边界清单只核对过 1 项；asof 到期靠人工巡检；A7 列出的 W3/W6/W7/W8/W10 未修（含单点维护：裁决、验收、飞书凭据集中一人）。",
+        "评测证据缺失：实测 brain/evals/bi-distill/results/ 仅有 0 字节 .gitkeep → 8 个行为级 eval 从未在仓内留下成绩；盲测集未建、裁判未校准、定时跑测未接 → D10-07 只能 supporting，任何质量结论不得引用 RUN.md 自述。",
+        "令牌模型不满足 D08-01：KB_MCP_TOKENS 改动需编辑 /opt/kb-workbench/.env 并重启生效（docs/kb-mcp-ops.md:60-64），无 per-member 对象绑定与审计（交付报告 C07/C08 自述 STDIO 不适用）→ 只可作只读 KB 接入样板，不能当 Sage 委托/即时撤权实现。",
+        "远程端点只验到鉴权边界：无合法令牌，故 tools/list 与真实检索返回未实测（按取证规程不索取令牌）；README 的 436 QA / 1393 节点 / 2540 边 / 30 冲突项为 python -m kb_ops audit 生成块自述，本卡仅独立复核了 115 卡、9 个 qa 集群文件、35 图谱分片、16 张 EXP、44 道 eval 题。"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C3 rejection card",
+      "next_action": "owner authorization + D-63 three-check + D-78 clean-room rewrite required before any extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/Agentic-Knowledge",
+    "name": "Agentic-Knowledge",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "1f853c1f87489373a33b87d5ad0fc2127979d306",
+      "license_spdx": "MIT",
+      "private": false,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "archive",
+      "level": "none",
+      "capability_edge_count": 0,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "STALE_SOURCE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "STALE_SOURCE"
+      ],
+      "blockers": [
+        "内容许可不兼容：全部正文为转载第三方原书，README.md:10 标注 CC BY-NC-SA 4.0，README.md:77 明确「禁止商业用途」，Sage 为商业平台，语料不得进入 D06 知识/记忆管线（SA 传染性还会污染任何派生 Skill）",
+        "仓库根无 LICENSE 文件（gh api repos/zjgulai/Agentic-Knowledge → license:null），自研 build.py/style.css 仅以 README.md:78 自述「独立编写、可自由使用」，无可执行授权条款，至多 self-reported",
+        "工具价值重复：唯一自研代码 build.py 与基线仓 Native-ai-organ/build.py（stdlib-only 静态阅读站构建器 + --check 链接/资产校验）同型，无新增能力",
+        "维护与证据强度弱：created_at 与 pushed_at 同为 2026-07-21（单日建仓）、0 star、距审计日约 5 个月无活动，属 stale-history"
+      ]
+    },
+    "verdict": {
+      "contribution": "archive",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/AlphaInsight",
+    "name": "AlphaInsight",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "c44ba7af590ad895047f3f489460a9b9da0ffe7c",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "archive",
+      "level": "none",
+      "capability_edge_count": 0,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE"
+      ],
+      "blockers": [
+        "领域错位：面向 A 股个股/组合投研，无经营对象、指标口径、Case 或复核语义，与 D01-D10 无落点",
+        "无 LICENSE（gh api repos/zjgulai/AlphaInsight license=null），任何代码移植入 Sage 都有授权障碍",
+        "私有仓且 README.md 含作者个人 AI Studio 应用链接，抽取前须先清理个人标识",
+        "无测试、无 CI、无 docs/，唯一模型名与工具配置硬编码在 services/gemini.ts:106 与 :111，随供应方变更即失效"
+      ]
+    },
+    "verdict": {
+      "contribution": "archive",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/BI-Survey",
+    "name": "BI-Survey",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "fdbc72c5efb9c76408a024b5525920479a36baaf",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T2",
+      "verdict": "archive",
+      "level": "none",
+      "capability_edge_count": 4,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "BRAND_BOUND"
+      ],
+      "blockers": [
+        "无工程资产：整仓只有文档 + 伪 xlsx 文本，无代码/技能/MCP/连接器/schema 可抽取",
+        "数据不可信/不可复用：真实问卷 n≤16（多数 n=2），且格式为伪装成 xlsx 的制表符文本，非结构化可入库数据",
+        "内容脱钩：.md 分析报告与 .xlsx 实际问卷角色/指标完全不一致，报告为通用 AI 生成填充",
+        "品牌专属：真实数据绑定 阿米巴/区长/GTM/开放式·封闭式业务 等特定企业口径，非 Sage 跨境电商 BI-OS 语境"
+      ]
+    },
+    "verdict": {
+      "contribution": "archive",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/BOS",
+    "name": "BOS",
+    "bucket": "C3-license-or-pii-blocked",
+    "source_revision": {
+      "head_sha": "a916d3200560b0d3f05bbae6ea5cdb654355b549",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T1",
+      "verdict": "contribute",
+      "level": "candidate",
+      "capability_edge_count": 17,
+      "candidate_edge_count": 1,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "LICENSE_CONFLICT",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "MOCK_ONLY",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "L0 isolation: private/license/PII gate unresolved",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "LICENSE_CONFLICT",
+        "BRAND_BOUND",
+        "MOCK_ONLY"
+      ],
+      "blockers": [
+        "根 LICENSE 为 BOS Proprietary：仅供评估展示，禁止复制/修改/衍生；书面授权前不得落地任何代码复制。",
+        "根 README/SECURITY.md：公开仓仅 Public Synthetic Demo，后端真实数据/Migration 不进入公开包；本次经 gh api 读取私有仓仅用于能力取证。",
+        "品牌专属：D01-06/D06-02 含 Momcozy 法人/九竞品/USD/US 经营成员，D04-06 含品牌 VOC/竞品索引，必须脱敏后使用。",
+        "D06-05 Migration 128 仅在一次性空 PostgreSQL 库验证；未应用真实业务库、无真实 OIDC 双人审核。",
+        "D06-09/D10-07 评测集为骨架：Stage3 设计明示 Published=0、evaluationDataset.status=not_created、无 PG/pgvector 环境。",
+        "D02-01/D06-07 UI seed 为 synthetic fixture，不可作为真实信号/经验证据。"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C3 rejection card",
+      "next_action": "owner authorization + D-63 three-check + D-78 clean-room rewrite required before any extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/Card_inverse_design",
+    "name": "Card_inverse_design",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "58b8f75473f3b35fbae8ead05fbfbc6e2243bbad",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "reference",
+      "level": "context",
+      "capability_edge_count": 2,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE"
+      ],
+      "blockers": [
+        "Gemini preview 模型名（gemini-3-flash-preview / gemini-3-pro-preview）离线不可验证，疑似非 GA/自述，无法确认产出质量",
+        "无 LICENSE（license=null）——即便日后再用其 schema/提示词也需先确权，禁止直接拷贝代码",
+        "无测试、无版本、未运行，仅读源码确认结构存在"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/GEO-Agent",
+    "name": "GEO-Agent",
+    "bucket": "C3-license-or-pii-blocked",
+    "source_revision": {
+      "head_sha": "46794e1cc8bcea91513693d96d039c27e9df2388",
+      "license_spdx": "Apache-2.0",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T1",
+      "verdict": "contribute",
+      "level": "candidate",
+      "capability_edge_count": 21,
+      "candidate_edge_count": 8,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "MOCK_ONLY",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "STALE_SOURCE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "L0 isolation: private/license/PII gate unresolved",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "BRAND_BOUND",
+        "MOCK_ONLY",
+        "STALE_SOURCE"
+      ],
+      "blockers": [
+        "全仓证据上限为合成/L2：BL-L2-20261112-01 明确 real_business_acceptance=false、production_ready=false，fixtures/v1 与 T010 manifest 全部 synthetic=true；任何抽取都不得表述为「GEO 能力已生产可用」。",
+        "品牌专属与真实经营数据混在取证与业务资产里：work/intake/T003-momcozy-m5-smart-candidate.json 含真实 ASIN B0FHQJWPTN、SPU009456、M5 Smart 型号事实、飞书 wiki 记录级 locator；work/evidence/T003-momcozy-m5-smart-preflight.json、reseach/Momcozy_GEO_Client_Report_2026-10-10.docx、Momcozy_SEO_to_GEO_Opportunities_2026-10-11.md 为客户交付级数据；lark_daily_report.py 硬编码 momcozy 租户文档落点。抽取时须整体剔除，只保留空值模板与逻辑。",
+        "第三方许可未清：reseach/skill.zip（92 文件，派生自 reseach/yiwei-20-seo-prompts-md 的第三方 20 题 SEO prompt 集）包内无 LICENSE 与上游出处声明，未过 D08-10 准入前不得入库；根 LICENSE 是 Apache-2.0（实测 gh api 确认），仓内自产代码可抽取但须署名与保留 NOTICE。",
+        "「106 个测试用例全绿」为 README 自述：本卡遵守只读约束未运行任何仓内代码，仅静态计数 7 个 selftest 的 def test_ 恰为 106 处；抽取前需由开发者实跑并留存输出，否则相关 status 一律降为 self-reported。",
+        "关键上游能力在本仓是 HOLD 而非已实现：C-02 授权适配器注册、C-04 原始答案快照、C-06 消费端探针、M-01/M-03 解析、G-04 事实阻断均标注「待开发 / HOLD」，T-001、T-003、T-004 票据仍 open；不得把能力矩阵的行读成 Sage 可用素材。",
+        "工作区落点不规范影响可抽取性：研究目录拼写为 reseach/（应为 research）、skill.zip 与 skill反思.docx 无 README 索引、无 requirements/pyproject 与固定依赖声明（tools 仅标准库）、work/receipts/ 只有 README 无实际回执记录。",
+        "Git 历史不足以作审计证据：全仓仅 6 个提交，2026-11-09 之后 26 天空档，2026-12-05 单次 bulk 提交「feat(geo): 入库 V1 全量切片工具链、契约 schema、工作记录与日报归档」导入 9 个工具与 6 个 schema。可复现的审计链在 work/evidence 日志与 T010 manifest 里，不在提交历史；抽取时应搬证据文件内容，不要引用 commit 历史作为血缘。"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C3 rejection card",
+      "next_action": "owner authorization + D-63 three-check + D-78 clean-room rewrite required before any extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/Jev-dsh",
+    "name": "Jev-dsh",
+    "bucket": "C3-license-or-pii-blocked",
+    "source_revision": {
+      "head_sha": "505823829f671ac627da9766f285b873f183e47d",
+      "license_spdx": "MIT",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T2",
+      "verdict": "contribute",
+      "level": "candidate",
+      "capability_edge_count": 13,
+      "candidate_edge_count": 3,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "PII_UNSTRIPPED",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "STALE_SOURCE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "L0 isolation: private/license/PII gate unresolved",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "PII_UNSTRIPPED",
+        "STALE_SOURCE"
+      ],
+      "blockers": [
+        "判断层依赖闭源第三方模型：@typesafe-ai/sdk ^0.6.0 → https://api.typesafe.ai，模型串必须带补丁位(jev-1.13.0 有效、jev-1.13 整批被拒，sage-handoff.md:32)。Sage 复用上述装置须换成自有 judge/writer 后端，数值全部作废重测。",
+        "16/16 judgment 全部 calibrated:false、0 条 thresholds（本次逐文件实读确认）⇒ act/confirm/escalate 三档在生产路径从未被 exercised，action 恒为 uncalibrated；D08-02/D05-11 抽的是门禁机制，不是已生效的阈值策略。",
+        "交接文档大量指针指向仓外 ~/project/JEV/.scratch/（host-seams.md、tickets/005–009、measure-skill-catalog.mjs 及各 receipt）——这些收据不在仓库树内，相关数值(1,806/1,605/215/217,228、54k tokens、浏览器桥 197 次 listening)一律不可由本仓核对，只能标 self-reported。",
+        "宿主环境已变：sage-handoff.md:39 记录 2026-10-09 本机 /Applications 无 DSH 应用、~/.dsh 共享依赖 246 项全为悬空符号链接 ⇒ mcp-jev 重装块与端口 43120 常量不可照抄，D10-04 素材降级为版式参照。",
+        "文档真实性历史：docs/CORRECTIONS.md 记 2026-09-20 一批文档虚构了 judgment id/部署方式/字段名与数字，2026-09-22 重写 main 分支剔除；其自陈 src/judgments/tests/scripts/package.json 前后逐字节一致，故测量未受影响——但引用本仓任何数字必须走 evidence/MANIFEST.md 的哈希对账，不得引文档正文。",
+        "本次按只读约束执行：未 clone、未装依赖、未运行测试或复算脚本，因此「测试通过」「89%/p=2.6e-7」「1518 步零故障」等均未由我复现；我对仓库树的 SHA256 做了独立复算(3/3 吻合)。"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C3 rejection card",
+      "next_action": "owner authorization + D-63 three-check + D-78 clean-room rewrite required before any extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/Knowledge-root",
+    "name": "Knowledge-root",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "a6cc58392184d7433713d8b71a741d2b28326837",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T2",
+      "verdict": "contribute",
+      "level": "supporting",
+      "capability_edge_count": 6,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "STALE_SOURCE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "BRAND_BOUND",
+        "STALE_SOURCE"
+      ],
+      "blockers": [
+        "license：仓库无 LICENSE（gh api repos/zjgulai/Knowledge-root → license=null）、私有仓，且上游是 FastGPT 4.17 社区版、许可材料在其源码 clone 内（docs/adr/README.md「全局约束」第 4 条）。只允许迁移判据设计与书写规范并重写实现，不得搬运 shell/js 源文件、派生镜像或 patches/accio-theme/build/ 编译产物。",
+        "brand-specific：knowledge.luteos.com / 43.163.92.244 / /opt/knowledge / fastgpt-* 容器名 / 172.20.0.1:18300 / 10.211.0.0/20 / RooT Asset 品牌绿 #009d62 全部硬编码在脚本与文档里，抽取必须参数化重写，不能整段复制。",
+        "stale-history：验收判据写死运行环境事实，ADR-0010「后果」段自述「判据本身会腐化…否则得到的是脚本说 OK 但实际不通」；上游版本 pin 在 4.17.0，升级需按 patches/README.md:489-497 的重放序列重建。",
+        "验收缺口不能被当作已具备能力：RAG 全链路（新建知识库→上传文档→提问）在本仓仍是纯人工、无脚本判据（docs/adr/0010-scripted-acceptance.md「后果」第 2 条），因此不能作为 Sage D06-09 端到端评测已解决的外部证据。",
+        "取证面受限：离线包 README.md 是 8.8 KB 截断副本（止于 179 行「隔离性、容器健康与自愈、攻击面、」），全文 21102 B 已改由 gh api contents 读取；本卡全程只读，未 clone、未装依赖、未执行任何脚本，status=verified 仅指文件内容与行号实证，不代表在 Sage 环境复跑通过。",
+        "legacy/install-local.sh（57843 B，legacy/README.md 已标 legacy）为已废弃安装路径，不得作为来源。"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/MBB-PPT",
+    "name": "MBB-PPT",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "aa800fe647567f967dc8cb978c9074847d17b0af",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "archive",
+      "level": "none",
+      "capability_edge_count": 0,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE"
+      ],
+      "blockers": []
+    },
+    "verdict": {
+      "contribution": "archive",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/PDF-Abstarctor",
+    "name": "PDF-Abstarctor",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "55f1f0d3b61e595eaf08aa12b32b34073335e876",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "archive",
+      "level": "none",
+      "capability_edge_count": 0,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "STALE_SOURCE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "STALE_SOURCE"
+      ],
+      "blockers": [
+        "无任何源码：git/trees/main?recursive=1 唯一条目为 blob README.md（329B，AI Studio 模板），languages={} —— 无脚本、无 prompt、无 schema、无测试，抽取动作无对象",
+        "唯一意图陈述在 repo description 字段（GitHub API 元数据），不在任何文件里，无法作为 asset/evidence 支撑能力映射",
+        "created_at 2025-12-30T09:31:23Z 与首次 push 09:31:25Z 相隔 2 秒、无 parent 的单 commit —— 属建后即弃的占位仓，无历史可挖",
+        "无 LICENSE（license=null）：即便日后补码，抽取前还需先定许可"
+      ]
+    },
+    "verdict": {
+      "contribution": "archive",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/PR-Agent",
+    "name": "PR-Agent",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "55513c28e4f09938f6448cf8e2e05537627f2fea",
+      "license_spdx": "Apache-2.0",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T1",
+      "verdict": "contribute",
+      "level": "candidate",
+      "capability_edge_count": 11,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO"
+      ],
+      "blockers": []
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/Pic_change_scence",
+    "name": "Pic_change_scence",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "b1ed8bbe85363cce6855aefc8eaf223e58b66234",
+      "license_spdx": "MIT",
+      "private": false,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "archive",
+      "level": "none",
+      "capability_edge_count": 0,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "STALE_SOURCE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "STALE_SOURCE"
+      ],
+      "blockers": [
+        "个人 likeness：assets/images/portrait-source-reference-stable.png 与 5 张衍生成片为指定单人真实人像，等同于个人身份素材，不可入库或再分发",
+        "运行时硬依赖：scripts/fisheye_portrait_pipeline.py:26 DEFAULT_MAGPIE_BIN = /Applications/magpie.app/Contents/MacOS/magpie 且仅走 magpie mcp image 私有 stdio 协议，Sage 无 Magpie 连接器登记，知识文档 §1 整段经验亦只对该客户端成立",
+        "绝对路径泄漏：.claude/workflows/fisheye-portrait-factory.js 内 generate 阶段调用 python3 /Users/pray/project/Pic_ZYT/scripts/... 与 /Users/pray/project/Pic_ZYT/assets/...，是开发者本机路径而非仓库相对路径，任何'抽取'都需要重写",
+        "无 LICENSE（gh api 返回 license: null），再分发需先补授权",
+        "单日 2 commit 创建（2026-10-16，created/pushed 同日），无演进历史与回归测试可对齐 Sage 版本化门禁 D05-06 / D03-06"
+      ]
+    },
+    "verdict": {
+      "contribution": "archive",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/PromptMasterAI",
+    "name": "PromptMasterAI",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "93efa2b87ef8c9c2e3410601d0e2d5f73e3df10c",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "archive",
+      "level": "none",
+      "capability_edge_count": 0,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "PII_UNSTRIPPED",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "STALE_SOURCE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "PII_UNSTRIPPED",
+        "STALE_SOURCE"
+      ],
+      "blockers": [
+        "无 LICENSE 文件（gh api license=null，私有仓），代码搬运无合法路径",
+        "无服务端/持久化层：状态全在浏览器 localStorage（App.tsx:54-110），登录只是把邮箱写进 localStorage（App.tsx:139），无法对应 Sage 的权限、审计或执行门禁语义",
+        "模型侧硬绑定 Gemini（package.json 依赖 @google/genai、services/geminiService.ts:19 读 process.env.API_KEY），与 Sage 托管＋BYOK 多模型路由方向相反",
+        "constants.ts:4 硬编码个人邮箱作为 ADMIN_EMAILS 白名单（PII＋伪权限），不可复用",
+        "seed 内容全为 fixture，按硬边界不得支撑任何 verified 判定",
+        "停更 2025-12-21，距今约 12 个月，属 stale-history"
+      ]
+    },
+    "verdict": {
+      "contribution": "archive",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/Radar-Agent",
+    "name": "Radar-Agent",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "6f1b477a09c6f8020deab6b8cb7f858f8bbf9538",
+      "license_spdx": "Apache-2.0",
+      "private": false,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "reference",
+      "level": "none",
+      "capability_edge_count": 0,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "MOCK_ONLY",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "BRAND_BOUND",
+        "MOCK_ONLY"
+      ],
+      "blockers": [
+        "docs/README.md:56、docs/research/2026-11-08-radar-decision-register.md:4,28：D01–D12 全部未批准，完整产品实施/生产 HOLD，方案/指标/栈为 C 级研究建议",
+        "docs/README.md:3、docs/research/2026-11-08-radar-evaluation-acceptance.md:4,24：无人工金标或生产批准，human_gold_claim_count=0",
+        "tools/feishu-poc/README.md:13,22、docs/runbooks/2026-11-08-feishu-ws-poc-validation.md:23-28：仅 endpoint 认证实测 code 0；WS 握手/就绪、P2P/群事件、card.action.trigger、重连、有界停止全部未执行或 not-tested，测试用合成 fixture 不调用飞书",
+        "tools/feishu-poc/core.mjs:1 固定 cli_aa69bd34937adbf7、tools/lark_daily_report.py:21-22 固定 DOC_ID 与 momcozy-in.feishu.cn，品牌专属不可平移",
+        "docs/research/2026-11-08-radar-research-calibration.md:23-41：核心资料为 PMO/Main/飞书/品牌官网/FTC 等外部站点 C/B 级转述，权限、时效与现行版本未锁定"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/RedNoteAI",
+    "name": "RedNoteAI",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "7f9c4ad24c99b2916b5cf7b122ab4473f5b690f6",
+      "license_spdx": "MIT",
+      "private": false,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "archive",
+      "level": "none",
+      "capability_edge_count": 1,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PII_UNSTRIPPED",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PII_UNSTRIPPED"
+      ],
+      "blockers": [
+        "公开仓 App.tsx 提交了 kimi/zhipu/deepseek 平台密钥字面值，属凭据泄漏；任何复用前须吊销，且密钥不得进入 Sage。",
+        "纯前端 demo：模拟 Google OAuth，无后端/持久化/评测，界面与 expected_data 指标均非实测。"
+      ]
+    },
+    "verdict": {
+      "contribution": "archive",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/Reddit_VOC",
+    "name": "Reddit_VOC",
+    "bucket": "C3-license-or-pii-blocked",
+    "source_revision": {
+      "head_sha": "5b48fbeff459648bdaaa314bf3f16af95610c00f",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T1",
+      "verdict": "contribute",
+      "level": "candidate",
+      "capability_edge_count": 26,
+      "candidate_edge_count": 10,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "PII_UNSTRIPPED",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "MOCK_ONLY",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "STALE_SOURCE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "L0 isolation: private/license/PII gate unresolved",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "PII_UNSTRIPPED",
+        "BRAND_BOUND",
+        "MOCK_ONLY",
+        "STALE_SOURCE"
+      ],
+      "blockers": [
+        "brand-specific（必须脱敏，禁止整体迁入）：config/brands.json 与代码内竞品名单（Momcozy/Elvie/Willow/Spectra/Medela/Lansinoh/Boppy/Baby Brezza/Philips Avent/eufy）、config/product_entities/momcozy-product-entity-ledger-v1.json 的真实 SPU 编码（SPU000168 等）、config/source-batch/momcozy-query-v2.json 与 config/backfill/momcozy-*.json 的查询/覆盖画像、dim_tag_v6.3_final.csv（1.8M）、data/reference/reddit-voc-v3/**、docs/analysis/momcozy-historical-collection-audit-20260714/**（3245 个分析产物）均属客户真实经营数据与竞品情报；远端 main 的 README.md:3 现行版直写「为 Momcozy 品牌提供 Reddit 社区用户声音全链路监测」，即默认形态是品牌专属项目而非通用管道。",
+        "pii：采集层保留 Reddit 作者字段、正文、评论与 permalink（本地 README.md:150-156 自述这些字段披露风险不同，公开不等于可再分发），另有 scripts/capture_task37_identity_snapshot.py 与 capture_production_identity_refresh.py 类身份快照产物属受控运行数据；任何抽取只迁 schema 与校验逻辑，不得携带捕获内容。card_action.py/action_ledger.py 写入操作人 open_id，Sage 侧须换成租户内身份键。",
+        "license：gh api repos/zjgulai/Reddit_VOC --jq '.license' 返回 null，main 树内无 LICENSE/COPYING/NOTICE（README 亦自述）→ 逐行移植代码属复用决定，需 owner 明确授权或在 Sage 侧重写等价实现；本卡按「同 owner 内部迁移」处理，不据此对外分发。",
+        "mock-only / 未接生产：release_journal.py 与 release_reconcile.py 模块头自述 offline experimental、明确「NOT imported by the daily pipeline」；外部采集与机器翻译默认禁用，需运行开关 + 凭据 + 命令行授权三重门；tests/agents/test_agent_evals.py 的 GOLDEN_DATASET 为合成用例；本地 README.md:148 指出干净 clone 只能跑 repository lane，local-artifact lane 依赖未提交的冻结制品 → 因此本卡任何能力上限为 candidate。",
+        "stale-history / 双版本漂移：本地快照 HEAD=15b286a（2026-08-22，blob:none 部分克隆）落后远端 main（pushed 2026-12-05）约 3.5 个月，缺 31 个 src 模块（agents/*、action_ledger、card_action、feishu_*、intent_slots、query_service、golden_answers、release_journal、release_reconcile、brands 等）→ 本卡证据一律取自远端 main，本地快照不得作引用源。另 PROJECT_STATUS.md 元信息 updated=2026-08-25，其 L2/L3/L4 状态与 permit/双账本闭合数字仅作背景，未据此判 verified。",
+        "非基线仓上限：12 项 candidate 均指「仓内有真实可抽取实现」，不认定 Sage 已实现或生产可用；接入需移植 + Sage 侧自测 + 重建用例。",
+        "治理半边缺口：config/analytics/reddit-voc-indicator-registry-v1.json 只是版本化注册表，无提案权/冻结权分离、无口径变更审批链，也无同源敞口披露器 → D06-01 与 D07-02 的治理部分必须 Sage 自建，本仓只供 schema 与解析器。",
+        "基础设施暴露：.claude/skills/echo-ops/{SKILL.md,references/incidents.md,scripts/verify_daily_run.py} 含生产主机 43.163.92.244、站点域名、绝对路径与 systemd/launchd units 名，抽取该 skill 前必须重写为占位符；SKILL.md:70 的 16 PASS/2 FIND/1 WARN 是 2026-11-02 基线，不得当作当前生产状态。"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C3 rejection card",
+      "next_action": "owner authorization + D-63 three-check + D-78 clean-room rewrite required before any extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/SI-Agent",
+    "name": "SI-Agent",
+    "bucket": "C3-license-or-pii-blocked",
+    "source_revision": {
+      "head_sha": "272e9cbdd61b2300f75b3a350f53559f1484713d",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T1",
+      "verdict": "contribute",
+      "level": "candidate",
+      "capability_edge_count": 31,
+      "candidate_edge_count": 2,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "THIRD_PARTY_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "PII_UNSTRIPPED",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "MOCK_ONLY",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "STALE_SOURCE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "L0 isolation: private/license/PII gate unresolved",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "THIRD_PARTY_LICENSE",
+        "PII_UNSTRIPPED",
+        "BRAND_BOUND",
+        "MOCK_ONLY",
+        "STALE_SOURCE"
+      ],
+      "blockers": [
+        "许可：README.md「内部项目，未开源。使用、复制与分发需经项目所有者授权」，gh api repos/zjgulai/SI-Agent 显示 private=true、license=null；书面授权前不得复制源码入 Sage，仅可抽规则/形态。",
+        "品牌专属：Momcozy 全球社媒负责人数字分身定位；config/competitor_dictionary.json 竞品名单、agent/momcozy-global-social-agent/COMPETITOR_MAP.md、kb/social/knowledge-system/business-requirements-pool.md 的 41 条真实业务需求与 KPI、OGSM 目标台账与月度对账、工作台/社媒真实经营数字均不可泛化，须脱敏或只留 schema。",
+        "PII/密级：ADR-0025 按 L1-L4 打标、私聊正文不落盘但资料指针入 KB；ADR-0102 只读实测 kb_object 5,668 行（L1/L2/L3/L4=50/5433/163/22）含 chat:oc_… 来源与飞书 open_id；kb_scope.PRINCIPAL_OPEN_ID 有硬编码 open_id 兜底。抽取前必须移除真实 IM 正文、open_id、群 ID 与来源台账。",
+        "合成/未验证数据：data/processed/social/pr_ability_map.json 190 行中 41 行 case_evidence=无、大量 case_text 标「示例，未实际验证」；skills/deploy-preflight/tests/fixtures/ 为 fixture；capability_registry.json 的 live/not_built 是静态登记（README.md 明示状态以注册表为唯一真源、不写计数），不得当作 Sage 已实测或生产可用。",
+        "部署环境耦合：launchd/*.plist 与 tools/shared/drift_check.py:26 写死 /Users/lute/Project/…、tools/social/analysis/freshness_audit.py:28-29 写死 127.0.0.1:18793 与 social.luteos.com，config/notify_routes.yml 为飞书群白名单；Sage 侧须全部替换，不能直接运行。",
+        "本仓无 Sage 内核对应物：未见事件溯源双层状态机、八阶段门禁、3+50 专家目录、双人审核 OIDC、Policy Gate 四态、增量归因与审计重放；相关 capability 只能给规则/形态，不能当实现。",
+        "凭据纪律：凭据集中本地配置、不入库（README.md 设计原则）；credential_guard.py 记录过历史里真实明文 app_secret（ADR-0058），取证仅用 gh api 只读 contents，不触碰 data/ 凭据与 git 历史。",
+        "取证边界：tools/shared/vendor/manifest.py 是从 Agent_hook 仓 byte-identical vendored 的副本（drift_check.py:50-70 记录冻结/漂移），能力清单格式的原创权在外部仓；config/llm_gates.json 一类路由/凭据配置不入库，llm_client 的路由表只能从代码常量取证，Sage 侧必须自建。"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C3 rejection card",
+      "next_action": "owner authorization + D-63 three-check + D-78 clean-room rewrite required before any extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/SV-Agent",
+    "name": "SV-Agent",
+    "bucket": "C3-license-or-pii-blocked",
+    "source_revision": {
+      "head_sha": "8d4b4c6d7924d434570c4f96338b4e886db706ce",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T1",
+      "verdict": "contribute",
+      "level": "candidate",
+      "capability_edge_count": 22,
+      "candidate_edge_count": 3,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "MOCK_ONLY",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "STALE_SOURCE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "L0 isolation: private/license/PII gate unresolved",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "BRAND_BOUND",
+        "MOCK_ONLY",
+        "STALE_SOURCE"
+      ],
+      "blockers": [
+        "私有仓、无 LICENSE 文件：任何抽取须先获 owner 授权",
+        "品牌专属资产不可迁移：outputs/momcozy-content-assets(1544)、kleanpal-pro-replication(798)、oumomo-reverse-engineering(46)、sites/viral-replication-workbench/dist/cases(含 baby-reaction-diaper-change 等母婴品牌内容) 为 Momcozy/竞品/客户真实内容，仅可作结构/方法参照，不得进 Sage 正式资产",
+        "无登录/账号/RBAC/租户层(README §8)：授权/审计实现是单工作区『local_review_only』，接入 Sage 多租户需补身份与隔离",
+        "默认 provider 为确定性无外呼(deterministic.py)：CI/公开路径是合成，真实生产链路须本地 Private Gate + 腾讯云账号才可验",
+        "ADR 0003/README §8：.ua/knowledge-graph.json(2.5MB) 仅导航非事实源，且若转公开需先清理生产地址+outputs+历史敏感物(需重写历史)",
+        "stale-history：本仓为归档仓 Lute_AI_Video 提炼重写，部分 pattern/SOP 可能带旧口径"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C3 rejection card",
+      "next_action": "owner authorization + D-63 three-check + D-78 clean-room rewrite required before any extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/Signal-Agent",
+    "name": "Signal-Agent",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "6ce398e3fabe2dc4fdcde32585582a0659f16f09",
+      "license_spdx": "Apache-2.0",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "contribute",
+      "level": "candidate",
+      "capability_edge_count": 3,
+      "candidate_edge_count": 1,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO"
+      ],
+      "blockers": []
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/SmartShelf-Auditor-AI",
+    "name": "SmartShelf-Auditor-AI",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "a1f27916390bea5427e3ca2c3558d4c6980e468e",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "archive",
+      "level": "none",
+      "capability_edge_count": 0,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE"
+      ],
+      "blockers": []
+    },
+    "verdict": {
+      "contribution": "archive",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/ValueInvestment",
+    "name": "ValueInvestment",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "ac60a0339fcf5087ad749e2ef851d1d31d0e947c",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "reference",
+      "level": "context",
+      "capability_edge_count": 3,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE"
+      ],
+      "blockers": [
+        "业务域不重叠: 本仓为中文 A股智能投研(财务/K线/情绪/涨跌预测),Sage 为跨境电商经营治理,无共享对象模型",
+        "skills/ 21 个 SKILL.md 系 superpowers 第三方逐字副本,归因/许可不清且与既有 skill 生态重复,不可作为本仓原创贡献",
+        "GitHub license=null(README 自称 MIT 但无 LICENSE 文件),叠加私有仓,任何抽取需先解许可",
+        "criticalThinkingFramework 仅为 prose 问题清单,Sage D06-11/D07-03 已在 DESIGN 覆盖其概念,机制不新增"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/WP-Agent",
+    "name": "WP-Agent",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "56d8d3694cf07994a039da5b6021f1769e6261ae",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "reference",
+      "level": "context",
+      "capability_edge_count": 3,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE"
+      ],
+      "blockers": [
+        "真人素材与 ZYT 私有案例不可分发：cases/zyt-2026-10-16/、docs/cases/zyt-2026-10-16.md 被 validate_public_repo 列为私有元数据，var/ 媒体 Git 忽略，无可公开样本带入 Sage",
+        "上游方法归属约束：skills/NOTICE.md 与 LICENSE.nuyoah 声明 15 个 skill 派生自 nuyoah-ai-works/nuyoah-xiezhen-prompt v1.1.0（MIT），任何引用必须保留归属与许可声明",
+        "运行证据缺口：README 自述真实 Provider、自动视觉 QC、OpenAI live smoke 未验收，Fake 校准图不等于写真质量验收，不能据其结论为 Sage 定门禁阈值",
+        "业务语义无映射：主题目录 41 主题／8 组合（T01–T40 YAML）与构图/神态合同是写真美术资产，跨境经营域内无对应消费者"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/adk",
+    "name": "adk",
+    "bucket": "C3-license-or-pii-blocked",
+    "source_revision": {
+      "head_sha": "b7eb713db3668d6afb3d69dc8e7a11b5cf7f54b2",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T2",
+      "verdict": "contribute",
+      "level": "candidate",
+      "capability_edge_count": 12,
+      "candidate_edge_count": 3,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "MOCK_ONLY",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "L0 isolation: private/license/PII gate unresolved",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "BRAND_BOUND",
+        "MOCK_ONLY"
+      ],
+      "blockers": [
+        "仓库无 LICENSE：gh api repos/zjgulai/adk 返回 license:null，git tree 1194 条目中无 LICENSE/COPYING，仅 .agents/THIRD_PARTY_NOTICES.md 覆盖第三方 skill；逐字复制 schema 或脚本需作者书面许可",
+        "品牌专属边界：ref/catalog/case-packs/momcozy-m9-us/ 与 ADR-020/022/023/024/025-028/039 为 momcozy M9 US 案例实例，只能取字段词汇与判定语义，值不得入 Sage",
+        "合成边界：companion 侧 schema 硬编码 input_class const synthetic、side_effect const none、environment const isolated_sandbox、authorization_ref const ADR-060；落地前必须参数化，否则抽取物在 Sage 环境恒不成立",
+        "F2 live 侧无实现证据：AGENTS.md:9 记录 F2 live 仍 0/3、provider_attempt_count=0、F3 在 companion/ 正面实现为 0，故 provider/live 相关论断按 self-reported 处理，不进 verified",
+        "无 remote 且 2026-10-08 基线提交 50ac6b6 后 25 天无提交（AGENTS.md:9），DEC-7 未裁定；抽取窗口若晚于作者下一轮重构，版本身份即失效",
+        "服务端 kg_extraction 因 provider 429 停摆（AGENTS.md:8），adk 只完成本体 apply 未成图谱，其记忆层资产只能取指针索引与空间隔离做法"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C3 rejection card",
+      "next_action": "owner authorization + D-63 three-check + D-78 clean-room rewrite required before any extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/ai-nlp-voc",
+    "name": "ai-nlp-voc",
+    "bucket": "C3-license-or-pii-blocked",
+    "source_revision": {
+      "head_sha": "a103c8e6853b522ce62047c4212df16ed1f5f0ae",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T1",
+      "verdict": "contribute",
+      "level": "candidate",
+      "capability_edge_count": 17,
+      "candidate_edge_count": 4,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "PII_UNSTRIPPED",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "MOCK_ONLY",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "STALE_SOURCE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "L0 isolation: private/license/PII gate unresolved",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "PII_UNSTRIPPED",
+        "BRAND_BOUND",
+        "MOCK_ONLY",
+        "STALE_SOURCE"
+      ],
+      "blockers": [
+        "license：gh api 返回 license=null（无 LICENSE 文件），src/ 代码并入 Sage 前必须先澄清所有权/授权；否则只能重写不能复制",
+        "brand-specific：src/voc_nps_service/core/labeler.py:59-66 系统提示硬编码“Momcozy 母婴电商 VOC 打标引擎”；reddit 来源为“7品牌目录”；release.py:268 显式排除 'L0-BRD-' 品牌前缀——只可抽机制，不可外流品牌 prompt/字典内容/竞品名单",
+        "pii + 真实经营数据：fact_voc_raw≈8.9M / voc_labeled≈6.2M 为客服工单(zendesk 4.77M)、Amazon/亚马逊评价/trustpilot 等真实客户声音（PII+客户 KPI）；数据集不入库不抽取，只抽已脱敏算法/门禁",
+        "production-not-verified：全仓证据等级 ≤ L2（release.py:264 fail-closed）；生产数字为 2026-08-10 快照，与 2026-09-30 只读核对 2.72M/2.71M 口径不一致且未推断；SPU-VSI 真实双窗口回放 blocked（163.2万=合成）；v7.6 canary 仅 10 例不足质量结论；ACK/部署 G0 blocked——不得声称生产可用",
+        "stale-history：releases/ 并存 v6.3/v6.4/v6.5.1/v7.2/v7.4/v7.4.1/v7.5/v7.5.1/v7.6；release.py:14 DEFAULT_RELEASE_ID 仍指 v7.4 而 deploy manifest 已 v7.6（DECISIONS_PENDING D-03 待裁），抽取前必须核对当前运行态与历史归档，避免带入旧口径"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C3 rejection card",
+      "next_action": "owner authorization + D-63 three-check + D-78 clean-room rewrite required before any extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/audit-content-agent",
+    "name": "audit-content-agent",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "493bab2824e059fd8eb6552e11c1ef09cdab15b9",
+      "license_spdx": "Apache-2.0",
+      "private": false,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "archive",
+      "level": "none",
+      "capability_edge_count": 0,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "STALE_SOURCE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "STALE_SOURCE"
+      ],
+      "blockers": [
+        "除 LICENSE 外无任何文件,无资产可取证或抽取",
+        "仓库仅有单条 Initial commit、无历史、无分支/标签,对标价值也缺失"
+      ]
+    },
+    "verdict": {
+      "contribution": "archive",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/audit_brand_content",
+    "name": "audit_brand_content",
+    "bucket": "C3-license-or-pii-blocked",
+    "source_revision": {
+      "head_sha": "6a9a803b5abdec4cf8bb08de348262e429d2a145",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T1",
+      "verdict": "contribute",
+      "level": "candidate",
+      "capability_edge_count": 12,
+      "candidate_edge_count": 4,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "PII_UNSTRIPPED",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "MOCK_ONLY",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "STALE_SOURCE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "L0 isolation: private/license/PII gate unresolved",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "PII_UNSTRIPPED",
+        "BRAND_BOUND",
+        "MOCK_ONLY",
+        "STALE_SOURCE"
+      ],
+      "blockers": [
+        "许可：仓库 private，gh api repos/.../license 返回 404，tree 内无 LICENSE/THIRD_PARTY_NOTICES/NOTICE 文件。任何机制/代码/Skill/契约抽取前须仓主明确授权范围与许可证，否则不能并入 Sage。",
+        "brand-specific：判定规则库（T2.1.1.milk-supply / T3.2.expert-endorsement 等 21 条品线规则）、语境守卫 85 条 + 白名单 30 词表、Momcozy 真实投放语料（base/README.md 与 skill §五：291 条存量 289 条为吸奶器品线、$43,061 全量 / $15,747 无文案投放、13,834 张位图）、飞书 MAIN_BASE app id（sync_rules.py:98）均为 Momcozy 品牌法务/经营资产。只可抽机制/契约/校验器，规则正文、词表与语料不可迁移。",
+        "pii：.audit/daily/*.json 台账含真实飞书 oc_ 群 id、逐条 inbound/outbound 消息计数与判定记录（2026-11-24-metrics.json:14-38）；report/receipt 账本含当时真实决定。Sage 接入前须脱敏，且确认这些不是合成夹具。",
+        "生产未验收，不得由本卡推高：README.md 明示「准确率类指标仍在持续评估中、不引用未经复核的数字」；内容合规审查/SKILL.md §五 列 catch_all 54.6%、品线维度未启用（24 规则无 product_lines）、语境守卫 85 声明仅 46 接线、只在吸奶器语料验证过。本卡所有 candidate 仅指「可作该能力实现素材」，不代表生产可用。",
+        "判定内核不在此层：真正产 verdict 的引擎在 research/governance/skeleton/judge.py，base/ 只是其前的统一契约/适配层（base/README.md:42-43 明确「引擎代码本轮不动」）。抽取对象是契约/状态机/校验器/账本，不是端到端可跑的判定引擎；decision_table.py 上游 judge() 依赖的法规词表为法务所有。",
+        "功能重叠：D03-01 / D06-06 / D08-10 / D02-06 主体在 Sanbao、sage_workflow、audits；D07-02 / D06-04 / D09-09 主体在 BOS（audits 卡已声明）。本仓是「内容合规判定」场景的平行工程实现，统一引用既有主卡，禁止重复抽取。",
+        "历史漂移：仓最后推送 2026-12-15，但守衡主进程按长期停令已关闭（agent-skills/registry.json $note、AGENTS.md §2.7、PMO/shouheng-state/stop-lock），部分台账/回执处停跑态。Sage 接入前须确认所抽机制仍是当前版本、未被停令冻结。"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C3 rejection card",
+      "next_action": "owner authorization + D-63 three-check + D-78 clean-room rewrite required before any extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/brand-agent-data-lake",
+    "name": "brand-agent-data-lake",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "5bc6a5e99e827e3d11ce37823f8613f174a3daaa",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T2",
+      "verdict": "contribute",
+      "level": "supporting",
+      "capability_edge_count": 8,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "PII_UNSTRIPPED",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "STALE_SOURCE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "PII_UNSTRIPPED",
+        "BRAND_BOUND",
+        "STALE_SOURCE"
+      ],
+      "blockers": [
+        "硬编码凭据：Brand_Data_Lake/scripts/action_agent_cx.py:15 的 LLM_API_KEY 默认值是 35 字符 sk-… 实义字面量（非占位符），已提交进私有仓。抽取前必须吊销/轮换，该文件禁止复制。",
+        "PII：85 个 voc/dtc/lowstar.csv 表头含 reviewer_name、reviewer_location，CX_ACTION_QUEUE_MOMCOZY.md:14 出现真实客户名（JACOB）；另有 2.6 万级社交语料。只能抽方法/契约，数据一律不入库。",
+        "与 Sage 边界冲突：scrapers/base.py:2-10（playwright-stealth + 随机 UA/viewport 绕反爬）与 main_pipeline.py:374-383（DuckDuckGo 被拦后改打 Bing HTML）属非官方源抓取；main_pipeline.py:370-373 _is_official_creator 仅做品牌名子串匹配。若登记必须标为只读不可信源，且不得进入 D08-03 策略门禁的写路径。",
+        "台账口径不可信：update_all.py:41,59,62,65,68,80 共 6/15 个 Task 的命令是 print('… placeholder')，而 :96 将其计入 ok、:144 汇总为成功；scrape.yml 实际位于 Brand_Data_Lake/.github/（git tree 根目录无 .github）→ GitHub Actions 永不触发。README 的「一键自动化增量更新体系」属自述。",
+        "口径矛盾（stale-history）：质量分 README 徽章/CLAUDE.md:41 = 0.930 vs DATA_DICTIONARY.md:311/319 = 0.686/0.727；DTC 差评规模 README 16,467 vs CLAUDE.md:39 1,691。任何数字结论须回到文件实测，不得引用仓内汇总。",
+        "结构缺陷：同一品牌目录两处并存（根目录 11 个 Brand 目录各 8 个知识文件 + 58.8MB 的根 Momcozy/，与 Brand_Data_Lake/<Brand>/ 下 755-1380 个 SKU 文件），且脚本 ROOT 推导互不一致（action_agent_cx.py:13 parents[1] vs media_analyzer.py:39-40 parents[2]、update_all.py:19 硬编码 /usr/bin/python3、日志含 /Users/lute/… 绝对路径）。抽取须按文件逐个搬，不能整目录迁移。"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/business-insight-hub",
+    "name": "business-insight-hub",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "89909bcad64926e4959e16eb34b2eeb9ab8d5cdc",
+      "license_spdx": "MIT",
+      "private": false,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "archive",
+      "level": "none",
+      "capability_edge_count": 0,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "MOCK_ONLY",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "BRAND_BOUND",
+        "MOCK_ONLY"
+      ],
+      "blockers": [
+        "无 LICENSE/NOTICE/CITATION：仓库根仅 .gitignore/AGENTS.md/README.md/app/assets/docs（本地 find 与 gh api contents 一致），代码、研究文本、图表、案例图片均无授权，抽取在许可层即被阻断",
+        "公开仓库基础设施泄露（须先脱敏再谈任何复用）：远端 AGENTS.md:69 生产服务器 ubuntu@101.34.52.232、:17 SSH key 文件名 ai_video.pem、:47 Let's Encrypt 证书路径、:76 起同机 ai_video_*/voc_superset/voc_bi_pg 容器清单；README 自身禁止公开记录 IP 却未约束 AGENTS.md",
+        "证据不可追溯：docs/motherbaby_ai.agent.final.md 实测 308 个 [^NNNN^] 标记（unique 162、最大编号 1144）、0 条脚注定义、0 个 URL、无参考文献节；7 个 motherbaby_ai_sec0*.md 章节 URL 数全为 0；25 个 md 中仅 dim01/dim03/wide04 带链接（合计 184 处）且为各文件私有编号，无全局 registry",
+        "站点数字为页面内 const 硬编码（app/src/pages/Market.tsx:48 frameworks 块及 marketSizeData/dataGridStats），无数据契约与来源绑定，属 mock-only，不得支撑 verified 或进 D06/D09 数据面",
+        "品牌专属：docs/info.md:3「品牌调性参考：Momcozy」；五大概念方案（HeartbeatCocoon/DadQuest/SafeBox/WarmMom/FamilyBridge + NurtureLink）与 app/public/cases-*.jpg 第三方品牌图构成商标/背书风险，README 自述不代表合作或商标授权",
+        "高风险行业文案无核验：产后抑郁率、EPDS 降分、COPPA 罚款额、FDA 路径等医学/法规/财务数字在仓内无一手来源，README 明确「没有逐项完成事实核验、临床验证、法规批准」",
+        "无任何自动化校验：app/package.json scripts 仅 dev/build/lint/preview，无 test；引用完整性、broken-link、可访问性均无门禁"
+      ]
+    },
+    "verdict": {
+      "contribution": "archive",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/data_achieve",
+    "name": "data_achieve",
+    "bucket": "C3-license-or-pii-blocked",
+    "source_revision": {
+      "head_sha": "2cd18a73240a08ae4a88fd94731e2bf9767550be",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T1",
+      "verdict": "contribute",
+      "level": "candidate",
+      "capability_edge_count": 20,
+      "candidate_edge_count": 5,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "PII_UNSTRIPPED",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "STALE_SOURCE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "L0 isolation: private/license/PII gate unresolved",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "PII_UNSTRIPPED",
+        "BRAND_BOUND",
+        "STALE_SOURCE"
+      ],
+      "blockers": [
+        "license（硬阻断）：远端 main 全树无 LICENSE / COPYING / NOTICE（实测 tree 无匹配文件），且本地 README.md:204 明确「不能将代码、文档、fixture 或第三方数据推断为已获得开源复制、修改或再分发许可」→ 只能按规格重写或先取得权利人许可，禁止代码/文档逐段搬运。",
+        "仓为 private（owner=zjgulai，visibility=private）：Sage 侧引用需单独授权同步，外部贡献者不可复现证据。",
+        "品牌专属 + PII + 真实经营数据：voc_pipeline/artifacts/run-20261029(-v2)/ 与 tools/insight-report/ir_impl/input/ 是真实抓取产物（voc-research-charter.json 含 brand=Momcozy、parent_asin=B0H8LVJ81X、target_child_asin=B0HC2FG4QC、US 市场、2024-01-01~2026-10-29 窗口；canonical-records.jsonl 747KB / occurrences.jsonl 518KB 为 Reddit/Amazon/TikTok 消费者原文），README.md:173 亦自述 RawRecord 保存作者标识/用户名/昵称/正文；calibration/blind-sample.jsonl 同属真实语料。这些数据不得作为 Sage 数据资产抽取，只可抽方法与 schema。",
+        "执行网关未强制：tool_catalog/models.py:25-41、:52-57 自证「2026-10-15 侦察证实多数执行接口当前不校验身份」，POST /api/quick-collect、/api/tasks/{id}/run、/api/sources/{id}/enable 无鉴权依赖，匿名调用被当作 demo workspace 业主，ToolAuthorization.enforced 默认 false → 该仓的门禁是「声明+审计」而非强制，不能直接当 Sage D08 门禁基线。",
+        "fixture-only 边界：services/workflow_execution/__init__.py:1 自述「Fixture-only workflow execution boundary.」，action_gate / action_authorization / state_machine / shadow / budget 全挂在 fixtures/fixture-{primary,shadow}-v1.json 上，且其 docstring 明确是 fixture slice → 双层状态机、影子对照、动作门禁在真实执行路径未证。",
+        "provider live 可用性未证：README.md:52-67 对 GitHub/网页/RSS/TikHub/Apify 标注「本轮未调用」，YouTube/Reddit adapter 仅规划 fixture_replay（provider_call=false），无 live client；TikHub/Apify 直接吃环境级凭据且缺 per-run approval receipt。",
+        "本地快照落后约 4 个月：HEAD 7f35a4b(2026-08-14) vs 远端 pushed 2026-12-12，605 → 2047 文件；scheduler/signal/collector 等仍取自本地快照的行号必须在远 HEAD 复核后才可提交（已在对应 capability 的 risk 上标 stale-history）。",
+        "采集器外访批准面存在硬上限且未满足：docs/standards/collection-outbound-safety.md 记录每 collector 仅允许 1 条 grant、hosts≤5，而 2026-10-18 实测待批主机 public_feed 21 个、generic_web 7 个 → 无法一次全批，抽取该保护电路时必须同时改造成分批语义，否则照搬会把 Sage 卡死。"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C3 rejection card",
+      "next_action": "owner authorization + D-63 three-check + D-78 clean-room rewrite required before any extraction"
+    }
+  },
+  {
+    "repo": "yueguz-jojo/data_vision",
+    "name": "data_vision",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "e98d924b1c95f2c0dad365d48a432d991becc83e",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "reference",
+      "level": "none",
+      "capability_edge_count": 3,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE"
+      ],
+      "blockers": [
+        "license：gh api repos/yueguz-jojo/data_vision → license=null，package.json 亦无 license 字段，且仓库 private；任何源码移植都缺授权基础，仅思路可读。",
+        "coverage：D02-01/D02-02/D04-06 三锚点在 t1-cards-final.json 中已分别有 3/3/2 个 candidate 级供源仓，登记本仓为贡献属重复计数。",
+        "架构前提缺失：无用户认证与租户隔离（docs/PRODUCT.md:202 用户认证 ⏳ 未实现），D01 企业租户/数据驻留约束无法对接。",
+        "quality 半边未接线：质量规则三表（src/lib/db/schema.ts:246/258/271 quality_rule_templates/dataset_quality_rules/quality_check_runs）存在但 PRODUCT.md:198 自述「规则质检仍未接入」，不构成 D06-11 供能。",
+        "runtime 未自证：scripts/smoke-e2e.sh 需本机 docker compose 栈，本次只读取证未执行；端到端贯通仅 docs/CHANGELOG.md:21-31 自述。",
+        "版本漂移：docs/PRODUCT.md:3 标 v0.3.0 / CHANGELOG 已到 v0.3.2，package.json 仍 version=0.1.0、name=\"projects\"（Coze 生成脚手架痕迹，README 主体亦为通用 Next.js 模板，非本仓价值所在）。"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/deep-thinking-mode",
+    "name": "deep-thinking-mode",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "dcea5717cecde4db4e2e232b31f17e82b11693d1",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T2",
+      "verdict": "contribute",
+      "level": "supporting",
+      "capability_edge_count": 10,
+      "candidate_edge_count": 2,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "STALE_SOURCE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "BRAND_BOUND",
+        "STALE_SOURCE"
+      ],
+      "blockers": [
+        "版权阻断（决定抽取边界）：远端 main 现已提交 `ref/`（z-library/1lib 命名的《100+思维模型合集》《麦肯锡结构化战略思维》《万物皆模型-100个思维模型》等 PDF/EPUB/MOBI）与 `data/`（约 2789 篇原始公众号 Markdown），.gitignore 的 `/data/*`、`/ref/` 规则未能阻止既有跟踪；任何把模型正文或派生提示词并入 Sage 知识库/技能库的路径必须先逐条授权核验，否则污染源进入商业产品",
+        "残留回归已存在：`knowledge/models-v1-archive/` 402 个跟踪文件里 28 个仍含 mp.weixin.qq.com 原文 URL（sanitize 门禁只覆盖 models-v3 与 site/docs，实测这两处命中 0）；抽取时须显式排除 v1-archive，并把残留 check 一并搬走",
+        "本地取证偏旧：本地 HEAD b5b3773=2026-09-01（分支 codex/xmind-g4a-performance-20260901），origin/main=2026-08-30，而远端最后 push=2026-12-05、体积 420MB（本地 154MB）；近 3 个月新增实现不在本卡证据内，落地前需按 exact HEAD 复核",
+        "只读取证约束：未执行 `npm ci`/`npm run release:check`/`npm test`（工作流禁止运行项目），全部 status=verified 指源码与既有测试断言的事实核验，不指本会话实测通过；manuals/CAPABILITY_MAP.md:86 亦自述生产验证器「本候选尚未在生产执行」",
+        "品牌与部署耦合（brand-specific）：域名 xmind.lute-tlz-dddd.top 与 Pages 镜像、`172.20.0.1:18888` origin、compose/Nginx 模板、`com.lute.artifact.sha256` 标签、「东方纸雕纪念像 V2 + 十三位历史女性导师」视觉层均为该产品专属；deploy/ 只可借 Dockerfile 的 digest 固定 + 非 root + 只读 FS 加固写法",
+        "体量与规范冲突：tools/lib/clean-run-store.mjs 单文件 4,920 行（远超 /pray/AGENTS.md 的 500 行标准），抽取需先拆薄；knowledge/ 5,889 个含中文名 JSON 使清单易失真，.gitignore 还残留未替换的模板占位符 `{{pkgetc}}/`"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/hermes-skills",
+    "name": "hermes-skills",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "3eacc8d3eaec60d91a6e7a29ce09b94a00139dde",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "archive",
+      "level": "none",
+      "capability_edge_count": 0,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "MOCK_ONLY",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "STALE_SOURCE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "BRAND_BOUND",
+        "MOCK_ONLY",
+        "STALE_SOURCE"
+      ],
+      "blockers": [
+        "品牌专属锁定：docs/momcozy_context.md 全文 + docs/case_template.md:9「唯一业务背景」+ :41 禁止泛化案例，抽取任一模板都会连带破坏其成立前提",
+        "mock 数据：CASES.md 与 workflow README 的 output JSON（TAM €19.7M、ACoS 28-32%、viability_score=green 等）全部是硬编码虚构值，无可运行入口可产生真值，故不可支撑任何 verified",
+        "零实现：git/trees/main?recursive=1 全量 706 blob 中 .py/.ts/.js/.json/.html 命中数为 0，而 workflow/01_new_product_launch/README.md:301 仍写 python workflow/01_new_product_launch.py —— 文档指向不存在的产物",
+        "license：约 300 个 skill 目录为 Anthropic Claude 用例逐字改名翻译（48 个 ≥6 连词散文式目录名），frontmatter 作者改写为 author: hermes-ai，仓库无 LICENSE 文件，上游出处未保留",
+        "stale-history / 索引不可信：docs 内 created: 2025-01-16 早于仓库创建日 2026-05-03；三处技能总数自述矛盾；docs/HERMES_SKILLS_CATALOG.md 正文含乱码（如「守装淡断」「高吞出执行」）并列出仓库中不存在的类目",
+        "与 Sage 已有能力重复且更弱：skill 卡生成与治理在基线仓已有带锚定的实现，本仓无 SHA 锚定、无版本真相源、无漂移门禁，不构成增量"
+      ]
+    },
+    "verdict": {
+      "contribution": "archive",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/hot-article-csrf-r2-builder-20260809",
+    "name": "hot-article-csrf-r2-builder-20260809",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "88a8b5100aff541339ea8e40ce9fae6100e85018",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T2",
+      "verdict": "contribute",
+      "level": "candidate",
+      "capability_edge_count": 8,
+      "candidate_edge_count": 2,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "PII_UNSTRIPPED",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "PII_UNSTRIPPED",
+        "BRAND_BOUND"
+      ],
+      "blockers": [
+        "许可：gh api repo.license=null，全仓无 LICENSE/NOTICE 且为 private 仓 → 任何逐行移植都缺授权基础，只能按其语义重写；68MB 中 3 份 hot_article-rc-*.tar.gz（各 23–25MB）为产品源码归档，本卡未解包（只读约束），其产品侧逻辑不在本卡结论范围内。",
+        "证据不可复用（实测）：成功 run 31304492434 / 31306204166 的 artifacts 现 total_count=0，run 31472361478 的 logs 返回 HTTP 410 Gone。Browser-R1 那套「下一阶段按精确 artifact 名 + run_id 下载上游证据」的 handoff 在保留期外直接不可复现 → Sage 若采用该模式，跨工单交接必须落不可变证据存储（claim-check），不能沿用 CI artifact。",
+        "R4B-1 内容寻址验证器只被证明会拒绝：attempt-1 因 git 改写 mode（0444→100644）失败，Retry-1 run 无 job 记录即失败，接受路径在本仓无任何成功记录 → 该 envelope 校验器的正向通过结论不可 verified，抽取必须自带夹具重写并跑通。",
+        "凭据与网络字面量内联：run-csrf-r2-builder.sh:491-521 把 POSTGRES_PASSWORD / SECRET_KEY / COOKIE_DOMAIN 作为字面量写入提交脚本（同仓较新的 r4b1:576-577、browser:294-295 已改为 secrets.token_urlsafe 运行时生成）→ 抽取一律以新写法为准，旧段不得带入。",
+        "品牌/产品专属：redbook.lute-tlz-dddd.top、NEXT_PUBLIC_* 四键、喵溺 品牌串（run-csrf-r2-builder.sh:620、browser 脚本:420-432），以及零账本断言里的 12 张业务表名（users/topics/creation_sessions/content_blueprint_versions/output_mode_decisions/production_branches/production_jobs/artifact_manifests/preflight_runs/publish_packages…）全属 hot-article 产品，Sage 侧必须换成自身对象模型。",
+        "钉定版本已过期约 4 个月：Trivy 0.69.3、python:3.12-alpine3.23@sha256、Chrome for Testing 145.0.7632.6/revision 1208、fonts-noto-cjk 20230817+repack1-3、ubuntu-24.04 runner → 抽取需重钉并重跑。"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/kb-nativo",
+    "name": "kb-nativo",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "92342e53983221bbeff0c58d8500511023156b7e",
+      "license_spdx": "MIT",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T1",
+      "verdict": "contribute",
+      "level": "candidate",
+      "capability_edge_count": 10,
+      "candidate_edge_count": 2,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "THIRD_PARTY_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "PII_UNSTRIPPED",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "THIRD_PARTY_LICENSE",
+        "PII_UNSTRIPPED"
+      ],
+      "blockers": [
+        "KB 内容（org-design/roles AGT-001~050、scenarios SCN-001~020、eight-stage STG-01~08、value-streams、glossary）是 D-61 基线方法论的下游渲染，标识符逐字对齐 STG/FLOW/AGT/SCN/Emergency Guard/Role Release Bundle，来源为 AI组织变革 + Native-ai-organ/mas_router_method。抽取时只能取『引擎 + 卡片/QA/图谱 schema 形态』，禁止把这批方法论内容当新能力重复蒸馏（会造基线重复）。",
+        "retrieval.py 的 tokenize + BM25Index 为 YesIamGodt/knowledge-pipline MIT vendored（文件头 L3-4 自述），不可作为原创 IP 声明；抽取须保留来源与许可标注。",
+        "MCP 合规修复（isError 错误码族、Host/Origin DNS-rebinding 边界）按 docs/MCP-DELIVERY-REPORT.md §2 处于『工作树未提交』状态，仓库 HEAD（pushed 2026-12-12）与公网实测行为可能不一致，采信 deployed 行为前须确认修复已合入并部署。",
+        "公网端点实测数字（协议 2025-06-18、514 chunks、184n/840e、5 工具）与 Sage.app 桌面 C05 联调均为报告自述，本次审查未独立 curl 生产端点复核（§7 C05 标注未运行）。",
+        "experience/ 区与知识库正文绑定 Nativo/咨询场景，非通用；仅 mechanism 可迁移，种子语料不可直接当 Sage 资产。"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/lute-ai-company-agents-dist",
+    "name": "lute-ai-company-agents-dist",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "b22a39adcbc6469dc6821cce56422fd1d14f677d",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "reference",
+      "level": "context",
+      "capability_edge_count": 3,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "THIRD_PARTY_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "THIRD_PARTY_LICENSE"
+      ],
+      "blockers": [
+        "许可不明：仓内无 LICENSE（gh api repo.license=null），而 184/184 条 manifest.source 均以 vendor/agency-agents/ 开头，persona 正文属第三方 vendored 内容，复制入 Sage 资产有许可风险",
+        "非权威源：真正的生成规则、overlays/、vendor/ 源都在 lute-ai-company-control-plane，本仓 README.md:4-5 与 AGENTS.md:3-4 明示手改会被 CI 拒",
+        "无经营语义：档内只有 frontmatter(name/description/mode/color)＋人格化提示文本，无指标口径、无工具/连接器绑定、无数据与回执，不构成 D04 能力包的 verified 证据",
+        "停更：约 6 个月无变更"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/lute-ai-company-business",
+    "name": "lute-ai-company-business",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "24f815446c9c73a06dc79263240892f3bef77135",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "contribute",
+      "level": "supporting",
+      "capability_edge_count": 3,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "MOCK_ONLY",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "BRAND_BOUND",
+        "MOCK_ONLY"
+      ],
+      "blockers": [
+        "许可与授权：gh api repos/zjgulai/lute-ai-company-business → license=null（无 LICENSE），visibility=private；AGENTS.md:6 规定「本仓任何内容不得未经 public allowlist exporter 与安全测试拷入公开审计仓」。任何抽取前必须取得仓主书面授权并走脱敏导出，不得直接复制文件。",
+        "机密数据禁出：projects/momcozy-site-audit/m1/data/momcozy-real-kpis.json 为真实 135 天窗口经营数据（月 UV 44.42M、CVR 0.88%、AOV $119.13，源=Lute Excel 独立站流量与转化监控分析.xlsx），models/momcozy-roi-model.json 输出 $6.35M–$32.80M，reports/momcozy-site-audit/internal/2026-05-17/{index,metrics,forensics}.html（170638/174924/78278 字节）为内部权威报告——一律不得进入 Sage 任何公开或跨租户资产。",
+        "证据链不可复现：assets/cos-manifest.json 的 104 个对象全部 status=pending_upload（远端未证实），且 build_cos_manifest.py:11-17 的 7 组 glob 目录（images/、images-v2/、momcozy-image-benchmark/、momcozy-recon/、review-screenshots*/、*.xlsx、pdp-screenshots/）在 git tree 中不存在；images-v2-final/*.jpeg 是 131 字节 LFS 指针（真身 350,958 字节在 LFS/COS，见 .gitattributes:1）。只能验证机制，不能验证正文。",
+        "移植前必修的静默放行缺陷：tests/test_data_governance.py:83 使用 expected <= represented（清单多余条目不报错），:93-95 用 if path.is_file() 包裹 sha256/size 校验（文件缺失即跳过）→ 指向不存在文件的 manifest 照样通过 CI。按原样移植会让 Sage 的 Claim-Check 引用被空清单蒙过，必须先改为 fail-closed。",
+        "nurtureloop 不可作为能力证据：projects/nurtureloop/m1/【PRD】NurtureLoop-M1.md:34,195-197,250 明示「静态 CSV 驱动、不接真 API、M1 mock」，data/orders.csv 为 ORD-10xx/CUST-5xx 合成行——其 5 维 schema 与三档归因方案（对应 D01-06/D09-04/D09-05）只能算设计样本，故未列入 capability。",
+        "时效过期：仓库最后推送 2026-06-04（距本次取证约 6 个月）；Step5-v2 法务报告自述有效期 60 天（至 2026-07-15）已过期，其 FDA 21 CFR/EPA FIFRA/CPSC 召回与平台类目结论必须重新核验后才能作为 B03 场景包依据。",
+        "同批证据存在多副本：projects/momcozy-site-audit/README.md 记明「legacy mixed repository 的重复报告副本刻意未迁移」，而 lute-momcozy-audit / lute-momcozy-audit-history / lute-momcozy-platform 三个 T3 仓持有同源审计内容——归档裁决须合并处理，避免同一证据重复抽取。"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/lute-ai-company-control-plane",
+    "name": "lute-ai-company-control-plane",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "f48c01735a22a298aaff69c5644c300167d54972",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "contribute",
+      "level": "supporting",
+      "capability_edge_count": 3,
+      "candidate_edge_count": 1,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE"
+      ],
+      "blockers": [
+        "无 LICENSE 文件（215 blob 中无 license/copying/notice），own code 未声明许可；抽取自有代码按同主内部资产处理，若引用 vendor 184 份 prompt 文本需保留上游 MIT 署名",
+        "渲染契约绑定 OpenCode（frontmatter mode: subagent、dept-*.md 命名、~/.config/opencode 安装位）——可迁移的是校验/门禁/原子切换机制，不是代码直放",
+        "本次 T3 只读取证，未运行 pytest；tests 断言与 CI 声明（.github/workflows/ci.yml）为作者自述通过，非实测",
+        "停更 2026-06-04，实现未跟进 Sage 现有 memory/DSH 契约，需按接口重写而非移植"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/lute-momcozy-audit",
+    "name": "lute-momcozy-audit",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "d4c5942facae7db4cb7cbac0696a0a667c8dab29",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "contribute",
+      "level": "supporting",
+      "capability_edge_count": 3,
+      "candidate_edge_count": 1,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "BRAND_BOUND"
+      ],
+      "blockers": [
+        "无 LICENSE 文件且 package.json 无 license 字段（私有仓，owner 与 Sage 同主，可内部抽取；任何开源/外发形态需先补许可声明）。",
+        "private-business 版数据禁搬：src/_data/public-cross-audit.json 180KB、sessions/*.json、competitors/*.json 含真实经营金额、KPI 与竞品名单；只允许抽 schema / scripts / docs。",
+        "品牌与宿主绑定需参数化：config/release-contract.json:4 requiredMarkers（路特 AI / Momcozy / 私密经营 / 真实金额）、scripts/uptime-monitor.mjs:20 DEFAULT_PUBLIC_URL、config/collection-routes-pdp-watchlist.json 的 13 条 Momcozy 路由、scripts/sync-session-snapshots.mjs:9-54 的中文指标叶名。",
+        "三个锚点主体已在别处：D06-06 以 Sanbao（candidate）为主、D01-03 以 BOS/GEO-Agent 为主、D02-06 调度与台账本体在 Sanbao；本仓只补片段，不得反过来当主线实现。",
+        "本次为只读取证（未 clone、未装依赖、未运行）：docs 内『npm test 通过 / test:e2e 28 passed / a11y 11 passed』属自述，未作为 verified 依据；verified 仅指实读到代码与其 CI 接线。"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/mind-agent-pi-beta",
+    "name": "mind-agent-pi-beta",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "e1d380b307bbc545c338f6e511b0f4e266f0fdfb",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T2",
+      "verdict": "reference",
+      "level": "context",
+      "capability_edge_count": 9,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "STALE_SOURCE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "STALE_SOURCE"
+      ],
+      "blockers": [
+        "license：package.json license=UNLICENSED、private=true；gh repos 元数据 license.spdx_id=null、visibility=private。无复制/衍生权，任何抽取只能凭公开设计重实现，不得搬运源码或语料。",
+        "domain-mismatch：核心资产（2286 张思维模型卡、13 认知章节 skill、13 历史导师人格、五状态推理链）是个人认知/学习训练内容，非经营业务能力，D01/D04/D07/D09 无对应，不可作为 Sage 知识或场景。",
+        "content-provenance：models/ 语料读起来像管理/财务教材与文献碎片（含作者书目引用），来源与授权未核实，即便取得许可也不可入 Sage 知识库。",
+        "spec-superseded：D06-09 本地检索仅 fts 单路径，Sage 基线为六路径 Hybrid RAG v4（SPEC-ONLY），本仓是子集而非补位。",
+        "self-reported-harness：盲测门禁/96 语料调优仅出现在 mind-router.ts:3、mind-safety.ts:3 注释；tools/pi-acceptance.mjs 与语料集不在本仓（gh tree 无 tools/），D10-07 门禁无法核实。"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/mkt53",
+    "name": "mkt53",
+    "bucket": "C3-license-or-pii-blocked",
+    "source_revision": {
+      "head_sha": "e18625da7704bf5a712d9dba83b0ff798222a025",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T1",
+      "verdict": "contribute",
+      "level": "candidate",
+      "capability_edge_count": 17,
+      "candidate_edge_count": 2,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "PII_UNSTRIPPED",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "STALE_SOURCE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "L0 isolation: private/license/PII gate unresolved",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "PII_UNSTRIPPED",
+        "BRAND_BOUND",
+        "STALE_SOURCE"
+      ],
+      "blockers": [
+        "无 LICENSE/NOTICE：gh api repos/zjgulai/mkt53 实测 license=null，README「许可与归属」节明确不推定代码/数据/报告/图片已获再分发授权 → 直接搬码进 Sage 主线前需 owner 授权确认。",
+        "品牌专属内容占多数：app/src/data/source-registry.ts 51 条条目与 app/src/data/market-insight-data.ts 是 Momcozy 母婴品类的真实经营口径（含 ERP 导出行数与 raw sha256），竞品清单（Medela/Spectra/Philips Avent/eufy/Willow）、品类 TAM/SAM/SOM、海关 HS 口径均不可泛化，只能抽 schema 与判定规则。",
+        "PII/机密泄露面：app/src/pages/users/ChannelInterviews.tsx:77-123 与 ConsumerInterviews.tsx 含渠道/消费者访谈原话（利润率、退货率、复购占比），app/scripts/data/build-erp-manual-release-review-batch19.mjs:31-44 的 forbiddenPatterns 里含一个真实中文人名与真实 ASIN；这些只能作为「清单形状」引用，值不得入 Sage。",
+        "后端未接生产：README.md:50-51 与 AGENTS.md 均标注 backend/ 为 local-only BE-07，identity/RBAC/snapshot/review/audit 仅在 fixture PostgreSQL 上通过；本卡 verified 指代码与本地门禁实读，不代表生产可用或已迁移真实数据。",
+        "快照落后现行版：本地 HEAD cead7b7(2026-07-29) vs origin/main e18625da(2026-11-02，含 vite/zod 升级与 overrides 收敛)，抽取前须重新 fetch 复核 app/ 侧行号；docs/reviews/ 下的部署与 cron 收据为 2026-07 时点证据（stale-history）。",
+        "阈值与常量硬编码环境：PRODUCTION_ORIGIN=https://mkt.lute-tlz-dddd.top、/opt/mkt53 路径、crontab 表达式、bundle-budget 与 coverage 90% 阈值均为本仓环境专属，抽合同时必须参数化。"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C3 rejection card",
+      "next_action": "owner authorization + D-63 three-check + D-78 clean-room rewrite required before any extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/ob_knodge_base_graph",
+    "name": "ob_knodge_base_graph",
+    "bucket": "C3-license-or-pii-blocked",
+    "source_revision": {
+      "head_sha": "93bde76cff7f365eb20485b9c7d8760bd60a9119",
+      "license_spdx": "CC0-1.0",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T2",
+      "verdict": "contribute",
+      "level": "candidate",
+      "capability_edge_count": 13,
+      "candidate_edge_count": 2,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "THIRD_PARTY_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "STALE_SOURCE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "L0 isolation: private/license/PII gate unresolved",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "THIRD_PARTY_LICENSE",
+        "BRAND_BOUND",
+        "STALE_SOURCE"
+      ],
+      "blockers": [
+        "租户/企业身份未落地：图谱 5793 Entity 中 0 个带 tenant_id，OIDC/OAuth2 verifier 未接入，X-API-Key 仍是开发路径（owner 在 30-元数据/scripts/README.md 自行声明）→ D01-02/D06-05 只能作契约与本地决策单元，不得作隔离证据",
+        "6 份 runtime contract 全部 lifecycle: draft 且 evaluation.last_run/pass_status: not_run → D08-10 只抽 schema 与校验器，不抽发布态",
+        "检索实测未过线：摘除考卷后 AB 臂中生产 rank_candidates（字段级哈希）任一命中@5=0.5、全部证据命中@5=0.0；gold-citation precision@1=0.666667 低于目标 0.9 → 不得作为 D06-09 的 RAG 主线实现移植",
+        "品牌与个人数据混入：999 个路径含 Momcozy/Elvie/Fraupow/Willow；gold-citation-v2 与 hybrid-retrieval-unseen-v1 的用例是母婴品牌问题；10-Projects/lute-career/getnote 含真实人名 → eval 用例与 relations.yml 节点必须重建后才可进 Sage",
+        "原创性边界：146 个 SKILL.md 属 vendored lute_skills_starlink 副本（本仓 classify_path 自判 raw_import），技能内容不作本仓供给面",
+        "抽取面须避开噪音：.obsidian/plugins（76 件、单个 main.js 最大 5.5MB）、books_weread（26 件）、40-Archives（918 件）、30-Resources（2115 件）不属治理资产",
+        "时效：last push 2026-09-27 约 11 周无维护，kg_visibility.py:51 的 owner 裁决绑定 2026-09-22 那次判定 → 抽取时按 stale-history 复核"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C3 rejection card",
+      "next_action": "owner authorization + D-63 three-check + D-78 clean-room rewrite required before any extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/platform-operations-wiki",
+    "name": "platform-operations-wiki",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "8820538ea5d0e2b430e3e53db93f57738cbd3d04",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T1",
+      "verdict": "contribute",
+      "level": "candidate",
+      "capability_edge_count": 14,
+      "candidate_edge_count": 1,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "PII_UNSTRIPPED",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "PII_UNSTRIPPED",
+        "BRAND_BOUND"
+      ],
+      "blockers": [
+        "全仓 93 知识对象均 status:review/freshness:watch（0 fresh/89 watch-overdue/3 expired-SLA），无任何 stable 正式知识，语料不可直接当 Sage 知识底座",
+        "回归不达标：792 收集/440 通过/292 失败，失败集中在 PM-28 real-index-append 与 inbox manual-conversion 两条治理链；README 明示本地自报回归回执'不具备 release 信任级别'，P6 release blocked",
+        "运行 profile=queue-no-send，未开放真实发送；P2 真实 custody copy/readback/restore 未授权，storage profile 尚余 10 项 Owner 决策",
+        "品牌专属：知识语料绑定 Momcozy/baby-and-maternity 竞品与真实品牌案例，Amazon ACOS/TACOS·TikTok SPS/NBFR 等平台口径与 creator 名单不可泛化",
+        "PII：90-monitoring-and-changelog/creator-outreach-priority-list 等含真实 creator 联系邮箱与外链，整段禁止抽取",
+        "PM-28 real-index-append 治理链超深嵌套（数十个 ...pm28_* builder/gate），属过度工程证据链，抽取价值低于维护成本"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/pmo",
+    "name": "pmo",
+    "bucket": "C3-license-or-pii-blocked",
+    "source_revision": {
+      "head_sha": "4bc8504988449c9772703391d216e58568e2dad1",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T1",
+      "verdict": "contribute",
+      "level": "candidate",
+      "capability_edge_count": 22,
+      "candidate_edge_count": 4,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "PII_UNSTRIPPED",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "STALE_SOURCE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "L0 isolation: private/license/PII gate unresolved",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "PII_UNSTRIPPED",
+        "BRAND_BOUND",
+        "STALE_SOURCE"
+      ],
+      "blockers": [
+        "品牌专属，参数化前不可抽取：gate_engine.py:31-41 的 TikTok Shop 美区 4 类凭证白名单 + 母婴/吸奶器医疗红线词表、seed.py 与 abi_feishu_agent_kit.py:41+ 的 14 专家名号（Emily/Clone/Vicky/GEO/Radar/守衡…）与 *.luteos.com 站点清单、seed.py:224/229 的 Momcozy Perplexity 5/5 竞品基线，全部绑死 ABI/Momcozy 单品牌。",
+        "真实经营数据不得进 Sage 正式资产：pr_all_in_one_analysis/metrics.json（飞书多维表 tbl* table_id、246/347/23 条记录数、/Users/lute/Project/pr-agent 本地路径）、si_all_in_one_ogsm_analysis/data/schedule.ndjson 1.18MB + content_requests.ndjson 111KB（真实排单/达人/内容明细）、seed.py:952 的 87M/635M CNY 止血造血金额。",
+        "PII 与凭据污染，抽取前必须清洗：gate_engine.py:132/167/212 与 models.py:136/184 把真实抽检人/负责人姓名硬编码进 judged_by 与 owner 默认值；automation_suite.py:24 与 deploy/cron-daily-morning.sh 硬编码飞书 spreadsheet token 字面量；docs/memory/memory_cards.csv 首行 source_ref 指向 `.claude/settings.local.json`（本地凭据文件被登记为记忆真源）。",
+        "关键数字未取真值：README.md §11 自述「全部基线 B1–B6 与 D 的具体数值尚未取得真实系统数据」「三个前置仍是 0 实现：9 主键 schema 落库、B-12 判定抽检、规则库覆盖」；OGSM 文档状态 draft-for-review。故口径/主键/门禁止损值属设计值，非生产实测，最高只能 candidate。",
+        "记忆系统运行态未独立验证：EXECUTION-REPORT.md §1/§3 的 46/46 canonical 卡、Library 10/10、Golden Query Top1≥0.70 10/12、9/9 测试全绿均为该仓自述；本次只读到脚本、CSV、YAML 与报告文本，未连 abi-pmo nmem 空间实测，也未在本环境跑其 unittest。",
+        "若作为参考实现须先修的自身缺陷：main.py:1162 `tok == PMO_PASSWORD` 非常数时间比较；automation_suite.py:69-71 探测外部健康接口时 check_hostname=False / verify_mode=CERT_NONE 关闭 TLS 校验；main.py:1380 注释自述 SQLite 会忽略 with_for_update，故「固定锁顺序防死锁」只在 Postgres 成立。",
+        "与 D-61 基线边界冲突：本仓的 14 专家矩阵 + OGSM 编排是单品牌 PMO 实例，不得成为 Sage D05 专家目录（3 MGT＋50 AGT）的第二真源；D03/D08 已有 audits 的事件溯源与执行网关，pmo 的 gate_engine 只能当独立参考实现，不能引入第二套状态机。",
+        "目录噪音：README.md 及多份 OGSM 文档非 UTF-8（GBK，需 iconv 转码）；归档历史/、lute_job_sum/（述职材料-Pray-20260701.md、Momcozy/melwater 竞品价值分析、opendesign 截图集）属个人职场与历史材料，蒸馏时整目录排除。"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C3 rejection card",
+      "next_action": "owner authorization + D-63 three-check + D-78 clean-room rewrite required before any extraction"
+    }
+  },
+  {
+    "repo": "yueguz-jojo/red",
+    "name": "red",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "2a1bc171192b1bd1e472ca0c2eada6bd5d407f13",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "reference",
+      "level": "context",
+      "capability_edge_count": 5,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "PII_UNSTRIPPED",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "MOCK_ONLY",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "STALE_SOURCE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "PII_UNSTRIPPED",
+        "MOCK_ONLY",
+        "STALE_SOURCE"
+      ],
+      "blockers": [
+        "无 LICENSE（gh api repos/yueguz-jojo/red 返回 license:null，592 项树内无 LICENSE/NOTICE），跨仓复用需 owner 明确授权",
+        "git 历史曾提交内嵌 API token（commit 2026-07-10T08:36:12Z、08:24:09Z）——禁止 clone 或取历史，只能取当前工作树指定文件",
+        "PII：data/kols.json、data/contents.json 为真实达人姓名/邮箱/账号 URL/合作费用；docs/数据地图.md:41 附近暴露内网 MySQL 地址 172.16.125.243 与库账号 red_remote，不得随文档搬运",
+        "src/lib/mockData.ts 存在，UI 展示数据可能为假数据，不能作为任何 verified 证据",
+        "取数字段矩阵自 2026-07-08 未更新，Meta Graph metric 名与 Apify Actor 输出字段会漂移，收编前须按当期官方文档复核",
+        "架构耦合 Coze 平台（.coze 模板 nextjs 0.0.14）＋ Windows 部署脚本（deploy.bat/*.ps1）＋ MySQL 单库，src/app/api 158 个路由无独立模块边界"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/report01",
+    "name": "report01",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "fea45faf1508fe6b18c08f5c5362a7d078a33865",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "reference",
+      "level": "context",
+      "capability_edge_count": 3,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "MOCK_ONLY",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "MOCK_ONLY"
+      ],
+      "blockers": [
+        "内部数据链为模拟：generate_mock_data.py:20-21 np.random.seed(42)/random.seed(42)，:235-255 落盘 mock_orders_latest.csv（1139711B），即 Week3 ratio/promotion/fpgrowth 全部产物的唯一输入；mock 结果不得作为 verified 证据",
+        "FP-Growth 链质量不足：week3 实跑 0 条关联规则；test_output/association_rules_20260226_224444.csv:3 consequent 出现重复项 MCP-002, MCP-002，support=0.001/lift=333 属噪声，需重建才可用",
+        "抓取合规未闭环：comprehensive_collector.py 全文无 robots.txt 或来源策略处理，:37-44 伪装桌面 Chrome UA，限速仅 :686/:714/:869 的 time.sleep；仓内留存第三方站点数据，抽取前需 ToS 评估",
+        "无授权：gh api repos/zjgulai/report01 返回 license:null，tree 中无 LICENSE 文件，visibility=private",
+        "文档与状态漂移：README.md:3 写 Week 3 待开始，而 04_工具输出/week4_delivery/ 与 commit 6864258 完成 Week 1-4 已存在；README.md:50 的核心报告路径在 HEAD 已迁至 archive/old_data/真实采集数据/",
+        "不可移植：generate_mock_data.py:220 硬编码 /Users/pray/project/Analysis_report/report01/... 绝对路径；无 CI（tree 中无 .github/）、无 packaging（无 pyproject/setup.py），run_all_tests.py 为 subprocess+print 型脚本而非断言测试"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/sage-asset",
+    "name": "sage-asset",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "52f72f25150fbdcf275e7769ff08b66317ea68a5",
+      "license_spdx": "Apache-2.0",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "reference",
+      "level": "context",
+      "capability_edge_count": 3,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "PII_UNSTRIPPED",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "STALE_SOURCE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "PII_UNSTRIPPED",
+        "BRAND_BOUND",
+        "STALE_SOURCE"
+      ],
+      "blockers": [
+        "pii：专家手机号存在于 answers/*/tmp/*.py 与 answers/*/tmp/form_extra.json（CLAUDE.md:26、docs/retro/2026-11-28-24h-retro.md:83 自述；抽样 answers/7709037500568768299/tmp/form_extra.json 实测命中 1 个 11 位 CN 手机号格式）——引用任何 tmp/ 或答案包内容前必须脱敏",
+        "brand-specific：1170 个包共用虚构品牌宇宙 answers/_shared/BRAND_BIBLE.md（棉朵 BloomBaby / 朵芽 Dooya Cross-border，Amazon US-EU、Shopify、TikTok Shop、Mercado Libre 渠道矩阵），且参考包内含平台旧禁词 朵芽/Dooya/乐购优品（SKILL.md:40）",
+        "抽取入口已在别处：方法论归属 sage_workflow/under_review_skill/xpert-wave-runner/，本仓再开抽取即与 T1 卡重复计数",
+        "stale-history：题量口径五处不一致（README 402 / index 875 / 表体 1170 / wave_plan 766 / BRAND_BIBLE 399），README 状态看板停留在 2026-11-20（已提交 7 题）而 retro-24h:17 已记 12 题、仓库 pushed 2026-12-05",
+        "非工程项目：languages 报 Python 72MB，但 1982 个 .py 绝大多数是每题自产的 answers/<tid>/tmp/gen_data.py 与 tmp/archive 留档，不构成可复用代码资产（.py 分布于 answers/ 与 tmp/，scripts/ 仅 3 个文件、build/ 为一次性组包脚本）"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/sgcs",
+    "name": "sgcs",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "63a501dfc22ef43bb875fe97d72425fb49f1e19b",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "reference",
+      "level": "context",
+      "capability_edge_count": 3,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "BRAND_BOUND"
+      ],
+      "blockers": [
+        "仓内含未公开公司财务与经营数据（IPMS/ref/2025vs2024Momcozy北美现状.md:10-13 销售额 31.05亿、毛利 7.11亿；各阶段报告含预算/NPV/IRR/KPI），任何抽取必须先去数字化，只留结构",
+        "宣称的数据资产不在 git 内：.gitignore 排除 *.xlsx/*.csv 与 data/inner_raw_data|out_raw_data|output_ana_data，languages.json 仅 Python 14328B，87,672 条 VOC／702 行宽表／190万行订单明细均不可核验",
+        "方法论未经验证：竞品 VOC 采集执行表截止 2026-04-20，但 out_raw_data/ 为空、无 6 个 SQL 结果 CSV、无 40_deliverables/，五看三定洞察计划:538-539 记「审核状态:待讨论确认／执行状态:待启动」",
+        "结构与口径漂移：README.md、INDEX.md:50、CLAUDE.md:46 描述的 40_deliverables/、10_research/12～15、data/inner_raw_data/ 在 git 树中不存在；docs/ 与编号目录存在 4 对 blob sha 完全相同的重复副本",
+        "唯一代码资产含规避反爬写法（amazon_reviews.py:133-137）与 API 误用缺陷（:318），不具备进入 Sage 准入链的合规与质量前提",
+        "IPMS/ 为另一段咨询（美国拓品）的本地副本，IPMS/CLAUDE.md:49,85 以仓外绝对路径 /Users/pray/project/IPMS/ 引用内部数据，来源不在本仓"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/stock_predict",
+    "name": "stock_predict",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "5269892e0d8b95d92d021352aa1eae76b3ca4289",
+      "license_spdx": "MIT",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T3",
+      "verdict": "reference",
+      "level": "context",
+      "capability_edge_count": 3,
+      "candidate_edge_count": 0,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO"
+      ],
+      "blockers": [
+        "领域不相交：108 项能力面向企业租户/信号/事项/专家/知识/复核/授权/连接器，股票自选分析、筹码分布、复盘推送无对应落点，任何映射只能停在 fit=context。",
+        "所有权：gh api repos/zjgulai/stock_predict 显示 fork=false、parent=null，但 LICENSE 版权人为 ZhuLinsen —— 未标 fork 的私有副本；若要复用须直接对 upstream 取源并保留 MIT 声明，不应从本副本搬运。",
+        "时效：pushed_at=2026-03-20（距 2026-12-16 约 9 个月无更新），visibility=private，stargazers_count=0，size 约 52MB（含 217KB package-lock 与 docs/bot 下 15 张配置截图 PNG）。",
+        ".agents/skills/ 共 215 个 blob 为第三方技能副本（next-best-practices、vercel-react/react-native/composition-patterns、supabase-postgres-best-practices、remotion-best-practices、ui-ux-pro-max、test-driven-development），与 Sage 已装技能重复；upstream 同名目录内容不同（analyze-issue/analyze-pr/fix-issue），属本机环境误提交，非本仓资产。",
+        "取证口径：离线包 raw/stock_predict/README.md 在 8999 字节处截断（真源 21517B，python 解码报 unexpected end of data），tree.txt 仅根层 31 行；本次源码证据全部来自 gh api contents 与 git trees，未采用离线包正文。"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  },
+  {
+    "repo": "zjgulai/voc_trustpilot_scrapy",
+    "name": "voc_trustpilot_scrapy",
+    "bucket": "C4-reference-only",
+    "source_revision": {
+      "head_sha": "c66f5b8709651eee76da8611488b6c1b99a73f43",
+      "license_spdx": "NOASSERTION",
+      "private": true,
+      "notes": "derived from canonical catalog; no new source read"
+    },
+    "old_baseline": {
+      "tier": "T2",
+      "verdict": "contribute",
+      "level": "supporting",
+      "capability_edge_count": 7,
+      "candidate_edge_count": 1,
+      "verification_flag": "legacy"
+    },
+    "risks": [
+      {
+        "code": "PRIVATE_REPO",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "NO_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "THIRD_PARTY_LICENSE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "PII_UNSTRIPPED",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "BRAND_BOUND",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      },
+      {
+        "code": "STALE_SOURCE",
+        "evidence": "derived from legacy blockers/notes; no new source read",
+        "mitigation": "revalidate at frozen HEAD before extraction"
+      }
+    ],
+    "clean_room": {
+      "forbidden_source_hits": 0,
+      "local_path_hits": 0,
+      "real_product_code_hits": 0,
+      "seller_sanitization_status": "not_started",
+      "revision_frozen": true,
+      "notes": "derived card; no clean-room scan performed"
+    },
+    "method": {
+      "commands": [
+        "read precomputed evidence pack"
+      ],
+      "unresolved": [
+        "current-SHA deep read not performed"
+      ]
+    },
+    "status": "ok",
+    "assets": [],
+    "coverage_matrix": {
+      "capability_ids": [],
+      "value_stream_ids": [],
+      "asset_types": []
+    },
+    "rejection": {
+      "reason": "reference-only/archived: no candidate edge or no current capability supply",
+      "reason_codes": [
+        "PRIVATE_REPO",
+        "NO_LICENSE",
+        "THIRD_PARTY_LICENSE",
+        "PII_UNSTRIPPED",
+        "BRAND_BOUND",
+        "STALE_SOURCE"
+      ],
+      "blockers": [
+        "仓根无 LICENSE（gh repos license=none、contents 根目录无 LICENSE/COPYING 文件），且 .cursor/skills/web-access 为上游 MIT vendored（SKILL.md:5-7 github eze-is/web-access v2.4.3）→ 抽取本体代码前须获 zjgulai 授权；web-access 应指回上游依赖，不搬运",
+        "configs/brands.yaml:2(Momcozy)、uk_brands_seq_20.yaml、us_brands_seq_17.yaml 为特定品牌清单=brand-specific，接入前须剥离为通用 {domain,mode,thresholds} 参数",
+        "items.py:48-49 采集 author_name/author_country 属 PII；data/ 已 gitignore(.gitignore:13)→仓内不含数据，风险仅在运行态采集，端口进 Sage 须并入 D01 数据驻留/PII 治理",
+        "抓取本体 stale-history：spiders 仅适配 Trustpilot __NEXT_DATA__ 结构(248-274)，页面改版即失效；仅抽 primitives，不进主线",
+        "仓内无 tests/ 目录，落地任何能力前须补回归测试",
+        "D06-11 fit=candidate 有条件：evaluate_quality_gate 硬耦合本仓 report JSON 的 quality/completeness/traceability/reply 键名(cli.py:579-608)，须先按 extraction_plan 步骤 4 参数化字段集，否则降级 supporting"
+      ]
+    },
+    "verdict": {
+      "contribution": "reference",
+      "priority": "P2",
+      "scope": "C4 rejection card",
+      "next_action": "retain reverse-index pointer only; do not schedule extraction"
+    }
+  }
+]

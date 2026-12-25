@@ -1,0 +1,426 @@
+[
+  {
+    "dimension": "D-63/D-78 fail-closed review of Top-N construction packages (license/PII/brand/security risk)",
+    "passed": false,
+    "conflicts": [
+      "Top-N ranking treats high cap_score as construction readiness; D-63 requires source-by-source license/content/data-scope three-check and frozen source_revision before any package starts. All 178 ranked assets remain candidate evidence and fail this gate.",
+      "Top-ranked paper_to_skills 59 Skill cards (score 302.6) conflicts with D-63: MIT repo license does not cover self-declared third-party method-card content, 55 risk flags, 0 sagepack/K0-K8/timeliness fields, 0 D-63 three-check records, 0 D-78 records, frozen SHA fdea7b6a not ancestor of HEAD a97f0794, plus Sage-orgmap content flowing back as a source.",
+      "voc-workbench top workbench/connector/gate assets (scores 149.5, 120.0, 43.0, 24.2, 12.4) conflict with D-63/D-78: MIT grantor identity unconfirmed, vendor five sources not SHA-ratified, Apache-derived modules lack SPDX/NOTICE, PII-first design handles real buyer data, and batch-B report says the repo stays locked until all owner rulings are made.",
+      "lightweight_ontology OntoKit assets (scores 142.4, 51.9, 46.4, 41.6, 13.3) are the highest false-positive risk: four M1/M2 clean-room drafts exist, but owner has not ruled on 47 private diff lines, 42 internal paths, and Momcozy real values; D-78 seven fields and independent reviewer signoff remain open, so clean-room prototypes cannot expand into whole packages.",
+      "Sage-2.0-account-unification StoreRun/OIDC/MCP assets (scores 107.2, 49.6, 46.0) conflict with D-63: fork and upstream both license:null, fork is only PR #6 snapshot not merged, D08-05 has eight competing reservation ledgers with no primary-source ruling, and original docs carry real host IPs/domains plus sagegogo brand pages.",
+      "Flowise security/receipt/release assets (scores 78.4, 70.0, 44.8, 21.4, 16.7, 12.7) conflict with D-63: non-default-branch pin, 74 enterprise files under FlowiseAI Commercial License, #91 explicitly BLOCKED for source, #72 embeds real host/operator paths, and #23 embeds production host identity.",
+      "wechat-article-exporter connector/governance assets (scores 103.1, 23.9, 10.1) conflict with D-63: third-party copyright content collection and LLM summary endpoint, unregistered ag-grid-enterprise, WeChat outside Sage cross-border channel scope, no connector manifest/AccessPlan, batch-B verdict reference/P2 only.",
+      "C1 MIT-repo assets (ABI-Shopify #6 95.0, AI-Native-Organization #7 82.4 etc., Career_map #39 33.0, audits #45 27.4, Insight_hub #15 52.6, kb/Kb2Agent/Sanbao/mas_router_method) conflict with D-63: repo-level MIT does not cover customer brands, 2,563 real ASINs, named book content, 12,871 third-party metadata dirs, explicit README license denial, third-party tokens, legal_clearance_status=not_established, or private real-message data.",
+      "inverse_engineer fallback asset (score 42.4) is explicitly non-constructible per C1 recast report after StructuredOutput failure.",
+      "BINDING_CHANNEL_MISSING is pervasive even for top assets; no AccessPlan/store_registry entry can be inferred from a high score."
+    ],
+    "recommended_packages": [
+      "BLOCK: zjgulai/paper_to_skills — 59 张 Skill 卡的 §① 算法原理 / §③ 代码模板（M0 方法层知识）",
+      "BLOCK: lillian-maker/voc-workbench — VOC 客户声音工作台（E90 专业工作台全栈壳体）",
+      "BLOCK: lillian-maker/voc-workbench — 跨境连接器与能力登记服务层",
+      "BLOCK: zjgulai/lightweight_ontology — OntoKit 零信任语义微内核",
+      "BLOCK: zjgulai/lightweight_ontology — 四大跨境电商语义域权威资产库",
+      "BLOCK: zjgulai/lightweight_ontology — Sage L2 语义桥接包导出器与规则扩展包体",
+      "BLOCK: zjgulai/Sage-2.0-account-unification — StoreRun 报价→额度预留→派发→结算/释放运行账本",
+      "BLOCK: zjgulai/Sage-2.0-account-unification — Logto OIDC 身份打通与桌面 Bearer 校验 + 存量用户迁移器",
+      "BLOCK: zjgulai/Sage-2.0-account-unification — Sage Store 远程 MCP 服务面 + 设备码授权 Key 生命周期",
+      "BLOCK: zjgulai/wechat-article-exporter — 受控外部内容采集连接器 + 模型外策略门禁",
+      "BLOCK: zjgulai/ABI-Shopify — Shopify DRAFT-only 上架窄连接器",
+      "BLOCK: zjgulai/AI-Native-Organization — 十三条价值流模板与九份 Playbook 操作规则",
+      "BLOCK: zjgulai/Flowise — MCP / OAuth2 / scraper outbound-transport allowlist and SSRF guard",
+      "BLOCK: zjgulai/Flowise — Evidence-receipt contract suite",
+      "BLOCK: zjgulai/Flowise — Tenant-isolated mutation guards, admin-only entry and zero-credential one-time acceptance login",
+      "BLOCK: zjgulai/Insight_hub — 冻结口径与判定规则合同集",
+      "BLOCK: zjgulai/Career_map — FLOW-02 八阶段产物契约与模型外门禁",
+      "BLOCK: zjgulai/audits — 事项/工单双层状态机不变量集 + 事件日志完整性门",
+      "BLOCK: zjgulai/kb — 来源治理契约与检索结果治理字段集",
+      "BLOCK: zjgulai/Sanbao — 不可变台账 + MCP 审计库 + 脱敏 trajectory 导出三段",
+      "BLOCK: zjgulai/Kb2Agent — 行动分级注册表与工具白名单/回执契约",
+      "BLOCK: zjgulai/mas_router_method — 双层状态机转换表 + 飞书群入站双通道连接器",
+      "BLOCK: zjgulai/inverse_engineer — legacy reverse-engineering toolchain（fallback 卡不可施工）",
+      "BLOCK: zjgulai/flowagentic-training-playbook — 发布门禁证据不可篡改校验器 / Provider 计费预算预留引擎",
+      "BLOCK: zjgulai/lute-momcozy-platform — 端云发布事务与双轨核验模板",
+      "CONDITIONAL (draft-only, no expansion): zjgulai/lightweight_ontology — four P0 M1/M2 clean-room drafts (zero-shared independent checker, fail-closed contract runtime, D04-05 semantic bridge, S0-S6 SOP) may continue only in drafts/analysis after owner ruling and D-78 seven-field signoff"
+    ],
+    "duplicate_source_rulings": [
+      {
+        "capability_id": "D08-05",
+        "primary": "UNRESOLVED — eight competing reservation ledgers including zjgulai/Sage-2.0-account-unification StoreRun, zjgulai/flowagentic-training-playbook provider-budget engine, and existing D08-05 construction records; do not promote any Top-N candidate to primary before ruling",
+        "rationale": "Batch-B report explicitly says store_runs.py must enter the eight-ledger comparison and that no construction slot is assigned before the primary-source ruling; C1 recast also lists D08-05 among duplicate candidate proposals requiring adjudication.",
+        "keep_as_reference": [
+          "zjgulai/Sage-2.0-account-unification — StoreRun 报价→额度预留→派发→结算/释放运行账本",
+          "zjgulai/flowagentic-training-playbook — 外部 Provider 计费调用预算单写者预留引擎",
+          "zjgulai/inverse_engineer — reservation ledger semantics (evidence note only)"
+        ]
+      },
+      {
+        "capability_id": "D08-06",
+        "primary": "UNRESOLVED — zjgulai/Sage-2.0-account-unification StoreRun Outbox and zjgulai/Sanbao append-only ledger are competing proposals; retain existing authoritative source if one exists",
+        "rationale": "C1 recast explicitly lists D08-06 Outbox among duplicate proposals requiring primary-source adjudication before extraction; no Top-N score grants primary status.",
+        "keep_as_reference": [
+          "zjgulai/Sage-2.0-account-unification — StoreRun 报价→额度预留→派发→结算/释放运行账本",
+          "zjgulai/Sanbao — 不可变台账 + MCP 审计库 + 脱敏 trajectory 导出三段",
+          "zjgulai/kb — 只追加 JSONL 审计账本与 durable-intent 派发参考实现"
+        ]
+      },
+      {
+        "capability_id": "D02-03",
+        "primary": "UNRESOLVED — zjgulai/Sage-2.0-account-unification dedup_hash, zjgulai/mas_router_method two-layer idempotency, zjgulai/AI-Native-Organization case_dedupe_key, and zjgulai/plugin_hub run-level unique key overlap; case_dedupe_key authoritative source is control_plane SVC-04 / Sanbao per tri-repo audit",
+        "rationale": "C1 recast lists D02-03 dedupe among duplicate proposals; plugin-hub pilot explicitly rejects changing the D02-03 matrix row for a run-level dedup key; tri-repo audit assigns case_dedupe_key to control_plane SVC-04 / Sanbao.",
+        "keep_as_reference": [
+          "zjgulai/Sage-2.0-account-unification — 跨境连接器与能力登记服务层 (dedup_hash)",
+          "zjgulai/mas_router_method — 飞书群入站双通道连接器 (TTL + persistent idempotency)",
+          "zjgulai/plugin_hub — run-level unique key (adapter-only reference)"
+        ]
+      },
+      {
+        "capability_id": "D06-09",
+        "primary": "Native-ai-organ (S 2026-12-07 RAG spec) + V Stage3 six-path skeleton; zjgulai/kb local Hybrid RAG v4 and zjgulai/mas_router_method keyword/rerank are implementation references only",
+        "rationale": "paper_to_skills edge rationale and mas_router_method evidence both state Hybrid RAG authority is S/V/N or Native-ai-organ; paper_to_skills GraphRAG/CausalRAG/KGQA candidates were already downgraded to supporting for source conflict.",
+        "keep_as_reference": [
+          "zjgulai/paper_to_skills — 59 张 Skill 卡的 §① 算法原理 / §③ 代码模板 (algorithm skeleton only)",
+          "zjgulai/mas_router_method — 本地 Hybrid RAG 的 keyword 检索与重排先验参考实现",
+          "zjgulai/kb — 确定性检索打分纯函数机制"
+        ]
+      },
+      {
+        "capability_id": "D09-08",
+        "primary": "UNRESOLVED — zjgulai/paper_to_skills D09-08 material is unique but tax/tariff rates and chargeback evidence content require K0-K2 official/legal re-anchoring and D07/D08 gates",
+        "rationale": "C1 evidence states D09-08 candidate is material-level only, rates are experiential values, and chargeback content involves personal data; cannot serve as production source.",
+        "keep_as_reference": [
+          "zjgulai/paper_to_skills — Skill-Cross-Border-Tax-Tariff-Modeling",
+          "zjgulai/paper_to_skills — Skill-Chargeback-Dispute-Evidence-Scoring",
+          "zjgulai/paper_to_skills — Skill-Chargeback-Alert-Preemption-Router"
+        ]
+      },
+      {
+        "capability_id": "D08-11",
+        "primary": "UNRESOLVED — zjgulai/ABI-Shopify DRAFT-only Admin GraphQL connector is write-capable while capability-binding v1 only has not_registered public catalog read-only CB-FC-008; no AccessPlan exists",
+        "rationale": "The connector's binding_channel is BINDING_CHANNEL_MISSING and its own evidence states D08-11 binding is read-only/draft/unregistered; high score cannot override the permission ceiling.",
+        "keep_as_reference": [
+          "zjgulai/ABI-Shopify — Shopify DRAFT-only 上架窄连接器",
+          "zjgulai/mas_router_method — 飞书群入站双通道连接器 (channel pattern only)",
+          "zjgulai/wechat-article-exporter — 受控外部内容采集连接器 (channel outside Sage scope)"
+        ]
+      }
+    ],
+    "evidence": "Reviewed /Users/pray/project/Github/tmp/sage-batch-c/topn-ranked-assets.json (178 ranked assets), /Users/pray/project/Github/tmp/sage-batch-c/c1-cards.json (13 C1 cards), /Users/pray/project/Github/tmp/sage-batch-c/retention-prioritization.json (104 entries), /Users/pray/project/Github/tmp/sage-batch-c/all-110-coverage-matrix.json, /Users/pray/project/Sage_hub/Sage-Native-soul/drafts/analysis/analysis-batch-c-c1-recast-report-draft-20261221.md, and cross-checks /Users/pray/project/Sage_hub/Sage-Native-soul/drafts/analysis/analysis-batch-b-source-fit-report-draft-20261221.md, /Users/pray/project/Sage_hub/Sage-Native-soul/drafts/analysis/analysis-batch-c-plan-and-cleanroom-draft-20261221.md, /Users/pray/project/Sage_hub/Sage-Native-soul/docs/architecture/sage-decisions-native-agenticos-stable.md (D-63 lines 1984-1994, D-78 lines 2256-2268). D-63: source-by-source license/content/data-scope three-check, frozen source_revision, BOS/SRC-015/red bans, no start before ruling. D-78: clean-room independent design record with seven fields and independent reviewer signoff; 2026-12-21 ledger says signoff still missing and no expansion. Fail-closed ruling: no Top-N package is construction-ready; all A/B/C-level assets listed above must be blocked until written license-subject ruling, three-check and version freeze, D04-05 physical stripping with zero-hit rescan, and D-78 seven-field signoff are all satisfied. Only the four lightweight_ontology M1/M2 drafts may remain in drafts/analysis under the no-expansion condition."
+  },
+  {
+    "dimension": "D-stage-top-n-binding-channel-reality",
+    "passed": false,
+    "conflicts": [
+      "Top-1 paper_to_skills 知识卡评分最高但为 BINDING_CHANNEL_MISSING；capability-binding.v1.json 无任何 knowledge_base 条目，sage-pack-v1 要求 .sagepack + manifest + Ed25519 + K0-K8/half_life/ownershipScope 尚未具备，只能作 M0 参考，不能作 M2 施工包。",
+      "ABI-Shopify DRAFT-only Shopify 上架连接器为 BINDING_CHANNEL_MISSING，且与 Store read_only/L0-L1 权限封顶冲突；D08-11 唯一 active 绑定是 CB-FC-007 web-direct-upload-channel，CB-FC-008 shopify_public_catalog_readonly 仅为 planned/not_registered，不能冒充已绑定，也不能据此升 L2。",
+      "voc-workbench 的 workbench/tool_service 在 Top-N 被标为 INTERFACE，但实际只是可适配面：9 项 POST /api/v1/capabilities 与一次性票据契约，仓内 desktop-wb-v1/mcp-voc-insight-v1/AccessPlan 命中为 0；需新增 desktop-wb-v1 或 svc-collector-v1 适配与 D04-05 脱敏后才能入 M2。",
+      "lightweight_ontology OntoKit 有真实只读 REST/CLI 端点与沙箱写保护，但缺 engine_interface_version、Idempotency-Key、X-Billing-Account；是条件性 M2 候选，不是已绑定资产。",
+      "mas_router_method 的 skill/tool_service 仅具备类型级接口语义：skill-cv-v1 需先补 SKILL.md frontmatter 完成 M1 重写，svc-collector-v1 入站连接器需改写为受控端点 + 对账语义；当前无 AccessPlan、无 Store 注册证据。",
+      "Sanbao 的 mcp-v1/svc-collector-v1、connector_descriptor、工作流桶证据较实，但 capability-binding.v1.json 仍无对应 slug/AccessPlan；只能按 M2 候选推进，不得宣称已接入或 M4。",
+      "C2 轻量卡均为 partial/spec_only 且当前 SHA 深读未做；inverse_engineer fallback 卡不可施工，不能进入 Top-N M2 包。"
+    ],
+    "recommended_packages": [
+      "M2-PKG-01 lightweight_ontology / tool_service：OntoKit 只读 REST/CLI 语义微内核；已有只读端点与 sandbox 写保护，入包前必须补 engine_interface_version、Idempotency-Key、X-Billing-Account；不进 AccessPlan/M4。",
+      "M2-PKG-02 lightweight_ontology / extension_package：Sage L2 semantic bridge exporter；已有 sage-l2-semantic-pack-v1 schema 与可复现 artifacts，Gate 4 与 0002 注册体仍缺。",
+      "M2-PKG-03 Sanbao / tool_service：只读确定性核算 MCP 与商业连接器契约；已有 mcp-v1/svc-collector-v1、connector_descriptor、read_only 宿主契约证据，缺 slug/AccessPlan。",
+      "M2-PKG-04 Sanbao / workflow：收件信号受理三件套；已有 mcp-review-v1/mcp-sentiment-v1、remote_managed_run、工作流桶证据，可按 CB-FC-002 形状适配但不得声称已接入。",
+      "M2-PKG-05 mas_router_method / skill：可校验化规则与口径检查器集；skill-cv-v1 类型接口明确，先补 SKILL.md frontmatter 完成 M1 净室重写，再跑 M2 合成夹具。",
+      "M2-PKG-06 mas_router_method / tool_service：飞书群入站双通道连接器；svc-collector-v1 类型接口明确，需改写为受控端点 + 超时对账语义。",
+      "M2-PKG-07 voc-workbench / workbench：VOC 工作台；已有 9 项 POST /api/v1/capabilities 与一次性票据契约，需 desktop-wb-v1 适配和 D04-05 脱敏。",
+      "M2-PKG-08 Flowise / tool_service + extension_package：outbound-transport allowlist/SSRF guard 与 evidence-receipt validators；Apache-2.0 zone，可包成 MCP 工具服务描述符，需 read_only 封顶与 deny-list 参数化。"
+    ],
+    "duplicate_source_rulings": [
+      {
+        "capability_id": "D08-11",
+        "primary": "CB-FC-007 web-direct-upload-channel（capability-binding.v1.json 中 active/runnable，prod_registry_state=runnable）",
+        "rationale": "v1 中 D08-11 唯一当前可运行 tool_service 绑定；CB-FC-008 仅 planned/not_registered。ABI-Shopify DRAFT-only、wechat-article-exporter、Flowise guard、mas_router_method 飞书入站都需新绑定或受控改写，不能与 CB-FC-007 并列为主源。",
+        "keep_as_reference": [
+          "CB-FC-008 shopify_public_catalog_readonly",
+          "ABI-Shopify MAS listing_mcp DRAFT-only connector",
+          "wechat-article-exporter collector",
+          "Flowise outbound-transport guard",
+          "mas_router_method 飞书入站连接器"
+        ]
+      },
+      {
+        "capability_id": "D02-01",
+        "primary": "CB-FC-002 user-sentiment-analysis（capability-binding.v1.json 中 active/runnable）",
+        "rationale": "D02-01 已有 Store 侧 active workflow 主绑定；Sanbao 收件信号受理与 paper_to_skills DAG 是同能力位实现参考，均无对应 slug/AccessPlan。",
+        "keep_as_reference": [
+          "Sanbao 收件信号受理三件套",
+          "paper_to_skills 动态 DAG 编排引擎"
+        ]
+      },
+      {
+        "capability_id": "D04-06",
+        "primary": "CB-FC-001 voc-opportunity-insight（capability-binding.v1.json 中 required/active/runnable）",
+        "rationale": "D04-06 主绑定已锁定；paper_to_skills 的 59 张 Skill 卡是 M0 方法素材且为 BINDING_CHANNEL_MISSING，CB-FC-004 voc-nps-estimation 是 supporting 视图，不能反向充当主源。",
+        "keep_as_reference": [
+          "CB-FC-004 voc-nps-estimation",
+          "paper_to_skills 59 张 Skill 卡 §①/§③ 素材"
+        ]
+      },
+      {
+        "capability_id": "D04-09",
+        "primary": "CB-FC-005 content-review（capability-binding.v1.json 中 supporting/active/runnable）",
+        "rationale": "D04-09 已有 active workflow 绑定；AI-Native-Organization 十三条价值流模板与 paper_to_skills 内容卡只能作素材或候选，不得作为已绑定主源。",
+        "keep_as_reference": [
+          "AI-Native-Organization 十三条价值流模板与九份 Playbook",
+          "paper_to_skills AI 内容与品牌视频卡"
+        ]
+      },
+      {
+        "capability_id": "D06-11",
+        "primary": "CB-FC-003 data-collect（capability-binding.v1.json 中 required/active/runnable）",
+        "rationale": "D06-11 在 v1 中只有 workflow 形态的 data-collect 绑定；AI-Native-Organization collaboration-graph、Insight_hub 合同集、knowledge_base 形态均不同型或 BINDING_CHANNEL_MISSING，不能复用该绑定宣称已挂载。",
+        "keep_as_reference": [
+          "AI-Native-Organization collaboration-graph.json v2.2",
+          "Insight_hub 冻结口径与判定规则合同集"
+        ]
+      },
+      {
+        "capability_id": "D08-05",
+        "primary": "未裁定：capability-binding.v1.json 无 D08-05 条目",
+        "rationale": "预留账本存在多仓重复提案且主源裁定未完成；本轮不得从 Top-N 直接指定主源。",
+        "keep_as_reference": [
+          "AD-Growth causal_incrementality",
+          "Sanbao 不可变台账/MCP 审计库",
+          "AI-Native-Organization 设计期确定性核对脚本"
+        ]
+      },
+      {
+        "capability_id": "D02-03",
+        "primary": "未裁定：capability-binding.v1.json 无 D02-03 条目",
+        "rationale": "dedupe/幂等相关提案重复，且 voc-workbench、mas_router_method 等均无 Store 绑定证据；只保留候选参考。",
+        "keep_as_reference": [
+          "voc-workbench (channelId,externalId) 幂等落库",
+          "mas_router_method 双层幂等入站连接器"
+        ]
+      }
+    ],
+    "evidence": "契约真源：/Users/pray/project/Sage_hub/Sage-Native-soul/docs/contracts/bindings/capability-binding.v1.json 仅 8 条绑定，6 条 workflow（CB-FC-001～006）+ 2 条 tool_service（CB-FC-007 active runnable、CB-FC-008 planned/not_registered），无 knowledge_base/skill/workbench/extension_package 条目；prod_registry_state 多为 preparing，不能推导已上线。标准真源：/Users/pray/project/Sage_hub/Sage-Native-soul/docs/api/sage-standard-six-type-access-and-acceptance-stable.md §1.1(4)、§2.1～2.6、§3.5 明确可挂载语义接口、gap-* 阻断、Store read_only 封顶、M2 合成证据上限与五道准入硬门。Top-N 真源：/Users/pray/project/Github/tmp/sage-batch-c/topn-ranked-assets.json 178 条中，Top-1 paper_to_skills knowledge_base 为 BINDING_CHANNEL_MISSING；ABI-Shopify、mas_router_method workflow、Insight_hub、AI-Native-Organization KB 等为硬缺口；voc-workbench/lightweight_ontology 只是可适配接口；Sanbao、Flowise、mas_router_method skill/tool_service 有较明确的类型级语义接口或宿主契约证据。C1 报告 /Users/pray/project/Sage_hub/Sage-Native-soul/drafts/analysis/analysis-batch-c-c1-recast-report-draft-20261221.md §4 明确 cards 中的 BINDING_CHANNEL_MISSING 是真实缺口；C2/C3/C4 边界见 /Users/pray/project/Sage_hub/Sage-Native-soul/drafts/analysis/analysis-batch-c-full-coverage-report-draft-20261221.md §4～5、§7：C2 不可抽取，C3/C4 不进施工队列，四条 P0 打样仅 M1/M2 上限且缺独立复验。结论：只推荐上述条件性 M2 施工包；所有条目均不得签发 AccessPlan、不得宣称 succeeded/approved，更不得推导 M3/M4。"
+  },
+  {
+    "dimension": "duplicate-source-adjudication",
+    "passed": true,
+    "conflicts": [],
+    "recommended_packages": [
+      "D08-05｜Sage-2.0 StoreRun 预留/结算/释放账本（M1 净室包，上游 MIT 同源件取源）",
+      "D08-06｜Sage-2.0 StoreRun 幂等 Outbox 与租约派发（M1 净室包，上游 MIT 同源件取源）",
+      "D02-03｜voc-workbench 租户加盐幂等键与跨流关联（M1 净室包）",
+      "D03-01｜kb 只追加 JSONL 事件账本写入器（M1 净室包）",
+      "D08-10｜lightweight_ontology Sage L2 Gate4 能力登记凭据包（M1 净室包）",
+      "D07-04｜lightweight_ontology OntoKit 零信任不可篡改守卫（M1 净室包）",
+      "D04-05｜voc-workbench 卖家 UI 命名隔离 CI 门禁（M1 净室包）"
+    ],
+    "duplicate_source_rulings": [
+      {
+        "capability_id": "D08-05",
+        "primary": "zjgulai/Sage-2.0-account-unification@3c2c6985 StoreRun workflow（字节源切到上游 zjgulai/Sage-2.0@a1357d51 MIT 同源件）",
+        "rationale": "B 卡与 top-N 排名给出唯一端到端 REC-RESERVATION 实现：行锁预留、settle-once 消耗/差额释放、跨月累计口径、配套测试，适配 DESIGN/P0 的能力定义。B 卡当前 head 11e8d3f4 已对 GitHub 核验，但 fork 本体 NOASSERTION 且证据锚在 3c2c6985 分支，故只作 PR 快照；许可清晰的取源口是同一实现线的上游 MIT a1357d51。flowagentic-training-playbook@375438b 是 MIT 且实现四态预算机与 18 条不变量，但范围限于 Provider 预算、BINDING_CHANNEL_MISSING，降为参考；C3 私有/无许可账本不得主源。",
+        "keep_as_reference": [
+          "flowagentic-training-playbook@375438b provider_budget.py 状态机与不变量",
+          "AI-Native-Organization@0323c24 Case Record 契约",
+          "inverse_engineer@d9cebbbc legacy supporting 账本形态",
+          "ai-nlp-voc/Reddit_VOC/data_achieve C3 私有无许可账本（仅方法参考，禁取字节）"
+        ]
+      },
+      {
+        "capability_id": "D08-06",
+        "primary": "zjgulai/Sage-2.0-account-unification@3c2c6985 StoreRun workflow（字节源切到上游 zjgulai/Sage-2.0@a1357d51 MIT 同源件）",
+        "rationale": "B 卡给出最接近 Execution Broker 的可运行内核：外部副作用前先落尝试记录、相同 request_id 重放而非重发、残留 sending 不自动重试，配合 lease/advance 与 reserved/settle 账本；fit=candidate、readiness=implement。当前 SHA 已核验，fork 许可问题按上游 MIT 同源件解决。Flowise@e1d4d1af 的 state-bound permits 只是发布许可类比，kb@cd1b7b76 的 durable-intent 与 inverse_engineer 的 generation lease/dead-letter 只覆盖派发片段，均保留参考不升主源。",
+        "keep_as_reference": [
+          "Flowise@e1d4d1af release candidate permits",
+          "kb@cd1b7b76 只追加 JSONL/durable-intent",
+          "inverse_engineer@d9cebbbc generation lease/dead-letter",
+          "Sanbao@c1e46e3f mcp-audit-ledger 审计字段",
+          "voc-workbench@cc1b7ea 只读连接器与 TokenRefreshLock"
+        ]
+      },
+      {
+        "capability_id": "D02-03",
+        "primary": "lillian-maker/voc-workbench@cc1b7ea tool_service 跨境连接器与能力登记服务层",
+        "rationale": "B 卡当前 SHA 直连 clone 核验、catalog 许可 MIT；锚点 dedup_hash 三元组、租户加盐 order_id、claim_id→voice_id 回落给出可施工的确定性幂等键构造，readiness=implement，fit=candidate。plugin_hub@06554b5b 是 C2 legacy 卡，current-SHA deep read 未做，按任务硬约束不得选为主源；mas_router_method 与 AI-Native-Organization 只提供双层幂等/字段字典参考。",
+        "keep_as_reference": [
+          "mas_router_method@2a4b67c5 dedupe.ts 双层幂等与四字段贯通",
+          "AI-Native-Organization@0323c24 Case Record 字段字典",
+          "plugin_hub@06554b5b legacy candidate（仅历史参考，未当前 SHA 深读）",
+          "paper_to_skills@fdea7b6a 身份指纹去重卡"
+        ]
+      },
+      {
+        "capability_id": "D03-01",
+        "primary": "zjgulai/kb@cd1b7b76 append-only JSONL 审计账本与 durable-intent 写入器",
+        "rationale": "C1 卡在冻结 MIT SHA 上逐行复验 no-follow fd、容量预留、前缀 SHA-256 链、operation_id 去重、不完整尾 fail-closed，是本能力唯一 candidate 级账本写入器；虽非完整确定性重放引擎，但可作为施工主件。Flowise canonicalStringify 只补严格重放序列化原语，Sanbao@c1e46e3f 的 append/replay 契约是 S 基线已实现项，按卡内结论不重复抽取。",
+        "keep_as_reference": [
+          "Flowise@e1d4d1af canonicalStringify/sortCanonical 严格序列化",
+          "ABI-Shopify@ce0b893 双账本只追加与产出方归因",
+          "audits@ddfc7df 事件日志完整性门与负例矩阵",
+          "Sanbao@c1e46e3f append/replay 基线契约（不重复抽取）"
+        ]
+      },
+      {
+        "capability_id": "D08-10",
+        "primary": "zjgulai/lightweight_ontology@92a42930 Sage L2 语义桥接包导出器与 Gate4 能力登记凭据包",
+        "rationale": "B 卡状态 ok、MIT、SHA 冻结且 HEAD 三条 GitHub Actions job 全部 success；schema 的 StoreGate4Proof 把独立复核、三方分离、变异捕获率、bundle_sha256、evidence_upper_bound 做成可机读凭证，并可复现导出，治理上最贴近 Sage 的 GATE-ADM-7D 与 D-63 冻结要求。缺官方源签名/版本锁活跃窗口、未进 store-official，故不宣称已绑定；Sage-2.0 的 store_mcp/store_keys 保留为官方源准入参考，Flowise 的 fail-closed receipt suite 保留为逐维回执参考，C2 legacy fallback 未当前深读不得主源。",
+        "keep_as_reference": [
+          "zjgulai/Sage-2.0-account-unification@3c2c6985 store_mcp/store_keys 官方 MCP 与 Key 生命周期",
+          "Flowise@e1d4d1af evidence-receipt contract suite",
+          "lillian-maker/voc-workbench@cc1b7ea dataset_registry 单真源",
+          "Sanbao@c1e46e3f capability-registry/evo-admission",
+          "Kb2Agent@ed0de5f4 能力台账字段模型（含 checker 缺陷清单）",
+          "kb@cd1b7b76 能力原子表（M0 方法卡）"
+        ]
+      },
+      {
+        "capability_id": "D07-04",
+        "primary": "zjgulai/lightweight_ontology@92a42930 OntoKit 零信任语义微内核",
+        "rationale": "B 卡候选、MIT、冻结 SHA 已核验并有 CI 成功证据；编译核与独立校验核零共享，bundle_sha256/逐条目 SHA 不符即 fail-closed，ILLEGAL_TODO_PROMOTION/ILLEGAL_PENDING_PROMOTION 等错误码直接对应 HOLD/REJECT 不得静默晋升的 P0 GAP。flowagentic@375438b 的 ready/blocked 报告与 receipt 校验强，但覆盖 CI 证据面而非核心不可改写守卫；Sanbao 只有只追加台账，明确未实现 HOLD/REJECT 守卫。",
+        "keep_as_reference": [
+          "flowagentic-training-playbook@375438b validate_content.py ready/blocked 报告与 receipt 校验",
+          "Sanbao@c1e46e3f ledger-sqlite-store 只追加台账",
+          "AI-Native-Organization@0323c24 确定性核对与语料冻结脚本",
+          "paper_to_skills@fdea7b6a agent_error_budget 渐进发布门禁"
+        ]
+      },
+      {
+        "capability_id": "D04-05",
+        "primary": "lillian-maker/voc-workbench@cc1b7ea workbench 卖家 UI 命名隔离 CI 门禁",
+        "rationale": "B 卡当前 SHA 直连核验、MIT；check_forbidden_words.mjs 与 backend/reports/engine.py 的 _INTERNAL_LEAK_RE 同时覆盖前端字符串和服务端渲染文本，并由 CI 强制 job 阻断，run-time 与验收证据完整，top-N 分 149.5。lightweight_ontology@92a42930 的 soul_bridge 规则表适合反哺服务端导出侧规则，但 Seller UI 侧的端到端门禁仍以本件为主；Sanbao@c1e46e3f 的 S 基线规则 fit=none，不重复抽取。",
+        "keep_as_reference": [
+          "lightweight_ontology@92a42930 soul_bridge 18 条 D04-05 规则与注入捕获测试",
+          "Flowise@e1d4d1af zh-CN metadata catalog CI 契约",
+          "Sanbao@c1e46e3f business-scenarios-catalog 内部 ID 禁渲染基线（不重复抽取）"
+        ]
+      }
+    ],
+    "evidence": "裁定依据：/Users/pray/project/Github/tmp/sage-batch-c/all-110-coverage-matrix.json 的 108 能力索引与 fit 计数；/Users/pray/project/Github/docs/knowledge/sage-ecosystem-repo-contribution-map-stable.md 的 D08/D02/D03/D04/D07 供给与跨仓主源说明；/Users/pray/project/Sage_hub/Sage-Native-soul/docs/architecture/sage-decisions-native-agenticos-stable.md 的 D-61（P 仅候选供给、不新增第 109 项能力）、D-63（许可/内容剥离/数据范围三查与版本冻结，缺版本不放行）、D-78（净室独立设计与隔离核对记录）。逐源使用 /Users/pray/project/Github/tmp/sage-batch-b/cards.json 与 /Users/pray/project/Github/tmp/sage-batch-c/c1-cards.json、c2-cards.json、topn-ranked-assets.json 的锚点、license、head_sha、verified_against_github 与 binding_channel。所有 C2 legacy fallback（plugin_hub、ai-pm-library、vibecoding_config）与 inverse_engineer fallback 均未被选为主源；StoreRun 两能力的 fork 本体因 NOASSERTION 只作 PR 快照，字节源明确切到上游 MIT a1357d51。选中源的冻结 SHA 与许可在卡内可核验；BINDING_CHANNEL_MISSING 属于后续 D-63/D-78 与 v2 绑定门禁，不改变本次主源裁定。"
+  },
+  {
+    "dimension": "business-and-capability-value-stream-balance",
+    "passed": false,
+    "conflicts": [
+      "Top-N scoring overweights CVS-03 tool connectors and cross-cutting knowledge assets: the Top 10 give CVS-03 8 hits versus 2-5 for every other stream, and tool_service contributes 6 of 8 CVS-03 hits.",
+      "Six-type MECE balance fails in the Top 10: tool_service 5, workflow 2, knowledge_base 1, workbench 1, extension_package 1, skill 0. A skill-only supply stream package cannot be sourced from the current Top 10.",
+      "BVS-03 is the weakest business stream in the full 6x13 matrix (14 asset hits) and stays weak in the Top 10 (3); its top-10 hits are mostly generic knowledge/template assets (paper_to_skills #1, AI-Native-Organization #8/#13), with the first domain-specific supply at rank #48 (flowagentic budget reservation engine).",
+      "BVS-07, BVS-08 and BVS-09 each have only 3 Top-10 hits and no tool_service or workbench representation; BVS-09 has zero tool_service hits even across all 178 ranked assets, meaning the PRD-defined brand-asset business stream lacks executable connector/workbench supply.",
+      "CVS-01 has only 2 Top-10 hits and no skill coverage; CVS-02 has 2 Top-10 hits. The highest scoring knowledge_base (#1, 302.6) carries 10 stream tags but is pattern-stage M0 method knowledge with a missing binding channel, so breadth tags overstate implementable, stream-specific supply."
+    ],
+    "recommended_packages": [
+      "P1 品牌资产与 VOC 证据闭环 (BVS-09 + BVS-05): add lillian-maker/voc-workbench VOC 主题/标签/指标知识资产 (rank #52, 24.2) plus its 金标评测→Serving 审批 workflow (rank #25, 43.0) and the already selected VOC workbench (rank #2, 149.5). PRD BVS-09 requires brand asset + GMV dual review, not a one-click GMV proxy; VOC taxonomy and a gated evaluation workflow supply evidence without overclaiming a brand connector.",
+      "P2 供需与履约幂等账本 (BVS-03 + BVS-04): add flowagentic-training-playbook 外部 Provider 计费调用预算单写者预留引擎 (rank #48, 26.0) and AI-Native-Organization Case Record 契约 (rank #64, 21.2) alongside the selected StoreRun ledger (rank #5, 107.2) and ABI-Shopify DRAFT-only connector (rank #7, 95.0). This targets BVS-03's 14-hit full-corpus floor with reserve→in-flight→settle/release and record/idempotency mechanics instead of another generic skill card.",
+      "P3 重大事件分层处置 (BVS-07): add mas_router_method 双层状态机/三值门禁 (rank #12, 63.0), paper_to_skills 自主权预算+错误预算+渐进发布门禁 (rank #34, 36.0) or 评分化护栏编排 (rank #35, 36.0), and audits 事项/工单双层状态机+事件日志完整性门 (rank #46, 27.4). PRD BVS-07 is the only stream allowed to trigger Emergency Guard minimal stop-loss; this package supplies explicit state, fail-closed and recovery evidence rather than treating the generic 13-stream template as coverage.",
+      "P4 Skill 准入与岗位产品化 (CVS-01 + CVS-02): add mas_router_method 可校验化规则与口径检查器集 (rank #14, 55.6), paper_to_skills 技能生命周期/自动合成/共演化验证 (rank #58, 22.9), AI-Native-Organization 3+50 岗位目录与 Preset Blueprint 清单 (rank #56, 23.3), and Sanbao 六层归属知识索引+.sagepack Ed25519 归档 (rank #65, 21.2). PRD CVS-01 requires five role contracts and no auto-grant of execution rights; CVS-02 requires K0–K8 admission and ReviewPacket v2 two-person release. The current Top 10 has no skill asset and only 2 hits per stream, so this package restores capability-supply MECE balance."
+    ],
+    "duplicate_source_rulings": [
+      {
+        "capability_id": "D04-02",
+        "primary": "zjgulai/AI-Native-Organization 十三条价值流模板与九份 Playbook (rank #8, score 82.4)",
+        "rationale": "PRD Part C defines the canonical 13 value streams; this asset is the executable template counterpart and spans all 13. paper_to_skills rank #1 (score 302.6) only supplies M0 method knowledge and is pattern-stage with a missing binding channel, while Insight_hub rank #16 supplies frozen-metric rules. Keep the template as primary source; treat knowledge assets as inputs, not duplicative provision.",
+        "keep_as_reference": [
+          "zjgulai/paper_to_skills 59 张 Skill 卡 §①/§③ (rank #1)",
+          "zjgulai/Insight_hub 冻结口径与判定规则合同集 (rank #16)"
+        ]
+      },
+      {
+        "capability_id": "D08-05",
+        "primary": "zjgulai/Sage-2.0-account-unification StoreRun 报价→额度预留→派发→结算/释放运行账本 (rank #5, score 107.2)",
+        "rationale": "BVS-03 requires reservation and actual-arrival verification with authoritative acceptance and idempotent Outbox; StoreRun is the only top-10 implementable reserve/settle ledger. The flowagentic rank #48 reservation engine is domain-specific backup for BVS-03, not a second primary ledger for D08-05; Career_map negative-boundary material explicitly records zero resource implementation.",
+        "keep_as_reference": [
+          "zjgulai/flowagentic-training-playbook 外部 Provider 计费调用预算单写者预留引擎 (rank #48)",
+          "Career_map 空白事实与零计数负面边界集"
+        ]
+      },
+      {
+        "capability_id": "D08-03",
+        "primary": "zjgulai/lightweight_ontology OntoKit 零信任语义微内核 (rank #3, score 142.4)",
+        "rationale": "OntoKit is the highest-scoring implementable fail-closed contract runtime and already has frozen-SHA verification evidence in the batch C plan. Flowise evidence-receipt contracts (rank #10) and Sanbao immutable ledger (rank #11) provide complementary receipt/audit pieces but should not be reselected as the same base capability.",
+        "keep_as_reference": [
+          "zjgulai/Flowise Evidence-receipt contract suite (rank #10)",
+          "zjgulai/Sanbao 不可变台账 + MCP 审计库 (rank #11)"
+        ]
+      },
+      {
+        "capability_id": "D07-01",
+        "primary": "zjgulai/mas_router_method 双层状态机转换表＋阶段×层门禁三值判定 (rank #12, score 63.0)",
+        "rationale": "For BVS-07 emergency handling, mas_router_method supplies explicit three-valued gate execution; paper_to_skills error-budget and guardrail skills (ranks #34/#35) are mechanism references, and audits rank #46 supplies event-log integrity as supporting evidence. Avoid making the generic 13-stream template the primary source for incident execution.",
+        "keep_as_reference": [
+          "zjgulai/paper_to_skills 自主权预算+错误预算 (rank #34)",
+          "zjgulai/paper_to_skills 评分化护栏编排 (rank #35)",
+          "zjgulai/audits 事项/工单双层状态机 (rank #46)"
+        ]
+      },
+      {
+        "capability_id": "D05-01",
+        "primary": "zjgulai/AI-Native-Organization 3+50 岗位目录、花名册、专家生命周期与 Preset Blueprint 清单 (rank #56, score 23.3)",
+        "rationale": "CVS-01 needs role five-contract candidates and Soul/Role Playbook/Preset inputs; the role roster is the canonical supply. ABI-Shopify MAS Agent roster (rank #59) is a runtime derivation of declared boundaries, not a second source of role definitions.",
+        "keep_as_reference": [
+          "zjgulai/ABI-Shopify MAS Agent 名册与运行态派生服务 (rank #59)"
+        ]
+      },
+      {
+        "capability_id": "D02-07",
+        "primary": "lillian-maker/voc-workbench VOC 主题/标签/指标知识资产 (rank #52, score 24.2)",
+        "rationale": "BVS-05/BVS-09 evidence should start from VOC taxonomy and metric registry with tenant-scoped, PII-first boundaries; the same repo's cross-border connector layer (rank #4) is transport, not evidence semantics, and the workbench shell (rank #2) is UI. Keep all three but assign non-overlapping roles.",
+        "keep_as_reference": [
+          "lillian-maker/voc-workbench VOC 客户声音工作台 (rank #2)",
+          "lillian-maker/voc-workbench 跨境连接器与能力登记服务层 (rank #4)"
+        ]
+      }
+    ],
+    "evidence": "权威价值流定义：/Users/pray/project/Sage_hub/Sage-Native-soul/docs/product/sage-prd-modules-and-nodes-spec-stable.md 第 227–243 行，明确 9 业务流 BVS-01..09 + 4 能力流 CVS-01..04 及门禁。批次 C 权威输入：/Users/pray/project/Sage_hub/Sage-Native-soul/drafts/analysis/analysis-batch-c-plan-and-cleanroom-draft-20261221.md 第 19–23 行，指定 13 流来自该 PRD Part C。覆盖数据：/Users/pray/project/Github/tmp/sage-batch-c/all-110-coverage-matrix.json 记录 110 卡、178 件资产、865 边、108 能力全覆盖；streams 计数为 BVS-01 26、BVS-02 24、BVS-03 14、BVS-04 27、BVS-05 19、BVS-06 23、BVS-07 22、BVS-08 28、BVS-09 20、CVS-01 26、CVS-02 64、CVS-03 86、CVS-04 61。排序数据：/Users/pray/project/Github/tmp/sage-batch-c/topn-ranked-assets.json 178 件资产；Top 10 流命中为 BVS-01 4、BVS-02 4、BVS-03 3、BVS-04 4、BVS-05 4、BVS-06 4、BVS-07 3、BVS-08 3、BVS-09 3、CVS-01 2、CVS-02 2、CVS-03 8、CVS-04 5；Top 10 六类资产构成为 tool_service 5、workflow 2、knowledge_base 1、workbench 1、extension_package 1、skill 0。关键排名与分数：#1 paper_to_skills 302.6 pattern/缺绑定通道；#2 voc-workbench 149.5；#3 lightweight_ontology 142.4；#5 StoreRun 107.2；#8 13 流模板 82.4；#12 mas_router_method 63.0；#14 mas_router_method 规则检查器 55.6；#25 VOC 门禁流水线 43.0；#34/#35 paper_to_skills 错误预算与护栏 36.0；#46 audits 事件日志门 27.4；#48 flowagentic 预留引擎 26.0；#52 VOC 主题/标签/指标 24.2；#56 3+50 岗位目录 23.3；#58 技能生命周期 22.9；#64 Case Record 21.2；#65 Sanbao 知识索引+.sagepack 21.2。结论：按最高分选包会放大 CVS-03 与通用知识供给，未满足 PRD 对 BVS-03、BVS-07、BVS-08、BVS-09 和 CVS-01/02 的门禁语义，需按上述 4 包补位。"
+  },
+  {
+    "dimension": "D 阶段 Top-N 可施工包：P0 净室打样顺序与 /internal/store-official/ 准入前置",
+    "passed": false,
+    "conflicts": [
+      "顺序倒置 01↔02：01（零共享复核核）要求“错误码与状态映射按 Sage 现有契约语义”，其 6 类变异算子必须断言 expected_code；但 02（fail-closed 契约运行时）才是定义 VerdictContract 三分支、INDETERMINED_MISSING_INPUT、canonical SHA/provenance 回执的那件。错误码未冻结先做变异断言 = 假绿。应 02 先、01 后。",
+      "SOP 被排在最后：04 定义 S0–S6、三权分离、四步锁步发版列车与 pin fragment 校验，是 01–03 如何退出的治理过程。先做 01–03 再补 04，三件没有定义的退出/回滚/门禁映射。04 应作为 M1 过程规格前置（或至少并行且明示未签前不得准入）。",
+      "“前件未清不做后件”中的“清”无定义：四件全部只有 M1 规格 + 源侧证据，0 个 Sage 侧合成夹具实跑、0 个独立复验签名、D-78 七字段未闭环、Gate 7 跨仓 shadow replay 离线跳过。以未定义退出Criteria做线性排序是空转。",
+      "StoreGate4Proof 六字段（review_surface / three_power_separation / gate_name / zero_shared_kernel_verified / mutation_capture_ratio / bundle_sha256）只出现在净室打样 03 草稿；docs/contracts/bindings/capability-binding.v2.json 5 条 entry 无这些字段，pinned SHA 64b5e253… 已核对一致。03 的“缺一字段即拒绝”在当前契约下不可执行，会产出不可机读的伪门禁。",
+      "零共享不变量在 Sage 层自相矛盾：01 要求 compiler/schema 与 independent_checker/ast_probes 导入闭包零交集，但 01 与 02 从同一组 schema.py/ast_probes.py/independent_checker.py 取件；同一制作方同时构建两侧，AST 零交集不等于人员/供应链独立。需按 INV-08 在构造期拆制作与验收主体。",
+      "Gate 7 被四件一致跳过（源侧 PASS 7/8, skipped=1），却被用来支撑 D07-01 独立复核结论。跳过的门禁不能证明跨仓 shadow replay；证据必须显式标注 shadow_replay: not_run。",
+      "/internal/store-official/ 全数未就绪：raci-roster.yaml 三个 is_staff 槽全部 pending_wave2_provisioning；WP-D01-06 独立审查人 PENDING；WP-D03-01/02/04-05 仍 oral-relayed 且已过 2026-12-25 死线；P2/P3 解锁评审四门全 FAIL。当前无任何包可进入该路径。",
+      "Top-N 若按 candidate 边数排序会选进不可施工源：C1 报告明示 inverse_engineer 为 StructuredOutput fallback（reference/P2，不可施工）、mas_router_method 补跑卡字段未对齐、audits 与 AI-Native-Organization 为 partial 且含私有兄弟仓引用/本机路径；C2 39 仓明确“不进入净室”“不是施工许可”。",
+      "重复主源未裁定：D08-05、D08-06、D02-03 多仓重复提案仍在；Sage-2.0-account-unification fork 与上游双向 license:null，直接按边数入榜会把 fork 与上游重复计数。",
+      "D04-05 卖家面“0 命中”尚未证成：台账 DV-3 记录旧静态站把 p.id（BVS/AGT 内部码）渲染进页面文本，41 例门禁不覆盖该站；净室 03 的负向注入通过不等于卖家可见面全零。",
+      "可施工 ≠ 可上架：四份草稿均写明不发 AccessPlan、不升 Pin、不写 succeeded/approved、证据上限 M2-synthetic。把 Top-N 排成上架队列属于类别错误。",
+      "capability-binding.v2.json 已进入 contracts-pin（epoch 1.3，SHA 实算一致），所以 P2/P3 解锁报告“硬门 2 因 v1 未升 Pin 而 FAIL”已过时；但其余三门仍 FAIL，不得据此反推解锁。"
+    ],
+    "recommended_packages": [
+      "cleanroom-04-sop-release-train（M1 过程规格先行；仅定义退出/回滚/门禁映射，不准入）",
+      "cleanroom-02-failclosed-contract-runtime（第二步；先冻结 VerdictContract 错误码、canonical JSON/provenance 回执与 StoreGate4Proof 契约字段）",
+      "cleanroom-01-zero-shared-checker（第三步；在 02 错误码冻结后跑 6/6 变异捕获，制作方与独立验收方分人，Gate 7 未跑则只标 M2-synthetic）",
+      "cleanroom-03-seller-sanitization（最后；依赖 01 零共享证明、02 契约门、DV-3 静态站分诊，以及 StoreGate4Proof 入 pinned schema）",
+      "plugin_hub/D02-03-dedupe（主源裁定后按 M2 合成夹具施工；0 blocker、public 是本批唯一干净可启动的工具类小件）",
+      "zjgulai/Sage-2.0@main a1357d51/D08-05+D08-06（以 MIT 上游为主源替代 license:null fork，先做与旧 8 套预留账本的对照裁定；M2 only）"
+    ],
+    "duplicate_source_rulings": [
+      {
+        "capability_id": "D08-05",
+        "primary": "zjgulai/Sage-2.0@main a1357d51（MIT，store_runs.py 预留/消耗/释放账本）",
+        "rationale": "fork zjgulai/Sage-2.0-account-unification 与上游双向 license:null，未裁定前不落施工位；批次 B 报告明确 source_revision 改指 MIT 上游，fork 降为 PR #6 provenance 指针。",
+        "keep_as_reference": [
+          "zjgulai/Sage-2.0-account-unification（PR #6 provenance 指针，仅记录 8 套预留账本对照，不作抽取源）"
+        ]
+      },
+      {
+        "capability_id": "D08-06",
+        "primary": "zjgulai/Sage-2.0@main a1357d51（MIT，幂等 Outbox）",
+        "rationale": "与 D08-05 同源同许可问题；fork 仅含新增文件且 license:null，不得作为能力主源，先并在旧施工单 D08-05 对照中裁定是否取代既有主源。",
+        "keep_as_reference": [
+          "zjgulai/Sage-2.0-account-unification（幂等 Outbox 实现，reference only，license:null）"
+        ]
+      },
+      {
+        "capability_id": "D02-03",
+        "primary": "plugin_hub（(collection_run_id, source_kind, source_object_id) 唯一索引 + 重复采集整体重放比对，0 blocker、public）",
+        "rationale": "C1 报告将 D02-03 dedupe 列为必须先裁主源的重复提案；Top-10 指针中 plugin_hub 是唯一零 blocker 且可直接开工的 candidate，其余为 spec_only 或 partial。",
+        "keep_as_reference": [
+          "zjgulai/Sage-2.0-account-unification（幂等 Outbox 的 dedupe 语义，仅 reference，license:null）",
+          "mas_router_method（store-contract.ts 同内容跨品牌不碰撞断言，partial 卡，字段未对齐前不得入施工位）"
+        ]
+      }
+    ],
+    "evidence": "只读审查，未写文件、未运行仓库代码。核心依据：/Users/pray/project/Sage_hub/Sage-Native-soul/drafts/analysis/analysis-batch-c-plan-and-cleanroom-draft-20261221.md:66-97（四条 P0 固定顺序与“前件未清不做后件”、M1/M2 上限、D-78 未闭环）；/Users/pray/project/Sage_hub/Sage-Native-soul/drafts/analysis/analysis-batch-c-cleanroom-ontokit-01-draft-20261221.md:29-51,53-66；/-02-:28-50,52-65；/-03-:28-48,50-63（StoreGate4Proof 六字段只见于此草稿）；/-04-:28-49,51-64。C1 报告 /Users/pray/project/Sage_hub/Sage-Native-soul/drafts/analysis/analysis-batch-c-c1-recast-report-draft-20261221.md:19-23,34,38,46,53,57-59；全量覆盖报告 /Users/pray/project/Sage_hub/Sage-Native-soul/drafts/analysis/analysis-batch-c-full-coverage-report-draft-20261221.md:70,74,89-91；批次 B /Users/pray/project/Sage_hub/Sage-Native-soul/drafts/analysis/analysis-batch-b-source-fit-report-draft-20261221.md:45,53,59。准入真源：/Users/pray/project/Sage_hub/Sage-Native-soul/docs/api/sage-standard-six-type-access-and-acceptance-stable.md:37-38,94-95,169-177,200-207（GATE-ADM-7D/RUN-7D、五道硬门、六联单）；/Users/pray/project/Sage_hub/Sage-Native-soul/CONSTITUTION.md:28-30,33,40-41（INV-07/08/11）；/Users/pray/project/Sage_hub/Sage-Native-soul/docs/architecture/sage-governance-ud-gap-signoff-ledger-stable.md:101-107,144,152,160,176-179,190-193（D-67 三包 oral-relayed、D-78 七字段 PENDING、DV-3）；/Users/pray/project/Sage_hub/Sage-Native-soul/docs/governance/raci-roster.yaml:28-33,41-50,58-70（三 is_staff pending_wave2_provisioning）；/Users/pray/project/Sage_hub/Sage-Native-soul/drafts/analysis/analysis-p2-p3-unlock-review-report-draft-20261220.md:28-33（四门全 FAIL）；/Users/pray/project/Sage_hub/Sage-Native-soul/drafts/analysis/analysis-capability-ingestion-batch-plan-draft-20261220.md:42,47,54,75-80,91-92。契约核对：/Users/pray/project/Sage_hub/Sage-Native-soul/docs/contracts/bindings/capability-binding.v2.json 5 条 entry 无 StoreGate4Proof 字段；shasum -a 256 实算 64b5e25374fcebbf3cb4cb5f9a7220a150a7a90627ac2c11e8b75c3106bd9f88 与 contracts-pin.json 记录一致（epoch 1.3）。源锁：/Users/pray/project/Sage_hub/Sage-Native-soul/tmp/sage-batch-c/ontokit-cleanroom-source-lock.json（source SHA 92a4293… 与 11 文件 SHA 已冻结）。nmem 搜索因本地 127.0.0.1:14242 连接拒绝不可用，未据此推断历史决策。"
+  }
+]
