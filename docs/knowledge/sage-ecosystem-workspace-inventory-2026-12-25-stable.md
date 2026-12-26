@@ -5,7 +5,7 @@ module: sage-ecosystem
 topic: workspace-inventory
 status: stable
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 owner: self
 source: ai
 ---
@@ -44,10 +44,10 @@ source: ai
 |---|---:|---:|---|---|
 | `github-account-project-map-stable.md` | 182 | 22,919 | `15e6755fe60c200282a2a98ab8a3789c338aa98b089254f76c0a53d225a02819` | 2026-12-15 账号 131 仓项目地图（旧口径；12-25 校订） |
 | `sage-ecosystem-owner-rulings-2026-12-25-stable.md` | 59 | 8,991 | `8074b7f1920cb59ed16341325a465771691bed0dd6f1283b05d08e5904a9ff43` | 2026-12-25 Owner 对 T01–T04 与主源冲突的正式裁定及条件包分波台账 |
-| `sage-ecosystem-repo-baseline-catalog-stable.md` | 106 | 8,354 | `9e730b65036663677b769da33d782d52254499da56b57ea075ff2f4bd5fd2c6b` | 批次 A 仓源基线说明（12-25 脱敏与 hash 同步） |
-| `sage-ecosystem-repo-baseline-catalog-stable.json` | 5,257 | 175,043 | `391d5339f9866b0b7129329461a3904b6daba110b1fcd23f940dafdd3d7695a6` | 138 仓基线机器真源（2026-12-20T17:42:12Z；12-25 脱敏） |
+| `sage-ecosystem-repo-baseline-catalog-stable.md` | 122 | 11,146 | `8e1f15b274b13c4068892ec9614700d148a5666858ffcd72c3486661832e21af` | 批次 A 仓源基线说明（12-26 刷新，新增 §9 刷新记录） |
+| `sage-ecosystem-repo-baseline-catalog-stable.json` | 5,554 | 184,369 | `b65d5cb48a403865ed8d6a2de5a347e664054c28acbaeae9940166b2aac9b998` | 134 仓 / 107 纳入基线机器真源（2026-12-26T14:05:02Z 刷新） |
 | `sage-ecosystem-repo-contribution-map-stable.md` | 4,252 | 1,795,088 | `d29c431eaa69147c7f931f253f423fd139b96c3bae2302f5194ddc7c3c5cd7ba` | 114 仓贡献蒸馏施工单（旧 114 口径；12-25 加 superseded 注并脱敏） |
-| `sage-ecosystem-secondary-plan-v2-stable.md` | 161 | 14,367 | `c7405e2fcc97c1d7b89c3a8a07dfa9e27c8f85ce57c0622331414cf193d0ea3b` | 二次规划 MECE 终稿（唯一权威副本；12-25 修订，零改动冻结） |
+| `sage-ecosystem-secondary-plan-v2-stable.md` | 164 | 15,096 | `75a25a6e3806de93ec2f2a3c7e261fadd48edf37f4664a0401be2d87ffdd97fa` | 二次规划 MECE 终稿（唯一权威副本；12-26 基线刷新注记） |
 | `sage-extraction-license-strip-decision-stable.md` | 92 | 8,180 | `2eaad1df1625e3658ffb3b5e0d2ff9d9df944193558bc8294d3e371d8cc94c32` | 抽取授权与剥离决策清单（12-16；12-25 校订） |
 
 ### 2.2 本次入仓的二次规划机器真源（13 份，2026-12-25 脱敏同步并增补净室源锁）
@@ -247,3 +247,13 @@ T14–T16 初次修订后历史 SHA-256（脱敏前快照）：plan v2 `c7405e2f
 未纳入本次修订：`e-final-audit.json` / `d-review.json` 原始审计输出不改（含 `e-final-audit[4]` 称 `inverse_engineer` 带 15 条能力边的误记——实际 `c1-cards.json` 该卡为 18 条边：13 supporting / 4 candidate / 1 context，以此注为准）；基线未重新抓取（138/110 仍是 12-20 快照，重算属 T10）；`artifacts/`、`.kiro/`、`repos/` 未入仓不在范围。
 
 修订提交：`zjgulai/repos-for-sageos@6c9c3e8`（一致性修订）、`@2f02151`（本条补注）；`Sage-Native-soul@283d4f8`（同步 plan v2、pointer pin 与草稿）。
+
+## 8. 2026-12-26 基线刷新
+
+按 owner 指示刷新仓源基线（规则不变；`activity_cutoff` 保持 `2025-12-21` 不滚动，便于与 12-20 基线对账）：
+
+- 可访问 **138 → 134**；纳入 **110 → 107**（私有 46 → 49、fork 4 → 5）。
+- 变化：6 个原 included 仓不可访问（`-AI`、`BI-Survey`、`VOC_world_lute`、`abi_dsh`、`audit-content-agent`、`magpie-horch`）+ `index`；4 仓转私有（`AD-Growth`、`lute-ai-company-demo`、`lute-momcozy-audit-history`、`lute-momcozy-platform`）；新增 3 个 included 仓：`zjgulai/ST-Workbench`、`zjgulai/repos-for-sageos`、`lillian-maker/SV-Agent`（private fork of `zjgulai/SV-Agent`，32 条候选自研分支 ahead）。
+- 排除：归档 5、无近一年推送 4、纯 fork 镜像 13、空仓 5；许可分布 MIT 59 / `NOASSERTION` 39 / Apache-2.0 8 / CC0-1.0 1。
+- 刷新明细见 `sage-ecosystem-repo-baseline-catalog-stable.md` §9；`sage-ecosystem-secondary-plan-v2-stable.md` §2 与 SN pointer 同步更新。
+- 110 卡 / 178 资产 / 865 能力边索引未重算：仍基于 2026-12-20 快照的 110 仓，新增仓尚未建卡（重算属 T09）。
